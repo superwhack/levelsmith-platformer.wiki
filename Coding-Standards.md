@@ -1,4 +1,5 @@
 # **Naming Conventions**
+_No numbers in names except for files!!!_
 
 **Variables:** camelCase
 ```python
@@ -31,6 +32,10 @@ class BaseEnemyClass
 
 **Files/Scenes/Scripts:** PascalCase
 ```
+res://LevelFolder
 TutorialLevel.tscn
 PlayerScript.gd
 ```
+
+***
+

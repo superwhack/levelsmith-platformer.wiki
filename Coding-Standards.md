@@ -1,17 +1,21 @@
 # **Naming Conventions**
 _No numbers in names except for files!!!_
 
-**Variables:** camelCase
+**Variables:** 
+* camelCase
 ```python
 var exampleVariable
 ```
 
-**Constants:** ALL_CAPS
+**Constants:** 
+* ALL_CAPS
 ```python
 const EXAMPLE_CONSTANT
 ```
 
-**Enums:** Names: PascalCase, Members: ALL_CAPS
+**Enums:** 
+* Names: PascalCase
+* Members: ALL_CAPS
 ```python
 enum ExampleEnum {
 WALKING,
@@ -20,17 +24,20 @@ JUMPING
 }
 ```
 
-**Functions:** snake_case
+**Functions:** 
+* snake_case
 ```python
 func example_function_name():
 ```
 
-**Classes:** PascalCase
+**Classes:** 
+* PascalCase
 ```python
 class BaseEnemyClass
 ```
 
-**Files/Scenes/Scripts:** PascalCase
+**Files/Scenes/Scripts:** 
+* PascalCase
 ```
 res://LevelFolder
 TutorialLevel.tscn

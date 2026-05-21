@@ -39,3 +39,25 @@ PlayerScript.gd
 
 ***
 
+# **Commenting**
+
+_Always include a single space between the start of a comment and the first word, additionally always capitalise the first letter._
+
+**Functions:**
+* 2 Hashtags
+* Summary of the functions
+* Descriptions of the fields
+* Return value
+* Comments in code blocks where necessary describing complex sections
+* Include any references/resources used
+
+```python
+## Adds two numbers together
+## x: First number 
+## y: Second number 
+## Returns the sum of both numbers
+## https://stackoverflow.com/questions
+func add_nums(x: int, y: int) -> int:
+	# Adds both numbers together
+	return x + y
+```

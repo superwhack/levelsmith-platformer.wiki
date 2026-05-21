@@ -1,4 +1,4 @@
-**# Naming Conventions**
+# **Naming Conventions**
 
 Variables: camelCase
 ``` python

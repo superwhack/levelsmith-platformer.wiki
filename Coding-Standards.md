@@ -7,20 +7,20 @@ _Variable and function names should be descriptive of their purpose. **NEVER USE
 
 **Variables:** 
 * Name: camelCase
-```python
+```
 var exampleVariable
 ```
 
 **Constants:** 
 * Name: ALL_CAPS
-```python
+```
 const EXAMPLE_CONSTANT
 ```
 
 **Enums:** 
 * Name: PascalCase
 * Members: ALL_CAPS
-```python
+```
 enum ExampleEnum {
 WALKING,
 IDLE,
@@ -31,13 +31,13 @@ JUMPING
 **Functions:** 
 * Name: snake_case
 * Parameters: camelCase
-```python
+```
 func example_function_name():
 ```
 
 **Classes:** 
 * Name: PascalCase
-```python
+```
 class BaseEnemyClass
 ```
 
@@ -61,7 +61,7 @@ _When writing particularly complex code that might be hard to follow, provide ad
 * Appears above declaration
 * Related variables/comments grouped together for clarity, groups separated by spacing
 
-```python
+```
 # My cool variables
 var myVariable: int
 var myOtherVariable: bool = true
@@ -83,7 +83,7 @@ const myUnrelatedVariable = 42
 * Comments in code blocks where necessary describing complex sections
 * Include any references/resources used
 
-```python
+```
 ## Adds two numbers together
 ## x: First number 
 ## y: Second number 
@@ -100,7 +100,7 @@ func add_nums(x: int, y: int) -> int:
 * ALL CAPS no spaces
 * Use tags throughout code for actionable/notable items
 
-```python
+```
 # BUG: [Description of bug]
 # TODO: [Description of work that still needs to be done]
 # STRETCH: [Short description of stretch goal that would go here]

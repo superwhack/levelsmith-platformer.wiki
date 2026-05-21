@@ -1,7 +1,3 @@
-# Coding Standards
-
-***
-
 ## **Naming Conventions**
 _No numbers in names except for files!!!_
 

@@ -56,14 +56,6 @@ _Always include a single space between the start of a comment and the first word
 * Appears above declaration
 * Related variables/comments grouped together for clarity, groups separated by spacing
 
-**Functions:**
-* 2 Hashtags
-* Summary of the functions
-* Descriptions of the fields
-* Return value
-* Comments in code blocks where necessary describing complex sections
-* Include any references/resources used
-
 ```python
 # My cool variables
 var myVariable: int
@@ -77,6 +69,15 @@ var cents: int
 const myUnrelatedVariable = 42
 ```
 
+**Functions:**
+* 2 Hashtags
+* Appears above function
+* Summary of the functions
+* Descriptions of the fields
+* Return value
+* Comments in code blocks where necessary describing complex sections
+* Include any references/resources used
+
 ```python
 ## Adds two numbers together
 ## x: First number 
@@ -88,3 +89,14 @@ func add_nums(x: int, y: int) -> int:
 	return x + y
 ```
 
+## Tags
+* 1 Hashtag
+* Appears above related section
+* ALL CAPS no spaces
+* Use tags throughout code for actionable/notable items
+
+```python
+# BUG: [Description of bug]
+# TODO: [Description of work that still needs to be done]
+# STRETCH: [Short description of stretch goal that would go here]
+```

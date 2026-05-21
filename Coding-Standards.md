@@ -50,6 +50,7 @@ PlayerScript.gd
 ## **Commenting**
 
 _Always include a single space between the start of a comment and the first word, additionally always capitalize the first letter!_
+_When writing particularly complex code that might be hard to follow, provide adequate description._
 
 **Variables:**
 * 1 Hashtag
@@ -89,7 +90,7 @@ func add_nums(x: int, y: int) -> int:
 	return x + y
 ```
 
-## Tags
+**Tags**
 * 1 Hashtag
 * Appears above related section
 * ALL CAPS no spaces

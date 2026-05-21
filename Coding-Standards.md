@@ -105,6 +105,9 @@ func add_nums(x: int, y: int) -> int:
 ***
 
 ## Styling
+* **ALWAYS USE SEMICOLONS TO END LINES!!!!!!;**
+* Maintain proper indentation
+* Utilize white-space to help divide distinctive sections of code into blocks for increased readability.
 
 ***
 

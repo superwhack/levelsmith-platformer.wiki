@@ -1,6 +1,7 @@
 ## Naming Conventions
 _No numbers in names except for files!_\
-_Variable and function names should be descriptive of their purpose. Same applies to_
+_Variable and function names should be descriptive of their purpose. **NEVER USE** abbreviations or acronyms._
+
 
 **Variables:** 
 * Name: camelCase
@@ -113,18 +114,15 @@ func add_nums(x: int, y: int) -> int:
 ***
 
 ## Principles
-* DRY (Don’t Repeat Yourself)
-⋅⋅⋅⋅* If the same process is being repeated in several areas, turn it into a helper function.
-* Strict typing (ALWAYS)
+* **DRY** (Don’t Repeat Yourself)
+    * If the same process is being repeated in several areas, turn it into a helper function.
+* Strict typing (**ALWAYS**)
 * Keep functions on the shorter side, if possible break them up when they get too long (> 40 lines as a rough number)
 * Composition > Inheritance
 * Focus on modularity
-* Be detailed in comment descriptions
-* Variable and function names should be descriptive of its purpose
-
 * Any function that encounters an error condition should return 0 for debugging.
-* NEVER use “$NodeName” to get a reference to a node.
-* ALMOST ALWAYS use @export to reference another node in a scene.
-* AVOID navigating the tree in code multiple times if not absolutely necessary.
-* NEVER optimize prematurely. BUT DON’T THROW CAUTION TO THE WIND.
+* **NEVER** use “$NodeName” to get a reference to a node.
+* **ALMOST ALWAYS** use @export to reference another node in a scene.
+* **AVOID** navigating the tree in code multiple times if not absolutely necessary.
+* **NEVER** optimize prematurely. **BUT DON’T THROW CAUTION TO THE WIND**.
 * Use scenes like prefabs wherever possible.

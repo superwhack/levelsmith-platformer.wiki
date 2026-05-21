@@ -1,8 +1,9 @@
 ## Naming Conventions
 _No numbers in names except for files!_\
 _Variable and function names should be descriptive of their purpose. **NEVER USE** abbreviations or acronyms._
-*_It’s alright to use basic variable names (“k”, “num”, etc) when they’re to be iterated through in a for loop. Does not apply to foreach loops referring to objects._
-*
+* _It’s alright to use basic variable names (“k”, “num”, etc) when they’re to be iterated through in a for loop._
+* _Does not apply to foreach loops referring to objects._
+
 
 **Variables:** 
 * Name: camelCase

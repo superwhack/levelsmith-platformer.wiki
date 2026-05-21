@@ -1,5 +1,5 @@
 ## **Naming Conventions**
-_No numbers in names except for files!!!_
+_No numbers in names except for files!_
 
 **Variables:** 
 * Name: camelCase
@@ -49,7 +49,12 @@ PlayerScript.gd
 
 ## **Commenting**
 
-_Always include a single space between the start of a comment and the first word, additionally always capitalise the first letter._
+_Always include a single space between the start of a comment and the first word, additionally always capitalize the first letter!_
+
+**Variables:**
+* 1 Hashtag
+* Appears above declaration
+* Related variables/comments grouped together for clarity, groups separated by spacing
 
 **Functions:**
 * 2 Hashtags
@@ -58,6 +63,19 @@ _Always include a single space between the start of a comment and the first word
 * Return value
 * Comments in code blocks where necessary describing complex sections
 * Include any references/resources used
+
+```python
+# My cool variables
+var myVariable: int
+var myOtherVariable: bool = true
+
+# My monetary variables
+var dollars: int
+var cents: int
+
+# My unrelated variable
+const myUnrelatedVariable = 42
+```
 
 ```python
 ## Adds two numbers together
@@ -69,3 +87,4 @@ func add_nums(x: int, y: int) -> int:
 	# Adds both numbers together
 	return x + y
 ```
+

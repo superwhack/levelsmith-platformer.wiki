@@ -1,4 +1,8 @@
-# **Naming Conventions**
+# Coding Standards
+
+***
+
+## **Naming Conventions**
 _No numbers in names except for files!!!_
 
 **Variables:** 
@@ -47,7 +51,7 @@ PlayerScript.gd
 
 ***
 
-# **Commenting**
+## **Commenting**
 
 _Always include a single space between the start of a comment and the first word, additionally always capitalise the first letter._
 

@@ -1,6 +1,6 @@
 ## Naming Conventions
-_No numbers in names except for files!_
-_Variable and function names should be descriptive of its purpose._
+_No numbers in names except for files!_\
+_Variable and function names should be descriptive of their purpose. Same applies to_
 
 **Variables:** 
 * Name: camelCase
@@ -50,7 +50,7 @@ PlayerScript.gd
 
 ## Commenting
 
-_Always include a single space between the start of a comment and the first word, additionally always capitalize the first letter!_
+_Always include a single space between the start of a comment and the first word, additionally always capitalize the first letter!_\
 _When writing particularly complex code that might be hard to follow, provide adequate description._
 
 **Variables:**

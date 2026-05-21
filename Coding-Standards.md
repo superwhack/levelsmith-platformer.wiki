@@ -2,19 +2,19 @@
 _No numbers in names except for files!!!_
 
 **Variables:** 
-* camelCase
+* Name: camelCase
 ```python
 var exampleVariable
 ```
 
 **Constants:** 
-* ALL_CAPS
+* Name: ALL_CAPS
 ```python
 const EXAMPLE_CONSTANT
 ```
 
 **Enums:** 
-* Names: PascalCase
+* Name: PascalCase
 * Members: ALL_CAPS
 ```python
 enum ExampleEnum {
@@ -25,19 +25,20 @@ JUMPING
 ```
 
 **Functions:** 
-* snake_case
+* Name: snake_case
+* Parameters: camelCase
 ```python
 func example_function_name():
 ```
 
 **Classes:** 
-* PascalCase
+* Name: PascalCase
 ```python
 class BaseEnemyClass
 ```
 
 **Files/Scenes/Scripts:** 
-* PascalCase
+* Name: PascalCase
 ```
 res://LevelFolder
 TutorialLevel.tscn

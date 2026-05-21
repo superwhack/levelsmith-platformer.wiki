@@ -10,7 +10,7 @@ var exampleVariable
 const EXAMPLE_CONSTANT
 ```
 
-**Enums:** 
+**Enums:** Names: PascalCase, Members: ALL_CAPS
 ```python
 enum ExampleEnum {
 WALKING,
@@ -30,6 +30,7 @@ class BaseEnemyClass
 ```
 
 **Files/Scenes/Scripts:** PascalCase
-```python
-const EXAMPLE_CONSTANT
+```
+TutorialLevel.tscn
+PlayerScript.gd
 ```

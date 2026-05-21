@@ -1,11 +1,35 @@
 # **Naming Conventions**
 
-Variables: camelCase
+**Variables:** camelCase
 ```python
 var exampleVariable
 ```
 
-Constants: ALL_CAPS
+**Constants:** ALL_CAPS
+```python
+const EXAMPLE_CONSTANT
+```
+
+**Enums:** 
+```python
+enum ExampleEnum {
+WALKING,
+IDLE,
+JUMPING
+}
+```
+
+**Functions:** snake_case
+```python
+func example_function_name():
+```
+
+**Classes:** PascalCase
+```python
+class BaseEnemyClass
+```
+
+**Files/Scenes/Scripts:** PascalCase
 ```python
 const EXAMPLE_CONSTANT
 ```

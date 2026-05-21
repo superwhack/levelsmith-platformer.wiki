@@ -1,4 +1,4 @@
-## **Naming Conventions**
+## Naming Conventions
 _No numbers in names except for files!_
 
 **Variables:** 
@@ -47,7 +47,7 @@ PlayerScript.gd
 
 ***
 
-## **Commenting**
+## Commenting
 
 _Always include a single space between the start of a comment and the first word, additionally always capitalize the first letter!_
 _When writing particularly complex code that might be hard to follow, provide adequate description._
@@ -90,7 +90,7 @@ func add_nums(x: int, y: int) -> int:
 	return x + y
 ```
 
-**Tags**
+**Tags:**
 * 1 Hashtag
 * Appears above related section
 * ALL CAPS no spaces

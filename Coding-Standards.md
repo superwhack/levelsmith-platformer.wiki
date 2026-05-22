@@ -22,9 +22,9 @@ const EXAMPLE_CONSTANT
 * Members: ALL_CAPS
 ```
 enum ExampleEnum {
-WALKING,
-IDLE,
-JUMPING
+    WALKING,
+    IDLE,
+    JUMPING
 }
 ```
 
@@ -111,11 +111,23 @@ func add_nums(x: int, y: int) -> int:
 ## Styling
 * **ALWAYS USE SEMICOLONS TO END LINES;**
 * Maintain proper indentation
-* Utilize white-space to help divide distinctive sections of code into blocks for increased readability.
+* Utilize white-space to help divide distinctive sections of code into blocks for increased readability. (Follow to best of ability, but wiggle room)
+    * functions are separated by one line of whitespace
+    * loops, if/switch statements and code functionality of that nature is separated by an one line of whitespace above and below
     * One space before and after operators in equations/functions
     * One space after colon and before equals when typing variables
 ```
-var: int = 3 + 5 * 10; 
+var myVar: int = 3 + 5 * 10; 
+
+func myFunc():
+    var myFloat: float = false;
+    
+    for num in range(myVar):
+        myFloat += 0.1;
+
+    print(str(myFloat));
+
+# other code below
 ```
 
 ***

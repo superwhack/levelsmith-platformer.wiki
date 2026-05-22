@@ -112,7 +112,7 @@ func add_nums(x: int, y: int) -> int:
 * **ALWAYS USE SEMICOLONS TO END LINES;**
 * Maintain proper indentation
 * Utilize white-space to help divide distinctive sections of code into blocks for increased readability. (Follow to best of ability, but wiggle room)
-    * functions are separated by one line of whitespace
+    * functions are separated by one line of whitespace below
     * loops, if/switch statements and code functionality of that nature is separated by an one line of whitespace above and below
     * One space before and after operators in equations/functions
     * One space after colon and before equals when typing variables
@@ -127,7 +127,8 @@ func myFunc():
 
     print(str(myFloat));
 
-# other code below
+func myOtherFunc():
+   _code continues below_
 ```
 
 ***

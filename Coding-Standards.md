@@ -112,6 +112,11 @@ func add_nums(x: int, y: int) -> int:
 * **ALWAYS USE SEMICOLONS TO END LINES;**
 * Maintain proper indentation
 * Utilize white-space to help divide distinctive sections of code into blocks for increased readability.
+* Whitespace (one space) before and after operators in equations/functions
+* Also include whitespace (one space) after colon and before equals when typing variables
+```
+var: int = 3 + 5 * 10; 
+```
 
 ***
 

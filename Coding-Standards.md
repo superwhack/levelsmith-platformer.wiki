@@ -128,7 +128,7 @@ func myFunc():
     print(str(myFloat));
 
 func myOtherFunc():
-   _code continues below_
+_code continues below_
 ```
 
 ***

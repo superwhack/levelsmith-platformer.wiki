@@ -1,9 +1,8 @@
-## Systems-Level Page:
-- System Summary
-- List/link connected systems
-- Related controls
-- Bugs
-- Feature list / breakdown of features
+## System Summary
+## List/link connected systems
+## Related controls
+## Bugs
+## Feature list / breakdown of features
 - Break down sub-systems
 	- Summary
 	- List/link connected systems/sub-systems

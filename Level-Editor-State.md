@@ -8,7 +8,7 @@ The EditorManager script controls all of these functions, as it is attached to a
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Name of connected system](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 
 **Subsystems:**
 * [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)

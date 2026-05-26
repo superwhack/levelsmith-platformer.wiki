@@ -1,0 +1,55 @@
+## System Summary
+The Editor State is where a user can make any changes to their level, whether placing tiles and objects, adjusting object properties, or exporting the level data.
+
+The EditorManager script controls all of these functions, as it is attached to a Node2D that parents all the constituent nodes and receives signals from the UI components.
+***
+
+## Connected Systems
+_List of connecting/parent/subsystems._
+
+**Connecting Systems:**
+* [Name of connected system](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+
+**Subsystems:**
+* [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+***
+
+## Related Controls
+_List of related controls._
+
+**Key(s):** 
+* **Left-Click**: Places the brush's currently selected tile in the clicked position.
+* **Right-Click**: Deletes a tile in the clicked position.
+***
+
+## Bugs
+_List of known bugs. Be descriptive but keep it brief!_
+
+* Bug 1
+* Bug 2
+***
+
+## Feature List / Breakdown of Features
+_List of features and descriptions within system._
+
+**Feature Name:**
+* Description of feature (break into bullet points)
+
+***
+
+## Future Work / Risks
+_List and description of upcoming work/risks._
+
+**Future Work:**
+1. Item 1
+
+**Risks:**
+* The Tile types are distinguished by an atlas source ID. This must be in synchronization with the global TileType enumerator. Desync issues may result otherwise.
+***
+
+## Miscellaneous Notes
+_A place for miscellaneous notes pertaining to this system._
+
+* Note 1
+    * Subnote 1
+* Note 2

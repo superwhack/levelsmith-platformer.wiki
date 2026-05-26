@@ -19,9 +19,9 @@ _List of related controls._
 
 **Key(s):**
 * Space: Jump if on ground, or if there's enough Coyote Time left
-* A: Move Left
-* D: Move Right
-* P: Pause / Unpause game
+* **A:** Move Left
+* **D:** Move Right
+* **P:** Pause / Unpause game
 ***
 
 ## Bugs

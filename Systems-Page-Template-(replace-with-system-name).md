@@ -15,7 +15,7 @@ _List of connecting/parent/subsystems._
 ***
 
 ## Related Controls
-_List of related controls._\
+_List of related controls._
 
 **Key(s): (key)**
 * Description of control
@@ -29,7 +29,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 ***
 
 ## Feature List / Breakdown of Features
-_List of features and descriptions within system._\
+_List of features and descriptions within system._
 
 **Feature Name:**
 * Description of feature (break into bullet points)

@@ -12,7 +12,15 @@ Here is where a description of the system will go.
 ***
 
 ## Bugs
+
+***
+
 ## Feature list / breakdown of features
+**Feature Name:**
+Description of feature
+
+***
+
 ## Break down sub-systems
 	- Summary
 	- List/link connected systems/sub-systems
@@ -22,12 +30,12 @@ Here is where a description of the system will go.
 	- Future work / risks
 ***
 
-## Future work / risks
+## Future Work / Risks
+**Future Work:**
+1. Item 1
+
 **Risks:**
 * Risk 1
-
-Future Work:
-1. Item 1
 ***
 
 ## Miscellaneous Notes

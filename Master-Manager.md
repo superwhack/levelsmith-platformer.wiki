@@ -16,15 +16,15 @@ _List of connecting/parent/subsystems._
 _List of related controls._
 
 **Key(s):**
-* **Play Button:** Transitions to play scene when clicked
-* **Pause Button:** Transitions to edit scene when clicked
+* **Play Button:** Shows the play scene when clicked
+* **Pause Button:** Shows the edit scene when clicked
 * **Reset Button:** Resets the play scene when clicked
 ***
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 1
+* The transition to the play scene does not fully close the edit scene, so tiles from there are invisible but can be interacted with. This will likely be fixed when carrying over tiles is implemented.
 * Bug 2
 ***
 

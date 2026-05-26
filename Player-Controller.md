@@ -18,7 +18,7 @@ _List of connecting/parent/subsystems._
 _List of related controls._
 
 **Key(s):**
-* Space: Jump if on ground, or if there's enough Coyote Time left
+* **Space:** Jump if on ground, or if there's enough Coyote Time left
 * **A:** Move Left
 * **D:** Move Right
 * **P:** Pause / Unpause game

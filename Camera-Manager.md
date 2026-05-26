@@ -5,7 +5,7 @@ The Camera System controls how the game camera behaves in both Editor Mode (`EDI
 It supports:
 - Free camera movement in editor mode (WASD + edge scrolling)
 - Smooth player-follow camera in play mode
-- Zoom in/out using mouse wheel
+- Zoom in/out using mouse wheel or + and - key
 - level boundary clamping to prevent losing the level view
 - State switching through a global game state system
 
@@ -21,7 +21,7 @@ This system replaces multiple camera controllers with a single unified state-bas
 ### Editor Mode
 - `WASD` → Move camera (optional currently disabled in code)
 - Mouse at screen edges → Move camera
-- Mouse wheel → Zoom in/out
+- Mouse wheel or + and - keys → Zoom in/out
 
 ### Play Mode
 - Camera follows player automatically

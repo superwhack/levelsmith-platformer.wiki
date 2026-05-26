@@ -5,16 +5,21 @@ Here is where a description of the system will go.
 ***
 
 ## Connected systems
-_List of connecting/parent/subsystems._\
+_List of connecting/parent/subsystems._
+**Connecting systems:**
 * [Name of connected system](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+
+**Subsystems**
+*[Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
 ***
 
 ## Related controls
+_List of _
 
 ***
 
 ## Bugs
-_List of known bugs. Be descriptive but keep it brief!_\
+_List of known bugs. Be descriptive but keep it brief!_
 
 * Bug 
 ***
@@ -26,7 +31,7 @@ Description of feature
 ***
 
 ## Future Work / Risks
-_List and description of upcoming work/risks._\
+_List and description of upcoming work/risks._
 
 **Future Work:**
 1. Item 1
@@ -36,6 +41,7 @@ _List and description of upcoming work/risks._\
 ***
 
 ## Miscellaneous Notes
+_A place for miscellaneous notes pertaining to this system._
 * Note 1
     * Subnote 1
 * Note 2

@@ -36,11 +36,13 @@ _List of features and descriptions within system._
 **Player Controlling:**
 * Player can jump and move around the environment
 * Friction and air control alter how quickly the player can accelerate or decelerate
-\**Player Interaction:**
+
+**Player Interaction:**
 * Player touches different tile types to interact with them
 * Depending on the type, the player encounters a different effect
 * Tiles can currently only be interacted with by landing on top of them
-\**Modifiable Values:**
+
+**Modifiable Values:**
 * Different stats (movement speed, fall speed, jump height, FPS, coyote time, and air control) are all present
 * Modifying the values changes how the player moves around in the level
 

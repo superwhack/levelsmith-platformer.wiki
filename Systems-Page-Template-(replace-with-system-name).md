@@ -1,5 +1,5 @@
 ## System Summary
-_Short but descriptive summary of what the system is and what it does._\
+_Descriptive summary of what the system is and what it does._\
 Here is where a description of the system will go.
 
 ***
@@ -9,19 +9,22 @@ _List of connecting/parent/subsystems._
 **Connecting systems:**
 * [Name of connected system](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
 
-**Subsystems**
-*[Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+**Subsystems:**
+* [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
 ***
 
 ## Related controls
-_List of _
+_List of related controls._
+**Key(s): (key)**
+* Description of control
 
 ***
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 
+* Bug 1
+* Bug 2
 ***
 
 ## Feature list / breakdown of features

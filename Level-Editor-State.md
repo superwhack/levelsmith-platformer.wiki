@@ -30,10 +30,9 @@ _List of known bugs. Be descriptive but keep it brief!_
 ***
 
 ## Feature List / Breakdown of Features
-_List of features and descriptions within system._
 
-**Feature Name:**
-* Tile Grid: The main canvas where tiles can be placed and deleted.
+* **Tile Grid**: The main canvas where tiles can be placed and deleted.
+* **Preview Tile**: A transparent version of the current tile type the user is placing.
 ***
 
 ## Future Work / Risks

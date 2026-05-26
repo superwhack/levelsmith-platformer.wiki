@@ -1,5 +1,5 @@
 ## System Summary
-A basic toolbar for changing the user's current tool, along with available hotkeys, allowing for quick swapping of tools.
+A basic toolbar for changing the user's current tool and selecting from a grouping of tiles, along with available hotkeys, allowing for quick swapping of tools and tiles.
 ***
 
 ## Connected Systems
@@ -11,28 +11,29 @@ A basic toolbar for changing the user's current tool, along with available hotke
 ## Related Controls
 _List of related controls._
 
-**Key(s): Z**
-* Swaps the current tool to the Brush tool.
+**Key(s):**
+* Z: Swaps the current tool to the Brush tool.
 
-**Key(s): X**
-* Swaps the current tool to the Box Brush tool.
+* X: Swaps the current tool to the Box Brush tool.
 
-**Key(s): C**
-* Swaps the current tool to the Cursor tool.
+* C: Swaps the current tool to the Cursor tool.
+
+* 1-6: Swaps between tiles.
+
 ***
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* No currnet bugs known.
+* No current bugs known.
 ***
 
 ## Feature List / Breakdown of Features
 _List of features and descriptions within system._
 
 **Tool Stand-in UI and Hotkeys:**
-* Stand-in UI buttons for changing the current tool
-* Hotkeys for quickly swapping the current tool
+* Stand-in UI buttons for changing the current tool and tiles
+* Hotkeys for quickly swapping the current tools and tiles
 
 ***
 
@@ -42,6 +43,7 @@ _List and description of upcoming work/risks._
 **Future Work:**
 1. Implementing a full toolbar
 2. Creating inputs in the input map and replacing lines in EditorManager.gd
+3. Adding better visuals around the buttons for tools and tiles
 
 **Risks:**
 * A new script had to be created under the ToolSwitch scene, which holds all the new UI elements. All this new script does is use signals to execute the correct function with EditorManager.gd, but it was not originally a part of the UML.

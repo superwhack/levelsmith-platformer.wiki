@@ -111,6 +111,7 @@ func add_nums(x: int, y: int) -> int:
 ## Styling
 * **ALWAYS USE SEMICOLONS TO END LINES;**
 * Maintain proper indentation
+* Use double ampersand && and double vertical bars || for logic
 * Utilize white-space to help divide distinctive sections of code into blocks for increased readability. (Follow to best of ability, but wiggle room)
     * functions are separated by one line of whitespace below
     * loops, if/switch statements and code functionality of that nature is separated by an one line of whitespace above and below

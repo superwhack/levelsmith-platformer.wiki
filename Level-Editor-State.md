@@ -33,15 +33,17 @@ _List of known bugs. Be descriptive but keep it brief!_
 _List of features and descriptions within system._
 
 **Feature Name:**
-* Description of feature (break into bullet points)
-
+* Tile Grid: The main canvas where tiles can be placed and deleted.
 ***
 
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Item 1
+1. Implement the Cursor tool for selecting and editing objects.
+2. Implement UI components to switch tools and brush tiles/objects.
+3. Implement exporting the level into a file folder.
+4. Implement importing a level from a file folder.
 
 **Risks:**
 * The Tile types are distinguished by an atlas source ID. This must be in synchronization with the global TileType enumerator. Desync issues may result otherwise.

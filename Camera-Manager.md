@@ -6,7 +6,7 @@ It supports:
 - Free camera movement in editor mode (WASD + edge scrolling)
 - Smooth player-follow camera in play mode
 - Zoom in/out using mouse wheel
-- Grid boundary clamping to prevent losing the level view
+- level boundary clamping to prevent losing the level view
 - State switching through a global game state system
 
 This system replaces multiple camera controllers with a single unified state-based camera.
@@ -14,7 +14,7 @@ This system replaces multiple camera controllers with a single unified state-bas
 ## Connected Systems
 - `MasterManager` (state switching signals)
 - `Player` CharacterBody2D
-- `TileMap` / Grid System
+- `TileMap` System
 
 ## Related Controls
 
@@ -30,9 +30,9 @@ This system replaces multiple camera controllers with a single unified state-bas
 ## Feature List
 - Edge scrolling camera movement
 - Zoom system with limits
-- Grid boundary clamp
+- tilemap boundary clamp
 - Smooth camera interpolation (`lerp`)
-- Automatic grid-centering on start
+- Automatic tilemap-centering on start
 
 ## Future Work / Risks (Global)
 
@@ -44,5 +44,5 @@ This system replaces multiple camera controllers with a single unified state-bas
 
 - System is single-node for simplicity
 - State switching is handled externally by `MasterManager`
-- Camera assumes a rectangular grid world
+- Camera assumes a rectangular tilemap level world
 - Code follows modular function separation for readability

@@ -1,11 +1,11 @@
 ## System Summary
-_Descriptive summary of what the system is and what it does._\
+_Descriptive summary of what the system is and what it does._
 
 Here is where a description of the system will go.
 ***
 
 ## Connected Systems
-_List of connecting/parent/subsystems._\
+_List of connecting/parent/subsystems._
 
 **Connecting Systems:**
 * [Name of connected system](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)

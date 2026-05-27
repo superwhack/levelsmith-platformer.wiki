@@ -46,7 +46,7 @@ _List and description of upcoming work/risks._
 3. Adding better visuals around the buttons for tools and tiles
 
 **Risks:**
-* A new script had to be created under the ToolSwitch scene, which holds all the new UI elements. All this new script does is use signals to execute the correct function with EditorManager.gd, but it was not originally a part of the UML.
+* New scripts for tile switching and tool switching were created that were not originally part of the UML, but have since been integrated into the Editor Manager UML.
 ***
 
 ## Miscellaneous Notes

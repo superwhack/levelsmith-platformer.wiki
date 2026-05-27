@@ -31,7 +31,6 @@ This system replaces multiple camera controllers with a single unified state-bas
 - Edge scrolling camera movement
 - Zoom system with limits
 - tilemap boundary clamp
-- Smooth camera interpolation (`lerp`)
 - Automatic tilemap-centering on start
 
 ## Future Work / Risks (Global)

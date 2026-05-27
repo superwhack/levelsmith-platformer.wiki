@@ -10,7 +10,7 @@ _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
 * [Game Manager]{ADD LINK}
-* [Camera Controller]{ADD LINK}
+* [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 
 ***
 

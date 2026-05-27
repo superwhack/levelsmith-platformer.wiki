@@ -19,7 +19,7 @@ This system replaces multiple camera controllers with a single unified state-bas
 ## Related Controls
 
 ### Editor Mode
-- `WASD` → Move camera (optional currently disabled in code)
+- `WASD`or arrow keys → Move camera
 - Mouse at screen edges → Move camera
 - Mouse wheel or + and - keys → Zoom in/out
 

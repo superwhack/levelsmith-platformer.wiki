@@ -33,16 +33,15 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 * **Tile Grid**: The main canvas where tiles can be placed and deleted.
 * **Preview Tile**: A transparent version of the current tile type the user is placing.
+* **Tools**: Different tools can be selected with different functionalities, the cursor tool allows for the placement of objects, and the brush tool can be used to drag place tiles on the screen.
 ***
 
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Implement the Cursor tool for selecting and editing objects.
-2. Implement UI components to switch tools and brush tiles/objects.
-3. Implement exporting the level into a file folder.
-4. Implement importing a level from a file folder.
+1. Implement exporting the level into a file folder.
+2. Implement importing a level from a file folder.
 
 **Risks:**
 * The Tile types are distinguished by an atlas source ID. This must be in synchronization with the global TileType enumerator. Desync issues may result otherwise.

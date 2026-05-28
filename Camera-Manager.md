@@ -12,9 +12,9 @@ It supports:
 This system replaces multiple camera controllers with a single unified state-based camera.
 
 ## Connected Systems
-- `MasterManager` (state switching signals)
-- `Player` CharacterBody2D
-- `TileMap` System
+- [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
+- [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
+- [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
 
 ## Related Controls
 

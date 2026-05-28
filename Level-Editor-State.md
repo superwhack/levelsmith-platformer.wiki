@@ -17,9 +17,14 @@ _List of connecting/parent/subsystems._
 ## Related Controls
 _List of related controls._
 
-**Key(s):** 
-* **Left-Click**: Places the brush's currently selected tile in the clicked position.
-* **Right-Click**: Deletes a tile in the clicked position.
+**Brush:** 
+* **Left-Click**: Places the brush's currently selected tile in the clicked cell.
+* **Right-Click**: Deletes a tile in the clicked cell.
+* **Click & Drag**: Places/deletes tiles in the hovered cell as long as the player holds.
+
+**Cursor:**
+* **Left-Click**: Places the brush's currently selected entity in the clicked cell.
+* **Right-Click**: Deletes an entity in the clicked cell.
 ***
 
 ## Bugs
@@ -40,8 +45,9 @@ _List of known bugs. Be descriptive but keep it brief!_
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Implement exporting the level into a file folder.
-2. Implement importing a level from a file folder.
+1. Implement the box brush for placing and deleting tiles in a rectangular area.
+2. Implement exporting the level into a file folder.
+3. Implement importing a level from a file folder.
 
 **Risks:**
 * The Tile types are distinguished by an atlas source ID. This must be in synchronization with the global TileType enumerator. Desync issues may result otherwise.

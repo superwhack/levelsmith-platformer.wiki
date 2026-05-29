@@ -41,6 +41,7 @@ _List of features and descriptions within system._
 * Player touches different tile types to interact with them
 * Depending on the type, the player encounters a different effect
 * Tiles can currently only be interacted with by landing on top of them
+* When falling or walking out of bounds, the player is force killed.
 
 **Modifiable Values:**
 * Different stats (movement speed, fall speed, jump height, FPS, coyote time, and air control) are all present

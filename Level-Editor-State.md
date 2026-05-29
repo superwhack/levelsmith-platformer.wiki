@@ -42,7 +42,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 ## Feature List / Breakdown of Features
 
 * **Tile Grid**: The main canvas where tiles can be placed and deleted. Tiles and entities cannot be placed outside of this grid.
-* **Preview Tile**: A transparent version of the current tile type the user is placing.
+* **Preview Tile**: A transparent version of the current tile type the user is placing. Dynamically filled on level creation/load based on world size.
 * **Tools**: Different tools can be selected with different functionalities, the cursor tool allows for the placement of objects, and the brush tool can be used to drag place tiles on the screen.
 ***
 

@@ -22,6 +22,11 @@ _List of related controls._
 * **Right-Click**: Deletes a tile in the clicked cell.
 * **Click & Drag**: Places/deletes tiles in the hovered cell as long as the player holds.
 
+**Box Brush:**
+* **Click & Drag**: Highlights a box-shaped area.
+* **Release Left-Click**: Draws the brush tile in every cell within the box.
+* **Release Right-Click**: Deletes any tiles within the box.
+
 **Cursor:**
 * **Left-Click**: Places the brush's currently selected entity in the clicked cell.
 * **Right-Click**: Deletes an entity in the clicked cell.
@@ -45,7 +50,6 @@ _List of known bugs. Be descriptive but keep it brief!_
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Implement the box brush for placing and deleting tiles in a rectangular area.
 2. Implement exporting the level into a file folder.
 3. Implement importing a level from a file folder.
 

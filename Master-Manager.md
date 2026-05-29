@@ -33,6 +33,7 @@ _List of features and descriptions within system._
 
 **Feature Name:**
 * Description of feature (break into bullet points)
+* Contains the world size of the level as a Vector2i.
 
 ***
 

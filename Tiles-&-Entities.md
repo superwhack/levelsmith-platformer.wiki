@@ -22,8 +22,7 @@ Tiles are terrain-based blocks, while entities have modifiable properties and ex
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bounce tiles can be interacted with from the sides, when it should only be the top.
-* Death tiles don't K.O. the player from underneath.
+None Currently
 ***
 
 ## Feature List / Breakdown of Features

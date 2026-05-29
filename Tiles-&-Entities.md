@@ -35,10 +35,9 @@ _List of features and descriptions within system._
 * Ice: Causes the player to slide with low friction while standing on it.
 * Sticky: Slows the player's physics while standing on it.
 * Bounce: Boosts the player's height with a force upon contact.
+* Slope: A tile with an angled surface that allows the player to travel up or down without jumping. Can be rotated before placing.
 
 **Entities:**
-* Slope: A tile with an angled surface that allows the player to travel up or down without jumping. 
-   * Properties: Rotation
 * Goal: An endpoint for the level. The player must be able to reach this entity for the level to be verified.
 * Spawnpoint: The point where the player spawns in the game state.
    * Limit: 1
@@ -58,7 +57,9 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Cause the death tile to reset the level scene on impact.
+Create enemies and their logic
+Create a menu that opens when completing the level
+Potentially add directional collisions to the bounce tile
 
 **Risks:**
 * Tiles and Entities must not be able to overwrite each other through editing.

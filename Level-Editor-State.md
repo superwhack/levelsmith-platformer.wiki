@@ -28,8 +28,9 @@ _List of related controls._
 * **Release Right-Click**: Deletes any tiles within the box.
 
 **Cursor:**
-* **Left-Click**: Places the brush's currently selected entity in the clicked cell.
+* **Left-Click**: Places the brush's currently selected entity in the clicked cell. Access the property menu of entities.
 * **Right-Click**: Deletes an entity in the clicked cell.
+* **Click & Drag**: Move any tile or object around to move it on the canvas.
 ***
 
 ## Bugs

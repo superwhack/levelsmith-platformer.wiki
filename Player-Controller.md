@@ -1,7 +1,7 @@
 ## System Summary
 The player control is what enables the player to move and interact with the level they've built in the testing mode.
 
-The player controller is what handles player input in the testing mode as well as how the player interacts with the environment existing in the level, it is what handles the logic when certain tile types are hit and all of the different values that can be modified in the editor pertaining to the player (speed, jump height, etc).
+The player controller is what handles player input in the testing mode as well as how the player interacts with the environment existing in the level, it is what handles the logic when certain tile types are hit and all of the different values that can be modified in the editor pertaining to the player (speed, jump height, etc). There are also four different movement presets available for the player, allowing users to easily set their movement type.
 
 ***
 
@@ -46,6 +46,7 @@ _List of features and descriptions within system._
 **Modifiable Values:**
 * Different stats (movement speed, fall speed, jump height, FPS, coyote time, and air control) are all present
 * Modifying the values changes how the player moves around in the level
+* Four different presets for easily setting between movement presets for the player.
 
 ***
 

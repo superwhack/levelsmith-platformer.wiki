@@ -43,7 +43,13 @@ _List of known bugs. Be descriptive but keep it brief!_
 ## Feature List / Breakdown of Features
 
 * **Tile Grid**: The main canvas where tiles can be placed and deleted. Tiles and entities cannot be placed outside of this grid. Dynamically filled on level creation/load based on world size.
-* **Preview Tile**: A transparent version of the current tile type the user is placing. Fills the entire box area when using the box brush.
+* **Preview Tile**: A transparent version of the current tile type the user is placing.
+  * Preview tiles will ill the entire highlighted area when using the box brush.
+  * Appears with a red modulate if on an invalid placement area, following these conditions:
+      * Being out of bounds
+      * Hovering over an entity with the brush tool
+      * Hovering over a tile with the cursor tool
+  * Entities are not highlighted when inside a box brush preview area.
 * **Tools**: Different tools can be selected with different functionalities, the cursor tool allows for the placement of objects, and the brush tool can be used to drag place tiles on the screen.
 ***
 

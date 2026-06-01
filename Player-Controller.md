@@ -56,7 +56,6 @@ _List and description of upcoming work/risks._
 1. Death Logic
 2. Using FPS to make animations
 3. Changing hitbox to a rectangle.
-4. Tying modifiable values into the export variables
 
 **Risks:**
 * Due to how collision detection currently works, the hitbox for the player is still a circle and not a rectangle, currently I am not aware of a fix for collision detection so it doesn't mess up when dealing with a flat hitbox.

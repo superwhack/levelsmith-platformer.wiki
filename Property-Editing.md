@@ -20,6 +20,7 @@ _List of related controls._
 
 **Key(s):**
 * Mouse click(cursor tool): when an entity is clicked with the cursor tool selected, open the property editor
+* Sliders: When the sliders are dragged, change the related values
 ***
 
 ## Bugs
@@ -35,6 +36,7 @@ _List of features and descriptions within system._
 **Property Menu:**
 * Pop up menu on the side of the screen
 * Shows the name of the node
+* Sliders to change values
 * Has a close button to close the menu
 
 ***
@@ -43,7 +45,7 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Add editable properties that do have an effect on entities
+1. Add similar property functionality for the enemies
 
 **Risks:**
 * Risk 1

@@ -1,6 +1,6 @@
 ## System Summary
 All in-game objects are split into 2 categories: ******Tiles****** and ******Entities******. Below is a list of each and their function.
-Tiles are terrain-based blocks, while entities have modifiable properties and exist as sub-scenes.
+Tiles are terrain-based blocks, while entities have modifiable properties and can potentially exist as sub-scenes.
 
 ***
 

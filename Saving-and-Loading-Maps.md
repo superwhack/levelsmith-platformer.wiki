@@ -24,11 +24,13 @@ _List of known bugs. Be descriptive but keep it brief!_
 _List of features and descriptions within system._
 
 **Saving:**
-* Creates a scene from the tile map node in the resource folder
+* Creates a scene from the tile map node in the resource folder.
+* Saves the scene into the user's AppData folder.
 
 **Loading:**
-* Adds the scene in the resource folder to the scene tree
-* Deletes the already loaded scene if there is one
+* The scene file is loaded into the game manager when the play state begins.
+* When the scene loads, the game manager attempts to find the player node and set its movement stats.
+* Deletes the already loaded scene if there is one.
 ***
 
 ## Future Work / Risks

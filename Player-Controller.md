@@ -21,6 +21,7 @@ _List of related controls._
 * **Space:** Jump if on ground, or if there's enough Coyote Time left
 * **A:** Move Left
 * **D:** Move Right
+* **S:** Drop down through One-Way tiles
 * **P:** Pause / Unpause game
 ***
 

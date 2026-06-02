@@ -23,9 +23,9 @@ _List of related controls._
 * **Click & Drag**: Places/deletes tiles in the hovered cell as long as the player holds.
 
 **Box Brush:**
-* **Click & Drag**: Highlights a box-shaped area.
-* **Release Left-Click**: Draws the brush tile in every cell within the box.
-* **Release Right-Click**: Deletes any tiles within the box.
+* **Click & Drag**: Highlights a box-shaped area. (Left-Click for placement, Right-click for deletion)
+* **Release Click**: Sets the highlighted area and awaits a confirmation input.
+* **Spacebar**: Confirms and triggers the tile placement/deletion action.
 
 **Cursor:**
 * **Left-Click**: Places the brush's currently selected entity in the clicked cell. Access the property menu of entities.

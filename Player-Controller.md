@@ -41,7 +41,7 @@ _List of features and descriptions within system._
 **Player Interaction:**
 * Player touches different tile types to interact with them
 * Depending on the type, the player encounters a different effect
-* Tiles can currently only be interacted with by landing on top of them
+* All tiles except death tiles can only be interacted with by landing on top of them
 * When falling or walking out of bounds, the player is force killed.
 
 **Modifiable Values:**

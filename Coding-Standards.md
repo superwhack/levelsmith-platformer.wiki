@@ -144,7 +144,7 @@ func myOtherFunc():
 * Focus on modularity
 * Any function that encounters an error condition should return 0 for debugging.
 * **NEVER** use “$NodeName” to get a reference to a node.
-* **ALMOST ALWAYS** use @export to reference another node in a scene.
-* **AVOID** navigating the tree in code multiple times if not absolutely necessary.
+* **ALWAYS** use @export to reference nodes in predictable places.
+* **AVOID** navigating the tree in code if not absolutely necessary.
 * **NEVER** optimize prematurely. **BUT DON’T THROW CAUTION TO THE WIND**.
 * Use scenes like prefabs wherever possible.

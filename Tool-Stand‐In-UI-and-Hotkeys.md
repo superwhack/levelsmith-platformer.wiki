@@ -1,5 +1,5 @@
 ## System Summary
-A basic toolbar for changing the user's current tool and selecting from a grouping of tiles, along with available hotkeys, allowing for quick swapping of tools and tiles.
+A basic toolbar for changing the user's current tool and selecting from a grouping of tiles, along with available hotkeys, allowing for quick swapping of tools and tiles. Tool bar dynamically scales per each button in it and content changes based off of editing tool selected.
 ***
 
 ## Connected Systems
@@ -18,7 +18,7 @@ _List of related controls._
 
 * C: Swaps the current tool to the Cursor tool.
 
-* 1-6: Swaps between tiles.
+* 1-7: Swaps between tiles.
 
 ***
 
@@ -41,9 +41,9 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Implementing a full toolbar
-2. Creating inputs in the input map and replacing lines in EditorManager.gd
-3. Adding better visuals around the buttons for tools and tiles
+1. Creating inputs in the input map and replacing lines in EditorManager.gd
+2. Adding better visuals around the buttons for tools and tiles
+3. Hook up tile bar/hot bar states to change to get keybinds to work for entities/props
 
 **Risks:**
 * New scripts for tile switching and tool switching were created that were not originally part of the UML, but have since been integrated into the Editor Manager UML.

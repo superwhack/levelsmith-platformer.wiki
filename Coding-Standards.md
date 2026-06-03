@@ -104,6 +104,7 @@ func add_nums(x: int, y: int) -> int:
 # BUG: [Description of bug]
 # TODO: [Description of work that still needs to be done]
 # STRETCH: [Short description of stretch goal that would go here]
+# WARNING: [Short description of potential problem]
 ```
 
 ***

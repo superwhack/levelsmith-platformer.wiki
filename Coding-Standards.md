@@ -41,7 +41,7 @@ func example_function_name():
 class BaseEnemyClass
 ```
 
-**Files/Scenes/Scripts:** 
+**Files/Scenes/Scripts/Nodes:** 
 * Name: PascalCase
 ```
 res://LevelFolder

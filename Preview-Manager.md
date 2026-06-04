@@ -6,6 +6,11 @@ Handles the "preview tile map", which is a transparent tile map in front of the 
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
+## Bugs
+
+* None
+***
+
 ## Feature List / Breakdown of Features
 _List of features and descriptions within system._
 

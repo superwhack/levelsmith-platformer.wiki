@@ -6,7 +6,7 @@ The Master Manager handles transitioning between the different states of the pro
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Level Editor](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Editor-State)
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
 **Subsystems:**
 * [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)

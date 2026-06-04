@@ -8,7 +8,7 @@ Entities (Player and enemies) can be selected and have their properties changed.
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Editor-State)
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Cursor Tool](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Stand%E2%80%90In-UI-and-Hotkeys)
 
 **Subsystems:**

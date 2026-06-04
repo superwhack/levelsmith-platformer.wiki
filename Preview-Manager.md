@@ -18,3 +18,21 @@ _List of features and descriptions within system._
 * Preview tiles will cover the entire box area when using the box brush tool.
 * Preview area will freeze after releasing the mouse, and then clear upon the placement/deletion of the tiles.
 * Preview appears red when deleting in a box area.
+
+## Future Work / Risks
+_List and description of upcoming work/risks._
+
+**Future Work:**
+1. Implement tiles placed in editor carrying over to play mode
+2. Implement saving and loading of maps
+
+**Risks:**
+* Risk 1
+***
+
+## Miscellaneous Notes
+_A place for miscellaneous notes pertaining to this system._
+
+* Note 1
+    * Subnote 1
+* Note 2

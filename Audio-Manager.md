@@ -26,6 +26,8 @@ The Audio Manager controls all audio being played, with the music and sound effe
 * If files don't exist, fallback is handled with default sound effects during gameplay
 * Basic sound effects play during editing (To be added)
 
+All audio files that can be added by the user:
+PlayerDeath, PlayerJump, Victory, EnemyDeath, LevelMusic
 ***
 
 ## Future Work / Risks

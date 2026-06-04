@@ -7,6 +7,7 @@ _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+***
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_

@@ -21,20 +21,18 @@ _List of related controls._
 * C: Use cursor tool
 
 **Tile Keys:**
-* 1. Solid
-* 2. Death
-* 3. One-Way
-* 4. Ice
-* 5. Sticky
-* 6. Bounce
-* 7. Slope
-***
+* 1: Solid
+* 2: Death
+* 3: One-Way
+* 4: Ice
+* 5: Sticky
+* 6: Bounce
+* 7: Slope
 
 **Entity Keys:**
-* 1. Goal
-* 2. Player
-* 3. Patrolling Enemy
-***
+* 1: Goal
+* 2: Player
+* 3: Patrolling Enemy
 
 **Prop Keys:**
 * 1-5: Props 1 to 5

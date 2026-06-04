@@ -36,3 +36,10 @@ _List of features and descriptions within system._
 **Risks:**
 * Image loading is based on the file path in the res directory. Moving files could cause reference problems if this script isn't updated accordingly.
 ***
+
+## Miscellaneous Notes
+_A place for miscellaneous notes pertaining to this system._
+
+* Note 1
+    * Subnote 1
+* Note 2

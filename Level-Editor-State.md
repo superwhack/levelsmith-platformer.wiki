@@ -11,7 +11,7 @@ _List of connecting/parent/subsystems._
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 
 **Subsystems:**
-* [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
 ***
 
 ## Related Controls

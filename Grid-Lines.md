@@ -6,7 +6,7 @@ The Grid Lines is a simple TileMapLayer that simply holds the grid lines in each
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Level Editor State](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_

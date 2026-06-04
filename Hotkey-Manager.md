@@ -43,3 +43,20 @@ _List of related controls._
 
 * None
 ***
+
+## Feature List / Breakdown of Features
+
+* **Hotkeys**: Hotkeys for each tile, entity, prop, and tool for easy switching.
+***
+
+## Future Work / Risks
+
+**Future Work:**
+1. None
+
+**Risks:**
+* None
+***
+
+## Miscellaneous Notes
+* None

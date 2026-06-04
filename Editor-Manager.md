@@ -19,20 +19,7 @@ _List of connecting/parent/subsystems._
 ## Related Controls
 _List of related controls._
 
-**Brush:** 
-* **Left-Click**: Places the brush's currently selected tile in the clicked cell.
-* **Right-Click**: Deletes a tile in the clicked cell.
-* **Click & Drag**: Places/deletes tiles in the hovered cell as long as the player holds.
-
-**Box Brush:**
-* **Click & Drag**: Highlights a box-shaped area. (Left-Click for placement, Right-click for deletion)
-* **Release Click**: Sets the highlighted area and awaits a confirmation input.
-* **Spacebar**: Confirms and triggers the tile placement/deletion action.
-
-**Cursor:**
-* **Left-Click**: Places the brush's currently selected entity in the clicked cell. Access the property menu of entities.
-* **Right-Click**: Deletes an entity in the clicked cell.
-* **Click & Drag**: Move any tile or object around to move it on the canvas.
+While the Editor Manager does not have any controls itself, controls related to tools and modifying the grid are under Tool Manager, whereas hotkeys for switching tools are under Hokey Manager.
 ***
 
 ## Bugs

@@ -6,7 +6,7 @@ The Audio Manager controls all audio being played, with the music and sound effe
 
 **Connecting Systems:**
 * [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
-* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Editor-State)
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
 ## Related Controls
 

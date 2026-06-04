@@ -9,6 +9,11 @@ _List of connecting/parent/subsystems._
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
 
+## Bugs
+
+* None
+***
+
 ## Feature List / Breakdown of Features
 _List of features and descriptions within system._
 

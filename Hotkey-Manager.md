@@ -10,6 +10,7 @@ _List of connecting/parent/subsystems._
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
 * [Tile Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Manager)
 * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
+***
 
 ## Related Controls
 _List of related controls._

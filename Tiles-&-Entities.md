@@ -7,7 +7,7 @@ Tiles are terrain-based blocks, while entities have modifiable properties and ca
 ## Connected Systems
 
 **Connecting Systems:**
-* [Editor State](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Editor-State)
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
 **Subsystems:**
 * [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)

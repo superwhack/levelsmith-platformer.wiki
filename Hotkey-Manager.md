@@ -12,11 +12,6 @@ _List of connecting/parent/subsystems._
 * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 ***
 
-## Bugs
-
-* None
-***
-
 ## Related Controls
 _List of related controls._
 
@@ -42,4 +37,9 @@ _List of related controls._
 
 **Prop Keys:**
 * 1-5: Props 1 to 5
+***
+
+## Bugs
+
+* None
 ***

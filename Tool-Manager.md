@@ -6,7 +6,7 @@ The Tool Manager handles changing tools, handling inputs, rotation, and object s
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Level Editor State](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Editor-State)
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Editor-State)
 
 **Subsystems:**
 * [Tile Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Manager)

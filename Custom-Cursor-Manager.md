@@ -36,7 +36,8 @@ _List of features and descriptions within system._
 ## Future Work / Risks
 
 **Future Work:**
-1. Make the selector frame appear red when deleting entities.
+1. Make the selector frame appear red when deleting entities and using box deletion.
+2. Fix "cyan" state to enable when the hold timer reaches 0.
 
 **Risks:**
 * Image loading is based on the file path in the res directory. Moving files could cause reference problems if this script isn't updated accordingly.

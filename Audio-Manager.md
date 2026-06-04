@@ -34,6 +34,7 @@ PlayerDeath, PlayerJump, Victory, EnemyDeath, LevelMusic
 
 **Future Work:**
 1. Adding in the proper sound effects and music for building and testing, everything right now is temporary.
+2. Moving the read audio into the level's folder inside LevelSmith_Labs folder.
 
 **Risks:**
 * If the user puts in a file that's not .mp3 or .wav, it won't work.

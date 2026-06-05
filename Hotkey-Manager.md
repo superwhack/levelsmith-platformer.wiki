@@ -7,9 +7,6 @@ _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
-* [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
-* [Tile Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Manager)
-* [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 ***
 
 ## Related Controls
@@ -52,7 +49,7 @@ _List of related controls._
 ## Future Work / Risks
 
 **Future Work:**
-1. None
+1. More hotkeys may need to be added, especially when doing a more polish and quality of life focused passthrough. 
 
 **Risks:**
 * None

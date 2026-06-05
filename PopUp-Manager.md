@@ -1,7 +1,7 @@
 ## System Summary
 _Descriptive summary of what the system is and what it does._
 
-Here is where a description of the system will go.
+The PopUp Manager handles the creation and display of custom popup templates in the editor. It is primarily used for displaying error messages to the user, but it can also be used to display other types of messages as well (Templates and code would need to be created for more popUp types). 
 ***
 
 ## Connected Systems
@@ -31,8 +31,11 @@ _List of known bugs. Be descriptive but keep it brief!_
 ## Feature List / Breakdown of Features
 _List of features and descriptions within system._
 
-**Feature Name:**
-* Description of feature (break into bullet points)
+**Error Popup:**
+* Popup message for errors that can be called anywhere in the script at long as a reference to PopUpManager exists
+* Greys out project behind popup and prevents interaction until resolved
+* Default generic message if no parameters filled out during creation
+* Popup scales with content inside
 
 ***
 
@@ -40,7 +43,7 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Item 1
+1. Create new popup templates for other message types (if needed).
 
 **Risks:**
 * Risk 1
@@ -49,6 +52,4 @@ _List and description of upcoming work/risks._
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Note 1
-    * Subnote 1
-* Note 2
+* Code exists for a popup stack, but is currently commented out.

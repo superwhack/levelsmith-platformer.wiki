@@ -6,10 +6,13 @@ The Master Manager handles transitioning between the different states of the pro
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+This system only consists of subsystems.
 
 **Subsystems:**
-* [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+* [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
+* [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
+* [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 ***
 
 ## Related Controls
@@ -25,15 +28,14 @@ _List of related controls._
 _List of known bugs. Be descriptive but keep it brief!_
 
 * The transition to the play scene does not fully close the edit scene, so tiles from there are invisible but can be interacted with. This will likely be fixed when carrying over tiles is implemented.
-* Bug 2
 ***
 
 ## Feature List / Breakdown of Features
 _List of features and descriptions within system._
 
 **Feature Name:**
-* Description of feature (break into bullet points)
-* Contains the world size of the level as a Vector2i.
+* **State Switch**: Switches the state from editing/playing. This sets all flags and scenes as the user may expect when switching.
+* **Saving and Loading Tilemaps**: Saves and loads tilemaps from their resource in the user folder.
 
 ***
 
@@ -41,8 +43,7 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Implement tiles placed in editor carrying over to play mode
-2. Implement saving and loading of maps
+1. Implement saving and loading of maps
 
 **Risks:**
 * Risk 1

@@ -9,7 +9,7 @@ The player controller is what handles player input in the testing mode as well a
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Game Manager]{ADD LINK}
+* [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 
 ***
@@ -55,9 +55,8 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Death Logic
-2. Using FPS to make animations
-3. Changing hitbox to a rectangle.
+1. Using FPS to make animations
+2. Changing hitbox to a rectangle.
 
 **Risks:**
 * Due to how collision detection currently works, the hitbox for the player is still a circle and not a rectangle, currently I am not aware of a fix for collision detection so it doesn't mess up when dealing with a flat hitbox.

@@ -29,7 +29,7 @@ _List and description of upcoming work/risks._
 1. None.
 
 **Risks:**
-* The only current risk might be the way that the GridLines.gd retrieves the MasterManager.tscn, as it is done kind of roughly.
+* The only current risk might be the way that the GridLines.gd retrieves the MasterManager.tscn, as it needs to grab the MasterManager while in the MasterManager scene.
 ***
 
 ## Miscellaneous Notes

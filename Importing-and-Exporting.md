@@ -32,6 +32,17 @@ None
 * Read a CSV file and copy all of it's data into the current tileSet, including rotations
 * If the player is present, make sure the EditorManager knows it
 
+**CSV Structure:**
+* Exact copy of the tileSet, with the tiles being represented by their ID integer (-1 for no tile, 0 solid, etc.)
+* All sceneCollections additionally have a vertical bar separating their entity's ID and what scene they are.
+* All slopes additionally have a vertical bar separating their ID from their rotation when applicable
+**JSON Structure:**
+* Enemy data goes first
+  * Stores location of enemy in tileSet
+  * Stores all associated enemy properties
+* Player data is next
+  * Stores all player properties
+
 ***
 
 ## Future Work / Risks

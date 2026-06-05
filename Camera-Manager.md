@@ -35,7 +35,7 @@ This system replaces multiple camera controllers with a single unified state-bas
 
 ## Future Work / Risks (Global)
 
-- + and - zoom is currently missing
+
 
 ## Miscellaneous Notes
 

@@ -1,0 +1,52 @@
+## System Summary
+The user can import the level from a folder stored locally on their computer, they can also export a level to this folder to enable easy sharing of all assets and data.
+***
+
+## Connected Systems
+**Connecting Systems:**
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+* [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
+
+## Related Controls
+
+**Key(s): \ (UK:#)**
+* Temporary key for saving to Level01
+**Key(s): ]**
+* Temporary key for loading from Level01
+***
+
+## Bugs
+None
+***
+
+## Feature List / Breakdown of Features
+
+**New Level Creation:**
+* Create file structure for new level at specified location in user's Roaming folder
+* Copy over all default assets into the files so the user can easily see what they should change.
+**Exporting:**
+* Copy over all player data into a JSON file and save it.
+* Copy over all tile data into a CSV file, including rotation if applicable, then save it.
+**Importing:**
+* Read a JSON file and set up the player's properties to match the data.
+* Read a CSV file and copy all of it's data into the current tileSet, including rotations
+* If the player is present, make sure the EditorManager knows it
+
+***
+
+## Future Work / Risks
+
+**Future Work:**
+1. Importing doesn't change world size yet since we don't have a level of a different size to test with.
+2. Without enemies being implemented, they aren't included in the JSON yet.
+3. A proper menu with buttons to save/load from.
+4. Copy assets from the specified import to replace current sprites and assets, not done since I'm not sure of the final structure inside the Godot project yet.
+
+**Risks:**
+* Adding more information requires adding more to save.
+***
+
+## Miscellaneous Notes
+_A place for miscellaneous notes pertaining to this system._
+
+* None

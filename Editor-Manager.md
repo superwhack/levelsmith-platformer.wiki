@@ -14,6 +14,10 @@ _List of connecting/parent/subsystems._
 * [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
+  * [Tiles Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-Manager)
+  * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
+* [Custom Cursor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Custom-Cursor-Manager)
+
 ***
 
 ## Related Controls

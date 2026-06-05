@@ -6,7 +6,7 @@ It supports:
 - Free camera movement in editor mode (WASD + edge scrolling + panning)
 - Smooth player-follow camera in play mode
 - Zoom in/out using mouse wheel or + and - key
-- level boundary clamping to prevent losing the level view
+- Level boundary clamping based on world size
 - State switching through a global game state system
 
 This system replaces multiple camera controllers with a single unified state-based camera.
@@ -14,14 +14,14 @@ This system replaces multiple camera controllers with a single unified state-bas
 ## Connected Systems
 - [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 - [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
-- [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
 
 ## Related Controls
 
 ### Editor Mode
-- `WASD`or arrow keys → Move camera
+- `WASD` or arrow keys → Move camera
 - Mouse at screen edges → Move camera
 - Mouse wheel or + and - keys → Zoom in/out
+- Middle mouse button and dragging moves
 
 ### Play Mode
 - Camera follows player automatically
@@ -35,9 +35,7 @@ This system replaces multiple camera controllers with a single unified state-bas
 
 ## Future Work / Risks (Global)
 
-- `EDIT` / `PLAY` state switching
-- WASD camera movement
-- Player-follow camera mode
+- + and - zoom is currently missing
 
 ## Miscellaneous Notes
 

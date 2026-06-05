@@ -10,7 +10,7 @@ This system only consists of subsystems.
 
 **Subsystems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
-* [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
+* [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 ***

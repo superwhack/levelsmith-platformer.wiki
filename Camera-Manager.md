@@ -3,7 +3,7 @@
 The Camera System controls how the game camera behaves in both Editor Mode (`EDIT`) and Play Mode (`PLAY`) using a single `Camera2D` node.
 
 It supports:
-- Free camera movement in editor mode (WASD + edge scrolling)
+- Free camera movement in editor mode (WASD + edge scrolling + panning)
 - Smooth player-follow camera in play mode
 - Zoom in/out using mouse wheel or + and - key
 - level boundary clamping to prevent losing the level view

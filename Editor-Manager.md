@@ -12,7 +12,7 @@ _List of connecting/parent/subsystems._
 
 **Subsystems:**
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
-  * [Tiles Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-Manager)
+  * [Tile Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Manager)
   * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 * [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)

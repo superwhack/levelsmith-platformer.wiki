@@ -12,12 +12,14 @@
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 * [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
 * [Import Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Importing-and-Exporting)
-* [Saving and Loading Maps](https://github.com/superwhack/levelsmith-platformer/wiki/Saving-and-Loading-Maps)
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 
 **UI**
 * [PopUp Manager](https://github.com/superwhack/levelsmith-platformer/wiki/PopUp-Manager)
 * [Main Menu](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
+
+**Misc**
+* [Saving and Loading Maps](https://github.com/superwhack/levelsmith-platformer/wiki/Saving-and-Loading-Maps)
 
 ## Editor
 **Misc**

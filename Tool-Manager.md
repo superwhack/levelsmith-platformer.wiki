@@ -1,5 +1,5 @@
 ## System Summary
-The Tool Manager handles changing tools, handling inputs, rotation, and object selection. 
+The Tool Manager is a child of the Editor Manager, and handles variables that are shared between its children, changing of tools, rotating and selection of objects, and user inputs.
 ***
 
 ## Connected Systems

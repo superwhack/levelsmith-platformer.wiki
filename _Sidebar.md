@@ -14,9 +14,7 @@
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
-
 * [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
     * [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
-
 
 ## Game

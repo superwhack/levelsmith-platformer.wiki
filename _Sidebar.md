@@ -7,6 +7,7 @@
 * [Page Template](https://github.com/superwhack/levelsmith-platformer/wiki/Systems-Page-Template-(replace-with-system-name))
 
 ## Universal
+**Managers**
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 * [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
@@ -14,6 +15,9 @@
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 * [PopUp Manager](https://github.com/superwhack/levelsmith-platformer/wiki/PopUp-Manager)
 * [Saving and Loading Maps](https://github.com/superwhack/levelsmith-platformer/wiki/Saving-and-Loading-Maps)
+
+**UI**
+* [Main Menu](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
 
 ## Editor
 **Misc**
@@ -29,5 +33,8 @@
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
 * [Custom Cursor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Custom-Cursor-Manager)
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
+* [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
 
 ## Game
+* [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
+* [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)

@@ -7,7 +7,7 @@ A basic toolbar for changing the user's current tool and selecting from a groupi
 **Parent System:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
-** Connected System(s):**
+**Connected System(s):**
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
 * [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 

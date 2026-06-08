@@ -22,9 +22,6 @@
 * [Saving and Loading Maps](https://github.com/superwhack/levelsmith-platformer/wiki/Saving-and-Loading-Maps)
 
 ## Editor
-**Misc**
-* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
-
 **Tiles & Entities**
 * [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
 * [Tile Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Manager)
@@ -36,6 +33,9 @@
 * [Custom Cursor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Custom-Cursor-Manager)
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
 * [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
+
+**Misc**
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
 ## Game
 **Managers**

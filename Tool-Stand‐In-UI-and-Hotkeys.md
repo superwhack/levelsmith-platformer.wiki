@@ -5,20 +5,22 @@ A basic toolbar for changing the user's current tool and selecting from a groupi
 ## Connected Systems
 
 **Parent System:**
-* [Level Editor State](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Editor-State)
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+
+** Connected System(s):**
+* [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
+* [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+
+
 ***
 
 ## Related Controls
 _List of related controls._
 
 **Key(s):**
-* Z: Swaps the current tool to the Brush tool.
+Controls can be found within the [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager), and the functionality for tool and tile switching can be found in [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager).
 
-* X: Swaps the current tool to the Box Brush tool.
 
-* C: Swaps the current tool to the Cursor tool.
-
-* 1-7: Swaps between tiles.
 
 ***
 
@@ -41,12 +43,10 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Creating inputs in the input map and replacing lines in EditorManager.gd
-2. Adding better visuals around the buttons for tools and tiles
-3. Hook up tile bar/hot bar states to change to get keybinds to work for entities/props
+1. Adding better visuals around the buttons for tools and tiles
 
 **Risks:**
-* New scripts for tile switching and tool switching were created that were not originally part of the UML, but have since been integrated into the Editor Manager UML.
+* None anymore.
 ***
 
 ## Miscellaneous Notes

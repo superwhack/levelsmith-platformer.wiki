@@ -2,7 +2,7 @@
 * [Home](https://github.com/superwhack/levelsmith-platformer/wiki)
 * [Coding Standards](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
 
-# Resources
+**Resources**
 * [Page Template](https://github.com/superwhack/levelsmith-platformer/wiki/Systems-Page-Template-(replace-with-system-name))
 
 ## Universal

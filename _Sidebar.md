@@ -1,5 +1,5 @@
 ## Home
-**Important**
+**Misc**
 * [Home](https://github.com/superwhack/levelsmith-platformer/wiki)
 * [Coding Standards](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
 
@@ -38,5 +38,8 @@
 * [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
 
 ## Game
+**Managers**
 * [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
+
+**Misc**
 * [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)

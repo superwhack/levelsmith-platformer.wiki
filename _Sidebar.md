@@ -1,7 +1,6 @@
 ## Home
 * [Home](https://github.com/superwhack/levelsmith-platformer/wiki)
 * [Coding Standards](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
-
 **Resources**
 * [Page Template](https://github.com/superwhack/levelsmith-platformer/wiki/Systems-Page-Template-(replace-with-system-name))
 
@@ -15,6 +14,7 @@
 * [Saving and Loading Maps](https://github.com/superwhack/levelsmith-platformer/wiki/Saving-and-Loading-Maps)
 
 ## Editor
+
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)

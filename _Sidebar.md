@@ -1,6 +1,7 @@
 ## Home
 * [Home](https://github.com/superwhack/levelsmith-platformer/wiki)
 * [Coding Standards](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+
 **Resources**
 * [Page Template](https://github.com/superwhack/levelsmith-platformer/wiki/Systems-Page-Template-(replace-with-system-name))
 
@@ -14,14 +15,18 @@
 * [Saving and Loading Maps](https://github.com/superwhack/levelsmith-platformer/wiki/Saving-and-Loading-Maps)
 
 ## Editor
-
+**Misc**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
-* [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
-* [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
+
+**Tiles & Entities**
 * [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
-* [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
 * [Tile Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Manager)
+* [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
+* [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
+
+**Tools**
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
 * [Custom Cursor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Custom-Cursor-Manager)
+* [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
 
 ## Game

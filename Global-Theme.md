@@ -13,7 +13,7 @@ The Global Theme is a [Theme](https://docs.godotengine.org/en/stable/classes/cla
 **Subsystems:**
 
 Theme Types
-* [Tool Button](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* [Tool Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Button)
 ***
 
 ## Related Controls

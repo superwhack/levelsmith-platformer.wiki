@@ -71,7 +71,7 @@ var dollars: int
 var cents: int
 
 # My unrelated variable
-const myUnrelatedVariable = 42
+const MY_UNRELATED_VARIABLE = 42
 ```
 
 **Functions:**

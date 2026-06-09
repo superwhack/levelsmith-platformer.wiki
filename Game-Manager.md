@@ -54,5 +54,4 @@ _List and description of upcoming work/risks._
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* No
-    * Notes
+* None.

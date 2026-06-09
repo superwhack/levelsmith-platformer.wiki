@@ -36,6 +36,19 @@ _List of features and descriptions within system._
 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+**variableOne : Type** = Description of this variable.
+
+**variableTwo : Type** = Description of this variable.
+
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+**func my_function(number : int, word : str) -> [return]**: Description of this function.
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

@@ -46,6 +46,4 @@ _List of features and descriptions within system._
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Note 1
-    * Subnote 1
-* Note 2
+* None.

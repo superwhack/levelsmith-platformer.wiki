@@ -46,12 +46,10 @@ _List and description of upcoming work/risks._
 1. Implement saving and loading of maps
 
 **Risks:**
-* Risk 1
+* None
 ***
 
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Note 1
-    * Subnote 1
-* Note 2
+* None

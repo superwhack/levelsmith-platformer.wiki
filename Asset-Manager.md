@@ -37,8 +37,7 @@ _List of related controls._
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 1
-* Bug 2
+* None.
 ***
 
 ## Feature List / Breakdown of Features
@@ -70,12 +69,10 @@ _List and description of upcoming work/risks._
 1. Adding functionality for audio files to be replaced
 
 **Risks:**
-* Risk 1
+* None.
 ***
 
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Note 1
-    * Subnote 1
-* Note 2
+* None.

@@ -35,7 +35,7 @@
 * [Custom Cursor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Custom-Cursor-Manager)
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
 * [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
-* [Asset Manager] (
+* [Asset Manager] (https://github.com/superwhack/levelsmith-platformer/wiki/Asset-Manager)
 
 **Misc**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)

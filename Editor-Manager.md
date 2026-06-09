@@ -31,8 +31,7 @@ While the Editor Manager does not have any controls itself, controls related to 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 1
-* Bug 2
+* Notes.
 ***
 
 ## Feature List / Breakdown of Features
@@ -66,6 +65,4 @@ _List and description of upcoming work/risks._
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Note 1
-    * Subnote 1
-* Note 2
+* None.

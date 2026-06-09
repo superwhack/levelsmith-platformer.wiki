@@ -32,7 +32,7 @@ enum ExampleEnum {
 * Name: snake_case
 * Parameters: camelCase
 ```
-func example_function_name():
+func example_function_name(var importantNumber):
 ```
 
 **Classes:** 

@@ -29,9 +29,11 @@ None
 **Exporting:**
 * Copy over all player data into a JSON file and save it.
 * Copy over all tile data into a CSV file, including rotation if applicable, then save it.
+* Copy over all files in `user://Assets`, which contains all the level's custom assets.
 **Importing:**
 * Read a JSON file and set up the player's properties to match the data.
 * Read a CSV file and copy all of it's data into the current tileSet, including rotations
+* Copy the assets directory in the level's folder into `user://Assets`
 * If the player is present, make sure the EditorManager knows it
 
 **CSV Structure:**

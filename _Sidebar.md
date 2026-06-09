@@ -18,6 +18,7 @@
 * [PopUp Manager](https://github.com/superwhack/levelsmith-platformer/wiki/PopUp-Manager)
 * [Main Menu](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
 * [Global Theme](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Theme)
+  * [Tool Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Button)
 
 **Misc**
 * [Saving and Loading Maps](https://github.com/superwhack/levelsmith-platformer/wiki/Saving-and-Loading-Maps)

@@ -11,7 +11,7 @@ _List of connecting/parent/subsystems._
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
 **Subsystems:**
-* [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* None
 ***
 
 ## Related Controls

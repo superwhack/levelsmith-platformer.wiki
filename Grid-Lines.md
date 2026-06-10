@@ -21,6 +21,20 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`masterManager: Node2D`** = An exported reference to the master manager.
+* **`gridSize: Vector2i`** = The level width and height, stored in a Vector2i to be as accurate as possible.
+
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func fill_grid_lines() -> void`**: Fills in the grid lines tile map with grid lines.
+
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

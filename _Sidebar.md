@@ -46,3 +46,4 @@
 
 **Misc**
 * [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
+* [Enemies](https://github.com/superwhack/levelsmith-platformer/wiki/Enemies)

@@ -52,6 +52,35 @@ _List of known bugs. Be descriptive but keep it brief!_
 * **Hotkey Manager**: Allows the user to easily swap tools or objects based on the hotkey they press. Switching objects is as easy as using the number keys, while switching tools is easy as using Z, X, or C.
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+**tileSet : TileMapLayer** = A reference to the main tile set and tile map, where objects are placed in.
+
+**previewTileSet: TileMapLayer** = A reference to the tile set and tile map, where previews of placements of objects are shown.
+
+**isValidated: bool** = A boolean that tells whether the level has been validated (beaten) as it currently is.
+
+**isPlaceable: bool** = A boolean that tells whether the currently highlighted cell can be placed within.
+
+**playerExists: bool** = A boolean that tells whether the player exists in the editing scene.
+
+**goalExists: bool** = A boolean that tells whether a goal exists in the editing scene.
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+**func change_current_hotbar(newState: Global.HotbarState) -> void**: Changes the object hotbar.
+
+**func get_grid_mouse_position(mousePosition: Vector2) -> Vector2**: Returns a Vector2 of the current cell the mouse is in.
+
+**func check_out_of_bounds(mousePosition: Vector2i) -> bool**: Returns whether the mouse is considered out of bounds of the grid.
+
+**func open_asset_manager() -> void**: Opens up the asset manager, and pauses the editing scene. 
+
+
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

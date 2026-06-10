@@ -8,10 +8,10 @@ The PopUp Manager handles the creation and display of custom popup templates in 
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Name of connected system]No connected systems
+* No connected systems
 
 **Subsystems:**
-* [Name of subsystem]No subsystems
+* No subsystems
 ***
 
 ## Related Controls
@@ -24,8 +24,7 @@ _List of related controls._
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 1
-* Bug 2
+* No bugs
 ***
 
 ## Feature List / Breakdown of Features
@@ -46,7 +45,7 @@ _List and description of upcoming work/risks._
 1. Create new popup templates for other message types (if needed).
 
 **Risks:**
-* Risk 1
+* No risks
 ***
 
 ## Miscellaneous Notes

@@ -13,7 +13,7 @@ _List of connecting/parent/subsystems._
 * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 
 **Subsystems:**
-* [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* None
 ***
 
 ## Related Controls

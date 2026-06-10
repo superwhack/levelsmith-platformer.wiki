@@ -24,16 +24,20 @@ _List of known bugs. Be descriptive but keep it brief!_
 * When landed on, the player defeats them and gets a bounce, larger if they're holding jump.
 * When run into from another direction, the player takes damage.
 * All enemy types have properties that can be adjusted.
+
 **Patrolling Enemy:**
 * Property Ground Speed: Controls how fast the enemy moves on the ground.
 * Property Restricted: Controls if the enemy turns when it would pass over an empty tile.
+
 **Shooting Enemy:**
 * Property Direction: Controls the direction that the enemy is shooting.
 * Property Fire Rate: Controls how fast the enemy fires.
 * Property Shot Speed: Controls the speed of the projectiles the enemy fires.
+
 **Flying Enemy:**
 * Property Flying Speed: Controls the speed the enemy is flying at.
 * Property Endpoint: Sets the second point the enemy will fly to and from.
+
 **Stationary Enemy:**
 * Property Floating: Controls if the enemy has gravity applied or if it hovers.
 

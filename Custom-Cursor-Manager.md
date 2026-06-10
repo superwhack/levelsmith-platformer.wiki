@@ -39,7 +39,7 @@ _Name the most important variables, their type, and what their purpose is_
 * **`invalidSprite : Sprite2D`** = An X icon that appears when hovering over an unplaceable area.
 * **`selectorFrame : Sprite2D`** = A frame indicator that highlights the cell the mouse hovers over.
 * **`selectorState : enum`** = Dictates the state of the selector frame.
-**currentMousePosition : Vector2** = Where the mouse is at any given time.
+* **`currentMousePosition : Vector2`** = Where the mouse is at any given time.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._

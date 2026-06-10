@@ -49,6 +49,8 @@ _Name of the most important functions, their parameters, and what they do._
 
 **func my_function(number : int, word : str) -> [return]**: Description of this function.
 
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

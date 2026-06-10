@@ -8,10 +8,10 @@ The PopUp Manager handles the creation and display of custom popup templates in 
 _List of connecting/parent/subsystems._
 
 **Connecting Systems:**
-* [Name of connected system](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* [Name of connected system]No connected systems
 
 **Subsystems:**
-* [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* [Name of subsystem]No subsystems
 ***
 
 ## Related Controls

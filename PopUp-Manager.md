@@ -38,6 +38,18 @@ _List of features and descriptions within system._
 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`ERROR_TEMPLATE: PackedScene`** = A preloaded and constant template for the popup message. 
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func create_error_popup(title: String, body: String) -> void`**: Creates an new popup with the given _title_ and _body_ for the message.
+
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

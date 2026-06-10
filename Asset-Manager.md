@@ -62,6 +62,44 @@ _List of features and descriptions within system._
 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+**filePath: String** = A file path containing where assets will be stored and retrieved.
+
+**mainTileMap: TileMapLayer** = A reference to the main tile map.
+
+**previewTileSet: TileMapLayer** = A reference to the preview tile set and tile map.
+
+**tileTypes: Array[String]** = An array of all the tile names/types. Set immediately. 
+
+**entityTypes: Array[String]** = An array of all the entity names/types. Set immediately.
+
+**animations: Array[String]** = An array of all the animations. Set immediately. 
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+**func generate_buttons(folder: String, container: VBoxContainer, type: AssetItem.AssetType) -> void**: Generates a button per asset type that is specified.
+
+**func find_image(imageName: String, currentDirectory: String) -> Image**: Finds an imageName from the currentDirectory.
+
+**func find_image_in_folder(folderPath: String) -> Image**: Returns the first image found in folderPath.
+
+**func validate_image(image: Image) -> bool**: Determines if image is valid based on multiple criteria.
+
+**func get_animation_from_folder(folderPath: String) -> Array[Image]**: Returns an array with all images in the folder, expected to be a series of sprites for an animation, within the given folderPath.
+
+**func clear_imagae() -> DirAccess**: Clears all stored image assets.
+
+**func replace_image(newImagePath: String) -> void**: Replaces the currently selected image at the given newImagePath.
+
+**func find_file_by_name(targetFileName: String, currentDirectory: String = filePath) -> String**: Searches for a targetFileName in currentDirectory.
+
+**func find_directory_by_name(targetDirectoryName: String, currentDirectory: String = filePath) -> String**: Searches for the targetDirectoryName within a currentDirectory.
+
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

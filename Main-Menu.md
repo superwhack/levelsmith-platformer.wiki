@@ -31,7 +31,7 @@ Allows you to import a level through a filepath. A button allows you to open fil
 Add Functionality to buttons, currently functionality described in the wiki is desired functionality. No functionality Currently exists, nor is there any way to access this scene from the game. 
 
 **Risks:**
-*None
+None
 ***
 
 ## Miscellaneous Notes

@@ -21,7 +21,7 @@ Controls are as listed in the Tool Manager, as this manager simply handles the a
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 1
+* No Bugs
 ***
 
 ## Feature List / Breakdown of Features

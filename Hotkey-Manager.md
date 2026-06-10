@@ -5,8 +5,14 @@ A script to handle key inputs corresponding to various actions.
 ## Connected Systems
 _List of connecting/parent/subsystems._
 
-**Connecting Systems:**
+**Parent System:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+
+**Connecting System(s):**
+* [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
+* [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
+
+
 ***
 
 ## Related Controls

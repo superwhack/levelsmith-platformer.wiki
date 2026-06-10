@@ -46,6 +46,20 @@ _List of related controls._
 * **Hotkeys**: Hotkeys for each tile, entity, prop, and tool for easy switching.
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`editorManager: Node2D`** = An exported reference to the editor manager.
+* **`toolManager: Node2D`** = An exported reference to the tool manager.
+* **`entityManager: Node2D`** = An exported reference to the entity manager.
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func _unhandled_key_input(event: InputEvent) -> void`**: Takes in the _input_ from the user to determine what hotkey they are currently using based on other states.
+
+***
+
 ## Future Work / Risks
 
 **Future Work:**

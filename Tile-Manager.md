@@ -36,7 +36,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. 
+* None
 
 
 **Risks:**

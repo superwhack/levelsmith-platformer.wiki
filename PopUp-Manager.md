@@ -18,7 +18,7 @@ _List of connecting/parent/subsystems._
 _List of related controls._
 
 **Key(s): (key)**
-* Description of control
+* No controls
 ***
 
 ## Bugs

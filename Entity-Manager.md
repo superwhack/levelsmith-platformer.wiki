@@ -28,6 +28,20 @@ _List of known bugs. Be descriptive but keep it brief!_
 * **Cursor Tool**: The Cursor tool can be clicked on the grid to place or delete entities. When clicking on an entity, it will also open up the property menu, allowing for specific properties to be tweaked freely. It can also be held on an entity to drag them around on the grid. 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`editorManager: Node2D`** = An exported reference to the editor manager.
+* **`variableTwo : Type`** = Description of this variable.
+
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func my_function(number : int, word : str) -> [return]`**: Description of this function.
+
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

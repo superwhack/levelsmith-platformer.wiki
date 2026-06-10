@@ -32,6 +32,30 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`editorManager: Node2D`** = An exported reference to the editor manager.
+* **`toolManager: Node2D`** = An exported reference to the tool manager.
+* **`tileSet: TileMapLayer`** = An exported reference to the main tile set/map.
+* **`previewTile: TileMapLayer`** = An exported reference to the preview tile set/map.
+
+* **`brushObject: int`** = An onready variable for the ID of the brush object.
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func place_tile(clickPosition : Vector2) -> void`**: Places down the selected brush tile on the position that the user clicks, using _clickPosition_.
+
+* **`func delete_tile(clickPosition : Vector2) -> void`**: Deletes the tile on the position that the user clicks, using _clickPosition_.
+
+* **`func box_place(firstCorner: Vector2, secondCorner: Vector2) -> void`**: Places all of the tiles within a given _firstCorner_ and _secondCorner_.
+
+* **`func box_delete(firstCorner: Vector2, secondCorner: Vector2) -> void`**: Deletes all the tiles within a given _firstCorner_ and _secondCorner_.
+
+
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

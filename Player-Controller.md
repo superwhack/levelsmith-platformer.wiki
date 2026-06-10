@@ -74,7 +74,7 @@ _Name of the most important functions, their parameters, and what they do._
 
 **func jump() -> void**: Handles the jumping of the player based on the jumpHeight.
 
-**func take_damage(amount: int) -> void**: Deals damage to the player based on their health, and if their health is <= 0, executes die().
+**func take_damage(amount: int) -> void**: Deals *amount* damage to the player based on their health, and if their health is <= 0, executes die().
 
 **func detect_tiles() -> void**: Detect the object the player is touching, including enemies or tiles, and apply the correct effects based on that collision.
 

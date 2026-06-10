@@ -86,7 +86,7 @@ _Name of the most important functions, their parameters, and what they do._
 
 **func find_image_in_folder(folderPath: String) -> Image**: Returns the first image found in _folderPath_.
 
-**func validate_image(image: Image) -> bool**: Determines if _image _is valid based on multiple criteria.
+**func validate_image(image: Image) -> bool**: Determines if _image_ is valid based on multiple criteria.
 
 **func get_animation_from_folder(folderPath: String) -> Array[Image]**: Returns an array with all images in the folder, expected to be a series of sprites for an animation, within the given _folderPath_.
 
@@ -94,9 +94,9 @@ _Name of the most important functions, their parameters, and what they do._
 
 **func replace_image(newImagePath: String) -> void**: Replaces the currently selected image at the given _newImagePath_.
 
-**func find_file_by_name(targetFileName: String, currentDirectory: String = filePath) -> String**: Searches for a _targetFileName _in _currentDirectory_.
+**func find_file_by_name(targetFileName: String, currentDirectory: String = filePath) -> String**: Searches for a _targetFileName_ in _currentDirectory_.
 
-**func find_directory_by_name(targetDirectoryName: String, currentDirectory: String = filePath) -> String**: Searches for the _targetDirectoryName _within a _currentDirectory_.
+**func find_directory_by_name(targetDirectoryName: String, currentDirectory: String = filePath) -> String**: Searches for the _targetDirectoryName_ within a _currentDirectory_.
 
 ***
 

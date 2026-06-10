@@ -50,6 +50,26 @@ None
 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`levelPath: String`** = The path of the exporting level.
+* **`defaultPath: String`** = The default path of assets for cloning.
+
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func make_new_level(name: String) -> void`**: Create a new level with the given _name_ in the levelPath folder.
+
+* **`func export_level(tileSet: TileMapLayer, playerData: Panel, worldSize: Vector2) -> void`**: Exports the current level using the _tileSet_, with any specific player changes using _playerData_, and the world size using _worldSize_. Tile data is stored in a CSV file, while player data is stored in JSON. 
+
+* **`func import_level(tileSet: TileMapLayer, playerData: Panel, directory: String) -> int`**: Imports a level from the given _directory_ to the tile map using _tileSet_, along with the player data from _playerData_. Tile data is grabbed from a CSV file, while more in-depth data, such as the player information, is taken from a JSON.
+
+* **`func clone_data(directory: String) -> void`**: Clones all data from the default folders so that there are basic assets when creating a new level. 
+
+***
+
 ## Future Work / Risks
 
 **Future Work:**

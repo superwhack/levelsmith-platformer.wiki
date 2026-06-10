@@ -39,6 +39,31 @@ _List of features and descriptions within system._
 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`editorManager: Node2D`** = An exported reference to the editor manager.
+* **`toolManager : Node2D`** = An exported reference to the tool manager.
+* **`gameManager: Node2D`** = An exported reference to the game manager.
+* **`audioManager: Node`** = An exported reference to the audio manager.
+* **`editorManagerCanvas: CanvasLayer`** = An exported reference to the UI for the editor manager.
+* **`gameManagerCanvas: CanvasLayer`** = An exported reference to the UI for the game manager.
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func level_complete() -> void`**: Puts the user back into the edit scene, and sets the level as validated.
+
+* **`func edit() -> void`**: Puts the user into the edit state. Sets the states of many nodes and components as appropriate for the edit state. 
+
+* **`func play() -> void`**: Puts the user into the play state. Sets the states of many nodes and components as appropriate for the play state. 
+
+* **`func save_tilemap() -> void`**: Saves the tile map as a scene file into the user folder. 
+
+* **`func load_tilemap() -> void`**: Loads the tile map located in the user folder. 
+
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

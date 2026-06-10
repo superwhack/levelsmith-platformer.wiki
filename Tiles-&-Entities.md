@@ -68,6 +68,4 @@ Potentially add directional collisions to the bounce tile
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Note 1
-    * Subnote 1
-* Note 2
+* No Notes

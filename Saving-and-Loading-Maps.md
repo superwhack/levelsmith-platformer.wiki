@@ -10,14 +10,13 @@ _List of connecting/parent/subsystems._
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 
 **Subsystems:**
-* [Name of subsystem](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
+* No subsystems
 ***
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 1
-* Bug 2
+* No bugs
 ***
 
 ## Feature List / Breakdown of Features
@@ -46,6 +45,4 @@ _List and description of upcoming work/risks._
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Note 1
-    * Subnote 1
-* Note 2
+* No notes

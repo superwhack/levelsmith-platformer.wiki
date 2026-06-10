@@ -36,16 +36,16 @@ _List of features and descriptions within system._
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-* **invalidSprite : Sprite2D** = An X icon that appears when hovering over an unplaceable area.
-* **selectorFrame : Sprite2D** = A frame indicator that highlights the cell the mouse hovers over.
-* **selectorState : enum** = Dictates the state of the selector frame.
+* **`invalidSprite : Sprite2D`** = An X icon that appears when hovering over an unplaceable area.
+* **`selectorFrame : Sprite2D`** = A frame indicator that highlights the cell the mouse hovers over.
+* **`selectorState : enum`** = Dictates the state of the selector frame.
 **currentMousePosition : Vector2** = Where the mouse is at any given time.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-**`func _process(delta : float) -> void`**: Updates the positions and behaviors selector frame and custom cursor every frame.
-**`func update_selector_state() -> void`**: Changes the state of the selector frame according to various conditions, such as erasing, moving or disappearing on invalid positions.
+* **`func _process(delta : float) -> void`**: Updates the positions and behaviors selector frame and custom cursor every frame.
+* **`func update_selector_state() -> void`**: Changes the state of the selector frame according to various conditions, such as erasing, moving or disappearing on invalid positions.
 
 ***
 

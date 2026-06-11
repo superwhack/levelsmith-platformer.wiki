@@ -45,13 +45,13 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 ## Important Variables
 
-**PropertyFile: Resource** = The property file that the enemy is drawing it's properties from..
+**`PropertyFile: Resource`** = The property file that the enemy is drawing it's properties from..
 
 ## Important Functions
 
-**func assign_script(id: String, position: Vector2i) -> void**: Assigns the script of the given ID (located in the Resources/Enemies folder) to an enemy at the given position.
+* **`func assign_script(id: String, position: Vector2i) -> void`**: Assigns the script of the given ID (located in the Resources/Enemies folder) to an enemy at the given position.
 
-**func apply_script(file: Resource) -> void**: Applies the effects of the given properties in the file to the enemy, this function is used by finding the enemy at the location specified in the script.
+* **`func apply_script(file: Resource) -> void`**: Applies the effects of the given properties in the file to the enemy, this function is used by finding the enemy at the location specified in the script.
 
 ***
 

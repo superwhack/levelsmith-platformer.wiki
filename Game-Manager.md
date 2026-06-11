@@ -42,19 +42,19 @@ _List of features and descriptions within system._
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-**enum playState { PLAY, PAUSE }** = The current state of the play scene, which can be paused by the user.
+* **`enum playState { PLAY, PAUSE }`** = The current state of the play scene, which can be paused by the user.
 
-**var player : CharacterBody2D** = A direct reference to the player, which is retrieved on scene start.
+* **`var player : CharacterBody2D`** = A direct reference to the player, which is retrieved on scene start.
 
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-**func start() -> void**: As of 6/10, simply gets the player and sets their movement preset. It also sets the process modes of the player and enemies to inherit that of its parent (the GameManager).
+* **`func start() -> void`**: As of 6/10, simply gets the player and sets their movement preset. It also sets the process modes of the player and enemies to inherit that of its parent (the GameManager).
 
-**func pause() -> void**: When the pause key is pressed, the scene's pause state swaps.
+* **`func pause() -> void`**: When the pause key is pressed, the scene's pause state swaps.
 
-**func reset() ->**: Reloads the level scene, restarting it completely. 
+* **`func reset() -> void`**: Reloads the level scene, restarting it completely. 
 
 ***
 

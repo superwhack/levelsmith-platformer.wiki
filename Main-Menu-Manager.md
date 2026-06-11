@@ -1,7 +1,5 @@
 ## System Summary
-The Editor State is where a user can make any changes to their level, whether placing tiles and objects, adjusting object properties, or exporting the level data.
-
-The EditorManager script controls all of these functions, as it is attached to a Node2D that parents all the constituent nodes and receives signals from the UI components.
+The Main Menu Manager handles all buttons, functions, and data relating to the main menu. The project will start with play and edit Node2Ds hidden, and the main menu Control node shown.
 ***
 
 ## Connected Systems
@@ -30,11 +28,20 @@ While the Editor Manager does not have any controls itself, controls related to 
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
+when holding left click on any button in main menu, the held down visual state is present until you release even when that buttons popup has appeared.
 
 * Notes.
 ***
 
 ## Feature List / Breakdown of Features
+New Level Button: shows the new level pop-up
+   - Create Button: as of now directly calls .edit() on menu manager, bringing the global state to EDIT
+   - Cancel Button: hides the new level pop-up
+
+Import Level Button: shows the import level pop-up
+   - Create Button: as of now shows the invalid file-path message since loading files is not implemented
+   - Cancel Button: hides the import level pop-up
+
 
 
 * **Tool Manager**: Different tools can be selected with different functionalities. The Brush and Box Brush tools are used to easily place down different tiles, while the Cursor tool is used to place, edit, and move entities.
@@ -55,28 +62,28 @@ _List of known bugs. Be descriptive but keep it brief!_
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-* **`tileSet : TileMapLayer`** = A reference to the main tile set and tile map, where objects are placed in.
+**tileSet : TileMapLayer** = A reference to the main tile set and tile map, where objects are placed in.
 
-* **`previewTileSet: TileMapLayer`** = A reference to the tile set and tile map, where previews of placements of objects are shown.
+**previewTileSet: TileMapLayer** = A reference to the tile set and tile map, where previews of placements of objects are shown.
 
-* **`isValidated: bool`** = A boolean that tells whether the level has been validated (beaten) as it currently is.
+**isValidated: bool** = A boolean that tells whether the level has been validated (beaten) as it currently is.
 
-* **`isPlaceable: bool`** = A boolean that tells whether the currently highlighted cell can be placed within.
+**isPlaceable: bool** = A boolean that tells whether the currently highlighted cell can be placed within.
 
-* **`playerExists: bool`** = A boolean that tells whether the player exists in the editing scene.
+**playerExists: bool** = A boolean that tells whether the player exists in the editing scene.
 
-* **`goalExists: bool`** = A boolean that tells whether a goal exists in the editing scene.
+**goalExists: bool** = A boolean that tells whether a goal exists in the editing scene.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-* **`func change_current_hotbar(newState: Global.HotbarState) -> void`**: Changes the object hotbar.
+**func change_current_hotbar(newState: Global.HotbarState) -> void**: Changes the object hotbar.
 
-* **`func get_grid_mouse_position(mousePosition: Vector2) -> Vector2`**: Returns a Vector2 of the current cell the mouse is in.
+**func get_grid_mouse_position(mousePosition: Vector2) -> Vector2**: Returns a Vector2 of the current cell the mouse is in.
 
-* **`func check_out_of_bounds(mousePosition: Vector2i) -> bool`**: Returns whether the mouse is considered out of bounds of the grid.
+**func check_out_of_bounds(mousePosition: Vector2i) -> bool**: Returns whether the mouse is considered out of bounds of the grid.
 
-* **`func open_asset_manager() -> void`**: Opens up the asset manager, and pauses the editing scene. 
+**func open_asset_manager() -> void**: Opens up the asset manager, and pauses the editing scene. 
 
 
 ***

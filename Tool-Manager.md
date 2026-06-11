@@ -46,6 +46,45 @@ _List of known bugs. Be descriptive but keep it brief!_
   * **Cursor Tool**: The Cursor tool can be clicked on the grid to place or delete entities. When clicking on a entity, it will also open up the property menu, allowing for specific properties to be tweaked freely. It can also be held on an entity to drag them around on the grid. 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`editorManager: Node2D`** = An exported reference to the editor manager.
+* **`entityManager: Node2D`** = An exported reference to the entity manager.
+* **`tileManager: Node2D`** = An exported reference to the tile manager.
+
+* **`tileSwitch: HBoxContainer`** = An exported reference to the object switching UI. 
+* **`propertyMenu: Panel`** = An exported reference to the entity property editing UI. 
+* **`previewTile: TileMapLayer`** = An exported reference to the preview tile map.
+
+* **`currentObjectRotation: int`** = The rotation of the currently selected object. Only applies to specific tiles and entities.
+* **`currentTool: Global.Tool`** = The current tool being used by the user.
+* **`boxBrushState: int`** = The current active state of the Box Brush. Unused when not using Box Brush.
+
+* **`prevEntity: int`** = The selected tile before dragging.
+* **`brushObject: int`** = The ID of the currently used object.
+
+* **`holdTimer: float`** = The time the user needs to hold left-click to pick up an entity.
+
+* **`firstBoxCorner: vector2`** = The first corner for when the user is Box Brushing.
+* **`secondBoxCorner: vector2`** = The second corner for when the user is Box Brushing.
+* **`isPainting: bool`** = Whether the user is currently painting on the grid.
+* **`isErasing: bool`** = Whether the user is currently erasing on the grid.
+* **`isMoving: bool`** = Whether the user is currently moving an entity.
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func _unhandled_input(event: InputEvent) -> void`**: Determines the current action the user is doing based on the tool, object, and _event_, and executes the correct function from their respective managers.
+
+* **`func update_brush_object(objectId: int) -> void`**: Change the currently selected object to the given _objectId_ if possible based on the current tool.
+
+* **`func change_tool(tool: Global.Tool) -> void`**: Changes the tool to the selected _tool_, modifying the UI and states to be correct for the new tool.
+
+* **`func rotate_object() -> void`**: Rotates an object before placing it down. Only applicable to specific tiles and entities.
+
+***
+
 ## Future Work / Risks
 _List and description of upcoming work/risks._
 

@@ -28,7 +28,8 @@ While the Editor Manager does not have any controls itself, controls related to 
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
-when holding left click on any button in main menu, the held down visual state is present until you release even when that buttons popup has appeared.
+When holding left click on any button in main menu, the held down visual state is present until you release even when that buttons popup has appeared.
+File Dialog input not getting read, cannot close or open files
 
 * Notes.
 ***
@@ -41,6 +42,9 @@ New Level Button: shows the new level pop-up
 Import Level Button: shows the import level pop-up
    - Create Button: as of now shows the invalid file-path message since loading files is not implemented
    - Cancel Button: hides the import level pop-up
+   - Browse Button: opens file dialog, doesn't have functionality at the moment
+
+Quit Button: exits the application
 
 
 

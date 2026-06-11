@@ -49,38 +49,22 @@ Quit Button: exits the application
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-**tileSet : TileMapLayer** = A reference to the main tile set and tile map, where objects are placed in.
+**masterManager: Node2D** = A reference to Master Manager.
 
-**previewTileSet: TileMapLayer** = A reference to the tile set and tile map, where previews of placements of objects are shown.
+**buttonNewLevel: Button** = A reference to New Level button in Main Menu Control Node.
+**buttonImportLevel: Button** = A reference to Import Level button in Main Menu Control Node.
+**buttonLoadExample: Button** = A reference to Load Example button in Main Menu Control Node.
+**buttonQuit: Button** = A reference to Quit button in Main Menu Control Node.
 
-**isValidated: bool** = A boolean that tells whether the level has been validated (beaten) as it currently is.
+**overlayNewLevel: ColorRect** = A reference to New Level ColorRect in Main Menu Control Node.
+**overlayImportLevel: ColorRect** = A reference to Import Level ColorRect in Main Menu Control Node.
 
-**isPlaceable: bool** = A boolean that tells whether the currently highlighted cell can be placed within.
+**buttonNewLevelCreate: Button** = A reference to New Level button child: create button.
+**buttonNewLevelCancel: Button** = A reference to New Level button child: cancel button.
+**fieldNewLevelName: LineEdit** = A reference to New Level button child: level name field.
+**fieldNewLevelX: LineEdit** = A reference to New Level button child: grid size X field.
+**fieldNewLevelY: LineEdit** = A reference to New Level button child: grid size Y field.
 
-**playerExists: bool** = A boolean that tells whether the player exists in the editing scene.
-
-**goalExists: bool** = A boolean that tells whether a goal exists in the editing scene.
-
-
-**masterManager: Node2D** = A reference to Master Manager
-
-**buttonNewLevel: Button** = A reference to New Level button in Main Menu Control Node
-**buttonImportLevel: Button** = A reference to Import Level button in Main Menu Control Node
-**buttonLoadExample: Button** = A reference to Load Example button in Main Menu Control Node
-**buttonQuit: Button** = A reference to Quit button in Main Menu Control Node
-
-# Overlays
-**overlayNewLevel: ColorRect** = A reference to New Level ColorRect in Main Menu Control Node
-**overlayImportLevel: ColorRect** = A reference to Import Level ColorRect in Main Menu Control Node
-
-# New level overlay children
-**buttonNewLevelCreate: Button** = A reference to New Level button child: create button
-**buttonNewLevelCancel: Button** = A reference to New Level button child: cancel button
-**fieldNewLevelName: LineEdit** = A reference to New Level button child: level name field
-**fieldNewLevelX: LineEdit** = A reference to New Level button child: grid size X field
-**fieldNewLevelY: LineEdit** = A reference to New Level button child: grid size Y field
-
-# Import level overlay children
 **buttonImportLevelCancel: Button**
 **buttonImportLevelOpen: Button**
 **buttonImportLevelBrowse: TextureButton**

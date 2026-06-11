@@ -21,6 +21,7 @@ _List of features and descriptions within system._
 * Visually reflects the user's current tool (Brush, Box Brush and Cursor)
 * Displays an X if the user is unable to place an object in the current cell.
 * Reverts to the cursor image when hovering on UI elements.
+* Takes Global State into account, if not in EDIT state -> mouse sprite is the basic cursor icon
 
 **Selector Frame:**
 * Snaps to the cell the user hovers on at any time.

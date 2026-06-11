@@ -110,13 +110,29 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-2. None at the moment, but more managers under Editor Manager may be added as needed.
+
+- New Level Overlay
+     - store values of name, x, and y fields to be used in a future function for creating a new level
+     - create some sort of pop-up or custom behavior for pressing create without the fields filled out
+
+- Import Level Overlay
+     - Fix file dialogue input issues
+     - allow for properly loading a custom level file
+
+- Level List
+     - All implementation of this needs to get done
+
 
 **Risks:**
-* The Tile types are distinguished by an atlas source ID. This must be in synchronization with the global TileType enumerator. Desync issues may result otherwise.
+
+
+- script bloated by references
+
+
 ***
 
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* None.
+
+- none.

@@ -46,23 +46,6 @@ Import Level Button: shows the import level pop-up
 
 Quit Button: exits the application
 
-
-
-* **Tool Manager**: Different tools can be selected with different functionalities. The Brush and Box Brush tools are used to easily place down different tiles, while the Cursor tool is used to place, edit, and move entities.
-  * **Tile Manager**: Manages the Brush and Box Brush tools, specifically how they place and delete tiles.
-  * **Entity Manager**: Manages the Cursor tool, and how it places, deletes, moves, and opens up the editing menu for properties of entities. 
-* **Grid Lines Manager**: Fills in the grid line TileMapLayer dynamically with grid line tiles. This scales with the world size.
-* **Preview Manager**: Shows a preview to the user when they have a tool and object selected, so that they can easily see where the object they are placing will go.
-  * Preview tiles will fill the entire highlighted area when using the box brush.
-  * Appears with a red modulate if on an invalid placement area, following these conditions:
-      * Being out of bounds
-      * Hovering over an entity with the brush tool
-      * Hovering over a tile with the cursor tool
-  * Entities are not highlighted when inside a box brush preview area.
-* **Custom Cursor Manager**: Handles the different custom cursors that replace the default cursor when in different states. A brush when using the Brush tool, a brush with a box when using the Box Brush tool, or a cursor when using the Cursor tool.
-* **Hotkey Manager**: Allows the user to easily swap tools or objects based on the hotkey they press. Switching objects is as easy as using the number keys, while switching tools is easy as using Z, X, or C.
-***
-
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
@@ -77,6 +60,34 @@ _Name the most important variables, their type, and what their purpose is_
 **playerExists: bool** = A boolean that tells whether the player exists in the editing scene.
 
 **goalExists: bool** = A boolean that tells whether a goal exists in the editing scene.
+
+
+**masterManager: Node2D** = A reference to Master Manager
+
+**buttonNewLevel: Button** = A reference to New Level button in Main Menu Control Node
+**buttonImportLevel: Button** = A reference to Import Level button in Main Menu Control Node
+**buttonLoadExample: Button** = A reference to Load Example button in Main Menu Control Node
+**buttonQuit: Button** = A reference to Quit button in Main Menu Control Node
+
+# Overlays
+**overlayNewLevel: ColorRect** = A reference to New Level ColorRect in Main Menu Control Node
+**overlayImportLevel: ColorRect** = A reference to Import Level ColorRect in Main Menu Control Node
+
+# New level overlay children
+**buttonNewLevelCreate: Button** = A reference to New Level button child: create button
+**buttonNewLevelCancel: Button** = A reference to New Level button child: cancel button
+**fieldNewLevelName: LineEdit** = A reference to New Level button child: level name field
+**fieldNewLevelX: LineEdit** = A reference to New Level button child: grid size X field
+**fieldNewLevelY: LineEdit** = A reference to New Level button child: grid size Y field
+
+# Import level overlay children
+**buttonImportLevelCancel: Button**
+**buttonImportLevelOpen: Button**
+**buttonImportLevelBrowse: TextureButton**
+**fieldImportLevelPath: LineEdit**
+**panelInvalidPath: PanelContainer**
+
+**fileExplorer: FileDialog**
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._

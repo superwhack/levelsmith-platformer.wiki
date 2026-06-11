@@ -28,10 +28,9 @@ While the Editor Manager does not have any controls itself, controls related to 
 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
-When holding left click on any button in main menu, the held down visual state is present until you release even when that buttons popup has appeared.
-File Dialog input not getting read, cannot close or open files
+*When holding left click on any button in main menu, the held down visual state is present until you release even when that buttons popup has appeared.
+*File Dialog input not getting read, cannot close or open files
 
-* Notes.
 ***
 
 ## Feature List / Breakdown of Features

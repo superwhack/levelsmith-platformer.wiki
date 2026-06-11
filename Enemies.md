@@ -60,8 +60,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 **Future Work:**
 1. Flying Enemy
 2. Stationary Enemy
-3. Shooting Enemy
-4. Give the patrolling enemy smoother movement down slopes
+3. Give the patrolling enemy smoother movement down slopes
 
 **Risks:**
 * None

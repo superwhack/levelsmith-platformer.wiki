@@ -52,23 +52,35 @@ _Name the most important variables, their type, and what their purpose is_
 **masterManager: Node2D** = A reference to Master Manager.
 
 **buttonNewLevel: Button** = A reference to New Level button in Main Menu Control Node.
+
 **buttonImportLevel: Button** = A reference to Import Level button in Main Menu Control Node.
+
 **buttonLoadExample: Button** = A reference to Load Example button in Main Menu Control Node.
+
 **buttonQuit: Button** = A reference to Quit button in Main Menu Control Node.
 
 **overlayNewLevel: ColorRect** = A reference to New Level ColorRect in Main Menu Control Node.
+
 **overlayImportLevel: ColorRect** = A reference to Import Level ColorRect in Main Menu Control Node.
 
 **buttonNewLevelCreate: Button** = A reference to New Level button child: create button.
+
 **buttonNewLevelCancel: Button** = A reference to New Level button child: cancel button.
+
 **fieldNewLevelName: LineEdit** = A reference to New Level button child: level name field.
+
 **fieldNewLevelX: LineEdit** = A reference to New Level button child: grid size X field.
+
 **fieldNewLevelY: LineEdit** = A reference to New Level button child: grid size Y field.
 
 **buttonImportLevelCancel: Button**
+
 **buttonImportLevelOpen: Button**
+
 **buttonImportLevelBrowse: TextureButton**
+
 **fieldImportLevelPath: LineEdit**
+
 **panelInvalidPath: PanelContainer**
 
 **fileExplorer: FileDialog**

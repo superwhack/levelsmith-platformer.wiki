@@ -61,6 +61,9 @@ _List of features and descriptions within system._
 **Asset image preview:**
 * A preview of what the selected asset's current image is
 
+**Error Messages:**
+* Pop up error messages show for unsuccessful processes
+
 ***
 
 ## Important Variables

@@ -54,29 +54,29 @@ _List of features and descriptions within system._
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-**groundSpeed : float** = The speed of the player when on the ground.
+* **`groundSpeed : float`** = The speed of the player when on the ground.
 
-**jumpheight : float** = The amount of tiles the player can jump.
+* **`jumpheight : float`** = The amount of tiles the player can jump.
 
-**airControl : float** = The amount of control the player has midair. 
+* **`airControl : float`** = The amount of control the player has midair. 
 
-**fallSpeed : float** = How quickly the player falls in air.
+* **`fallSpeed : float`** = How quickly the player falls in air.
 
-**coyoteTime : float** = How long after stepping off a platform the player can still jump.
+* **`coyoteTime : float`** = How long after stepping off a platform the player can still jump.
 
-**playerMovementPreset : PlayerMovementPreset** = The currently selected and applied player movement preset.
+* **`playerMovementPreset : PlayerMovementPreset`** = The currently selected and applied player movement preset.
 
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-**func run() -> void**: Handles left and right movement for the player, including deceleration when there is no input. The airControl variable also effects the movement speed of the player in air within this function.
+* **`func run() -> void`**: Handles left and right movement for the player, including deceleration when there is no input. The airControl variable also effects the movement speed of the player in air within this function.
 
-**func jump() -> void**: Handles the jumping of the player based on the jumpHeight.
+* **`func jump() -> void`**: Handles the jumping of the player based on the jumpHeight.
 
-**func take_damage(amount: int) -> void**: Deals *amount* damage to the player based on their health, and if their health is <= 0, executes die().
+* **`func take_damage(amount: int) -> void`**: Deals *amount* damage to the player based on their health, and if their health is <= 0, executes die().
 
-**func detect_tiles() -> void**: Detect the object the player is touching, including enemies or tiles, and apply the correct effects based on that collision.
+* **`func detect_tiles() -> void`**: Detect the object the player is touching, including enemies or tiles, and apply the correct effects based on that collision.
 
 ***
 

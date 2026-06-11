@@ -46,27 +46,27 @@ _List of features and descriptions within system._
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-**selectedEntity: Node2D** = The currently selected entity by the property menu.
+* **`selectedEntity: Node2D`** = The currently selected entity by the property menu.
 
-**playerSpeed: float** = The player speed, which will be reflected and editable in the property menu.
+* **`playerSpeed: float`** = The player speed, which will be reflected and editable in the property menu.
 
-**playerJumpHeight: float** = The player jump height, which will be reflected and editable in the property menu.
+* **`playerJumpHeight: float`** = The player jump height, which will be reflected and editable in the property menu.
 
-**playerAirControl: float** = The player air control, which will be reflected and editable in the property menu.
+* **`playerAirControl: float`** = The player air control, which will be reflected and editable in the property menu.
 
-**playerFallSpeed: float** = The player fall speed, which will be reflected and editable in the property menu.
+* **`playerFallSpeed: float`** = The player fall speed, which will be reflected and editable in the property menu.
 
-**playerCoyoteTime: float** = The player coyote time, which will be reflected and editable in the property menu.
+* **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
 
-**selectPreset: Resource** = The player movement preset, which is reflected and editable in the property menu.
+* **`selectPreset: Resource`** = The player movement preset, which is reflected and editable in the property menu.
 
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-**func _on_preset_options_item_selected(index: int) -> void**: A signal that sets the player's movement preset to the one indicated by the given _index_.
+* **`func _on_preset_options_item_selected(index: int) -> void`**: A signal that sets the player's movement preset to the one indicated by the given _index_.
 
-**func update_custom() -> void**: Loads the custom preset, and also updates it with any new values.
+* **`func update_custom() -> void`**: Loads the custom preset, and also updates it with any new values.
 
 ***
 

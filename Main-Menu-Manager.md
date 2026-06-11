@@ -51,6 +51,7 @@ _Name the most important variables, their type, and what their purpose is_
 
 **masterManager: Node2D** = A reference to Master Manager.
 
+
 **buttonNewLevel: Button** = A reference to New Level button in Main Menu Control Node.
 
 **buttonImportLevel: Button** = A reference to Import Level button in Main Menu Control Node.
@@ -59,9 +60,11 @@ _Name the most important variables, their type, and what their purpose is_
 
 **buttonQuit: Button** = A reference to Quit button in Main Menu Control Node.
 
+
 **overlayNewLevel: ColorRect** = A reference to New Level ColorRect in Main Menu Control Node.
 
 **overlayImportLevel: ColorRect** = A reference to Import Level ColorRect in Main Menu Control Node.
+
 
 **buttonNewLevelCreate: Button** = A reference to New Level button child: create button.
 
@@ -73,17 +76,19 @@ _Name the most important variables, their type, and what their purpose is_
 
 **fieldNewLevelY: LineEdit** = A reference to New Level button child: grid size Y field.
 
-**buttonImportLevelCancel: Button**
 
-**buttonImportLevelOpen: Button**
+**buttonImportLevelCancel: Button** = A reference to Import Level button child: cancel button.
 
-**buttonImportLevelBrowse: TextureButton**
+**buttonImportLevelOpen: Button** = A reference to Import Level button child: open button.
 
-**fieldImportLevelPath: LineEdit**
+**buttonImportLevelBrowse: TextureButton** = A reference to Import Level button child: browse button.
 
-**panelInvalidPath: PanelContainer**
+**fieldImportLevelPath: LineEdit** = A reference to Import Level button child: filepath field.
 
-**fileExplorer: FileDialog**
+**panelInvalidPath: PanelContainer** = A reference to Import Level button child: invalid path panel.
+
+
+**fileExplorer: FileDialog** = A File Dialog for opening file explorer
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._

@@ -53,6 +53,7 @@ _List of features and descriptions within system._
 
 **Load functionality:**
 * Ability for the player to load a file and replace the selected asset
+* If the player is missing even a default texture, it will be replaced by a missing texture.
 
 **Reset functionality:**
 * Ability for the user to reset the selected asset to its default asset

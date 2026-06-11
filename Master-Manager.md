@@ -48,6 +48,7 @@ _Name the most important variables, their type, and what their purpose is_
 * **`audioManager: Node`** = An exported reference to the audio manager.
 * **`editorManagerCanvas: CanvasLayer`** = An exported reference to the UI for the editor manager.
 * **`gameManagerCanvas: CanvasLayer`** = An exported reference to the UI for the game manager.
+* **`mainMenuControl: Control`** = An exported reference to the main menu control node.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
@@ -57,6 +58,8 @@ _Name of the most important functions, their parameters, and what they do._
 * **`func edit() -> void`**: Puts the user into the edit state. Sets the states of many nodes and components as appropriate for the edit state. 
 
 * **`func play() -> void`**: Puts the user into the play state. Sets the states of many nodes and components as appropriate for the play state. 
+
+* **`func main_menu() -> void`**: Puts the user into the menu state. Sets the states of many nodes and components as appropriate for the menu state. 
 
 * **`func save_tilemap() -> void`**: Saves the tile map as a scene file into the user folder. 
 

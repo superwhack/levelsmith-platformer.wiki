@@ -1,5 +1,5 @@
 ## System Summary
-The Shooting Enemy fires a projectile in
+The Shooting Enemy fires a projectile in a given direction consistently while in play mode, the projectiles fired damage the player if touched.
 ***
 
 ## Connected Systems

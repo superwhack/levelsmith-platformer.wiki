@@ -50,4 +50,5 @@
 * [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
 * [Enemies](https://github.com/superwhack/levelsmith-platformer/wiki/Enemies)
 * [Patrolling Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Patrolling-Enemy)
+* [Flying Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Flying-Enemy)
 * [Shooting Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Shooting-Enemy)

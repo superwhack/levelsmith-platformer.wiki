@@ -15,7 +15,7 @@ If the Global Theme is applied to a node, it also gets applied to all of that no
 
 Type Variations
 * [Tool Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Button)
-* [Tile Button]
+* [Tile Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Button)
 * [Text List Button](https://github.com/superwhack/levelsmith-platformer/wiki/Text-List-Button)
 ***
 

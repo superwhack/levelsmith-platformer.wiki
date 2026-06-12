@@ -1,11 +1,9 @@
 ## System Summary
-_Descriptive summary of what the system is and what it does._
 
 UI Bar displaying all placeable objects. The icons update based on the currently loaded assets.
 ***
 
 ## Connected Systems
-_List of connecting/parent/subsystems._
 
 **Connecting Systems:**
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
@@ -16,7 +14,6 @@ _List of connecting/parent/subsystems._
 ***
 
 ## Related Controls
-_List of related controls._
 
 **Key(s): (Mouse press)**
 * Click on the items within the UI bar to select which object is currently being placed
@@ -29,7 +26,6 @@ _List of known bugs. Be descriptive but keep it brief!_
 ***
 
 ## Feature List / Breakdown of Features
-_List of features and descriptions within system._
 
 **Object Buttons:**
 * Buttons for each placeable object
@@ -39,7 +35,6 @@ _List of features and descriptions within system._
 ***
 
 ## Important Variables
-_Name the most important variables, their type, and what their purpose is_
 
 * **`toolManager: Node2D`** = A reference to the tool manager.
 * **`editorManager: Node2D`** = A reference to the editor manager.
@@ -49,7 +44,6 @@ _Name the most important variables, their type, and what their purpose is_
 
 
 ## Important Functions
-_Name of the most important functions, their parameters, and what they do._
 
 * **`func _ready() -> [void]`**: Connects pressed signals for all tile buttons and prop buttons.
 * **`func display_tiles(visibility: bool) -> [void]`**: Toggles the visibility of the tile selection bar.
@@ -61,7 +55,6 @@ _Name of the most important functions, their parameters, and what they do._
 ***
 
 ## Future Work / Risks
-_List and description of upcoming work/risks._
 
 **Future Work:**
 1. Add functionality for changing the icons of the entities.
@@ -71,7 +64,6 @@ _List and description of upcoming work/risks._
 ***
 
 ## Miscellaneous Notes
-_A place for miscellaneous notes pertaining to this system._
 
 * Note 1
     * Subnote 1

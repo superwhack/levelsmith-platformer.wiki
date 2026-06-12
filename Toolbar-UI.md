@@ -25,8 +25,7 @@ _List of related controls._
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 1
-* Bug 2
+* None
 ***
 
 ## Feature List / Breakdown of Features

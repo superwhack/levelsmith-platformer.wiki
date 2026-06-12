@@ -9,9 +9,9 @@ Unlike Patrol enemies, Flying Enemies are not constrained to ground navigation a
 ## Connected Systems
 
 **Connecting Systems:**
-* Game Manager (handles reset / state transitions)
-* Property Menu (modifies speed and movement offset)
-* Entity Manager (spawning and saving enemies)
+* [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
+* [Property Editor](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
+* [Property Editor](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 * Resource System (FlyingPreset .tres files)
 
 **Subsystems:**

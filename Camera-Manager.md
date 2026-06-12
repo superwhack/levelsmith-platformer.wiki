@@ -60,6 +60,8 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func reset_camera() -> void`**: Resets the camera, and the player reference so that it has to be searched for again.
 
+* **`func refresh_bounds() -> void`**: Adjusts camera bounds to current grid size.
+
 * **`func try_find_player(delta: float) -> void`**: Searches for the first node in the "Player" group, which will be our player reference. Will only search up to maxPlayerSearchAttempts.
 
 * **`func _input() -> void`**: Handles middle mouse button inputs, and camera "sprinting" (panning faster while holding shift).

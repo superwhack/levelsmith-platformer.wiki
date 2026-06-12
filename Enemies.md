@@ -9,6 +9,8 @@ There are three different types of enemies that are children of the BaseEnemyCla
 **Connecting Systems:**
 * [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
 * [Property Editor](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
+**Subsystems:**
+* [Patrolling Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Patrolling-Enemy)
 
 ***
 

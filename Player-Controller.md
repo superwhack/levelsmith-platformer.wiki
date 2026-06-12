@@ -6,7 +6,6 @@ The player controller is what handles player input in the testing mode as well a
 ***
 
 ## Connected Systems
-_List of connecting/parent/subsystems._
 
 **Connecting Systems:**
 * [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
@@ -18,41 +17,37 @@ _List of connecting/parent/subsystems._
 _List of related controls._
 
 **Key(s):**
-* **Space:** Jump if on ground, or if there's enough Coyote Time left
-* **A:** Move Left
-* **D:** Move Right
-* **S:** Drop down through One-Way tiles
-* **P:** Pause / Unpause game
+* **Space:** Jump, if there's enough coyote time left then can jump in midair
+* **A or ←:** Move Left
+* **D or →:** Move Right
+* **S or ↓:** Drop down through One-Way tiles
 ***
 
 ## Bugs
-_List of known bugs. Be descriptive but keep it brief!_
 
-* None Currently
+* Player moves up slopes slower than normal movement
 ***
 
 ## Feature List / Breakdown of Features
-_List of features and descriptions within system._
 
 **Player Controlling:**
 * Player can jump and move around the environment
-* Friction and air control alter how quickly the player can accelerate or decelerate
+* Friction and air control alter how quickly the player can accelerate or decelerate on ice tiles or in midair
 
 **Player Interaction:**
-* Player touches different tile types to interact with them
-* Depending on the type, the player encounters a different effect
-* All tiles except death tiles can only be interacted with by landing on top of them
-* When falling or walking out of bounds, the player is force killed.
+* Player touches different tile types to interact with them.
+* Depending on the type, the player encounters a different effect.
+* All tiles except death tiles can only be interacted with by landing on top of them.
+* When moving out of bounds, the player is killed.
 
 **Modifiable Values:**
-* Different stats (movement speed, fall speed, jump height, FPS, coyote time, and air control) are all present
-* Modifying the values changes how the player moves around in the level
-* Four different presets for easily setting between movement presets for the player.
+* Different stats (movement speed, fall speed, jump height, FPS, coyote time, and air control) are all present.
+* Modifying the values changes how the player moves around in the level.
+* Four different presets for easily setting a movement preset for the player.
 
 ***
 
 ## Important Variables
-_Name the most important variables, their type, and what their purpose is_
 
 * **`groundSpeed : float`** = The speed of the player when on the ground.
 

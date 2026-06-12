@@ -23,10 +23,7 @@ While the Editor Manager does not have any controls itself, controls related to 
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-
-
-- When holding left click on any button in main menu, the held down visual state is present until you release even when that buttons popup has appeared.
-- File Dialog input not getting read, cannot close or open files
+- none.
 
 ***
 
@@ -68,9 +65,9 @@ _Name the most important variables, their type, and what their purpose is_
 
 **fieldNewLevelName: LineEdit** = A reference to New Level button child: level name field.
 
-**fieldNewLevelX: LineEdit** = A reference to New Level button child: grid size X field.
+**spinBoxNewLevelX: SpinBox** = A reference to New Level button child: grid size X SpinBox.
 
-**fieldNewLevelY: LineEdit** = A reference to New Level button child: grid size Y field.
+**spinBoxfieldNewLevelY: SpinBox** = A reference to New Level button child: grid size Y SpinBox.
 
 
 **buttonImportLevelCancel: Button** = A reference to Import Level button child: cancel button.
@@ -89,13 +86,13 @@ _Name the most important variables, their type, and what their purpose is_
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-**func change_current_hotbar(newState: Global.HotbarState) -> void**: Changes the object hotbar.
+**func import_level() -> void**: Currently shows incorrect file path message
 
-**func get_grid_mouse_position(mousePosition: Vector2) -> Vector2**: Returns a Vector2 of the current cell the mouse is in.
+**func import_cancel() -> void**: hides incorrect file path message & hides import overlay
 
-**func check_out_of_bounds(mousePosition: Vector2i) -> bool**: Returns whether the mouse is considered out of bounds of the grid.
+**func create_new_level() -> void**: ensures name, and x,y fields are correct types, call the masterManager.level_setup()
 
-**func open_asset_manager() -> void**: Opens up the asset manager, and pauses the editing scene. 
+**func exit_program() -> void**: closes the applications
 
 
 ***

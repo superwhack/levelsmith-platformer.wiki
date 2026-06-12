@@ -55,6 +55,8 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func level_complete() -> void`**: Puts the user back into the edit scene, and sets the level as validated.
 
+* **`func level_setup( levelName: String, newSize: Vector2i ) -> void`**: creates new level -> grid size area, name, create gridlines, adjust camera bounds, enter edit state ( calls edit() ).
+
 * **`func edit() -> void`**: Puts the user into the edit state. Sets the states of many nodes and components as appropriate for the edit state. 
 
 * **`func play() -> void`**: Puts the user into the play state. Sets the states of many nodes and components as appropriate for the play state. 

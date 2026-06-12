@@ -27,7 +27,7 @@
 **Tiles & Entities**
 * [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
 * [Tile Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Manager)
-* [Tilebar UI](https://github.com/superwhack/levelsmith-platformer/wiki/Toolbar-UI)
+* [Toolbar UI](https://github.com/superwhack/levelsmith-platformer/wiki/Toolbar-UI)
 * [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
 * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 

@@ -17,10 +17,15 @@ UI Bar displaying all placeable objects. The icons update based on the currently
 
 **Key(s): (Mouse press)**
 * Click on the items within the UI bar to select which object is currently being placed
+**Key(s): (Brush or Box Brush selected)**
+* Changes the tilebar to show tile selection.
+**Key(s): (Cursor selected)**
+* Changes the tilebar to show entity selection
+**Key(s): (Mouse press on dropdown)**
+* With the cursor selected, switches between entities and props being accessible
 ***
 
 ## Bugs
-_List of known bugs. Be descriptive but keep it brief!_
 
 * None
 ***

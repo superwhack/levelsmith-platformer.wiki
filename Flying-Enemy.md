@@ -11,7 +11,7 @@ Unlike Patrol enemies, Flying Enemies are not constrained to ground navigation a
 **Connecting Systems:**
 * [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
 * [Property Editor](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
-* [Property Editor](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
+* [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
 * Resource System (FlyingPreset .tres files)
 
 **Subsystems:**

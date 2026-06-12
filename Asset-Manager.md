@@ -1,11 +1,9 @@
 ## System Summary
-_Descriptive summary of what the system is and what it does._
 
 The asset manager is a menu that allows the user to import and use their own assets. 
 ***
 
 ## Connected Systems
-_List of connecting/parent/subsystems._
 
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
@@ -15,7 +13,6 @@ _List of connecting/parent/subsystems._
 ***
 
 ## Related Controls
-_List of related controls._
 
 **Key(s): (Asset Manager button press)**
 * Opens the Asset Manager and pauses background functionality
@@ -35,13 +32,11 @@ _List of related controls._
 ***
 
 ## Bugs
-_List of known bugs. Be descriptive but keep it brief!_
 
 * None.
 ***
 
 ## Feature List / Breakdown of Features
-_List of features and descriptions within system._
 
 **Asset tabs:**
 * Tabs containing the different asset lists
@@ -67,7 +62,6 @@ _List of features and descriptions within system._
 ***
 
 ## Important Variables
-_Name the most important variables, their type, and what their purpose is_
 
 * **`filePath: String`** = A file path containing where assets will be stored and retrieved.
 
@@ -82,7 +76,6 @@ _Name the most important variables, their type, and what their purpose is_
 * **`animations: Array[String]`** = An array of all the animations. Set immediately. 
 
 ## Important Functions
-_Name of the most important functions, their parameters, and what they do._
 
 * **`func generate_buttons(folder: String, container: VBoxContainer, type: AssetItem.AssetType) -> void`**: Generates a button per asset type that is specified.
 
@@ -105,7 +98,6 @@ _Name of the most important functions, their parameters, and what they do._
 ***
 
 ## Future Work / Risks
-_List and description of upcoming work/risks._
 
 **Future Work:**
 1. Adding functionality for audio files to be replaced
@@ -115,6 +107,5 @@ _List and description of upcoming work/risks._
 ***
 
 ## Miscellaneous Notes
-_A place for miscellaneous notes pertaining to this system._
 
 * None.

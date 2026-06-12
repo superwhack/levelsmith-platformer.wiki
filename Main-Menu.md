@@ -25,10 +25,29 @@ Allows you to name a level and set the height and width of the new level. Two bu
 ### Import Level Overlay
 Allows you to import a level through a filepath. A button allows you to open file explorer to select a file to import in. Open brings you to the editor state of the loaded level. Cancel closes the overlay and returns to the main menu
 
+***
+
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
+
+* **`buttonNewLevel : Button`** = An example of all references to buttons in the script.
+* **`overlayNewLevel : ColorRect`** = A reference to the overlay for creating a new level. Hidden by default.
+* **`fieldNewLevelName : LineEdit`** = A reference to the input field for creating a new level. 
+* **`spinBoxNewLevelX : SpinBox`** = A reference to the input field for setting a new level's horizontal size. Minimum is 2. Also has a Y equivalent.
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func _ready() -> void`**: Connects all buttons to functions through their pressing signals.
+* **`func create_new_level() -> void`**: Sends the level name and world size to Master Manager to create a new level. Creates an error popup if the user doesn't set a world name.
+
+***
+
 ## Future Work / Risks
 
 **Future Work:**
-Add Functionality to buttons, currently functionality described in the wiki is desired functionality. No functionality Currently exists, nor is there any way to access this scene from the game. 
+* Fill the "load level" panel with levels on the user's machine.
+* Make the "import level" button functional.
 
 **Risks:**
 None

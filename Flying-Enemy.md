@@ -107,8 +107,3 @@ Offset-based system was chosen instead of absolute coordinates to:
 - Make enemy placement reusable
 - Simplify editing in property menu
 - Avoid dependency on world coordinates in resources
-
-Movement is intentionally simple (no pathfinding) to ensure:
-- Predictability for level design
-- Easy debugging
-- Low performance cost

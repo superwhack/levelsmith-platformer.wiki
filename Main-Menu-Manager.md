@@ -80,8 +80,7 @@ _Name the most important variables, their type, and what their purpose is_
 
 **panelInvalidPath: PanelContainer** = A reference to Import Level button child: invalid path panel.
 
-
-**fileExplorer: FileDialog** = A File Dialog for opening file explorer
+**fileExplorer: FileDialog** = A reference to File Dialog for opening file explorer.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
@@ -103,16 +102,13 @@ _List and description of upcoming work/risks._
 **Future Work:**
 
 - New Level Overlay
-     - store values of name, x, and y fields to be used in a future function for creating a new level
      - create some sort of pop-up or custom behavior for pressing create without the fields filled out
 
 - Import Level Overlay
-     - Fix file dialogue input issues
      - allow for properly loading a custom level file
 
 - Level List
      - All implementation of this needs to get done
-
 
 **Risks:**
 

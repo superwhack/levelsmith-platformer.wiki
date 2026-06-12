@@ -62,14 +62,13 @@ UI Bar displaying all placeable objects. The icons update based on the currently
 ## Future Work / Risks
 
 **Future Work:**
-1. Add functionality for changing the icons of the entities.
+1. Add final enemy type and sixth prop
 
 **Risks:**
-* Risk 1
+* No current risks
 ***
 
 ## Miscellaneous Notes
 
-* Note 1
-    * Subnote 1
-* Note 2
+* No Notes
+    * No Subnotes

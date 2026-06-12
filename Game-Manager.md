@@ -13,7 +13,7 @@ _List of connecting/parent/subsystems._
 
 **Subsystem(s):**
 * [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
-* should prolly add enemies here as well
+* [Enemies](https://github.com/superwhack/levelsmith-platformer/wiki/Enemies)
 
 ***
 

@@ -37,6 +37,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 * Property Direction: Controls the direction that the enemy is shooting.
 * Property Fire Rate: Controls how fast the enemy fires.
 * Property Shot Speed: Controls the speed of the projectiles the enemy fires.
+* Projectile Bounce: Toggle for allowing the player to jump on projectiles.
 
 **Flying Enemy:**
 * Property Flying Speed: Controls the speed the enemy is flying at.

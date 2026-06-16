@@ -20,7 +20,7 @@ _List of related controls._
 * **Space:** Jump, if there's enough coyote time left then can jump in midair
 * **A or ←:** Move Left
 * **D or →:** Move Right
-* **S or ↓:** Drop down through One-Way tiles
+* **S or ↓:** Drop down through One-Way tiles or detach from sticky tile above
 ***
 
 ## Bugs

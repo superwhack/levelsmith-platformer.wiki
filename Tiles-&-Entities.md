@@ -30,11 +30,11 @@ _List of features and descriptions within system._
 
 **Tiles:**
 * Solid: Default impassable tile.
-* One-Way: Floor tile that can be passed through from the sides and underneath.
+* One-Way: Floor tile that can be passed through from the sides and underneath. Can be passed from above by pressing down.
 * Death: K.O.s the player and resets their position upon impact.
-* Ice: Causes the player to slide with low friction while standing on it.
-* Sticky: Slows the player's physics while standing on it.
-* Bounce: Boosts the player's height with a force upon contact.
+* Ice: Causes the player to slide with low friction while standing on it. Increases player speed cap while running on.
+* Sticky: Slows the player's physics while standing on it. Slows falling while on the side of it, can be climbed on while underneath and dismounted by pressing down.
+* Bounce: Gives the player a significant boost in whatever direction they hit it.
 * Slope: A tile with an angled surface that allows the player to travel up or down without jumping. Can be rotated before placing.
 
 **Entities:**
@@ -42,12 +42,14 @@ _List of features and descriptions within system._
 * Spawnpoint: The point where the player spawns in the game state.
    * Limit: 1
 * Patrolling Enemy: An enemy that moves horizontally on the ground.
-   * Properties: Movement Speed
+   * Properties: Movement Speed, Restricted
    * Restriction Toggle: If enabled, prevents the enemy from falling off edges.
-* Stationary Enemy: An enemy that stays in-place. Can be toggled to shoot projectiles.
-   * Properties: Attack Speed, Shooting Direction
+* Shooting Enemy: An enemy that stays in-place. Shoots projectiles.
+   * Properties: Direction, Shot Speed, Fire Rate, Bounceable Projectiles
 * Flying Enemy: An enemy that moves in mid-air between two points, only in cardinal directions.
    * Properties: Movement Speed, Movement Endpoint
+* Stationary Enemy: An enemy that stands completely still and does nothing.
+   * Properties: Gravity
 * Prop: A collision-less decorative object.
    * Properties: Rotation
 

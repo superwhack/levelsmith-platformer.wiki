@@ -48,6 +48,7 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func create_error_popup(title: String, body: String) -> void`**: Creates an new popup with the given _title_ and _body_ for the message.
 
+* **`func create_multi_error_popup(title: String, body: Array[String]) -> void`**: Creates an new popup with the given _title_ and a series of errors in _body_ for the message.
 ***
 
 ## Future Work / Risks

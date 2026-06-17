@@ -66,6 +66,8 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`holdTimer: float`** = The time the user needs to hold left-click to pick up an entity.
 
+* **`clickOnUI: bool`** = Whether the user has clicked on a UI element.
+
 * **`firstBoxCorner: vector2`** = The first corner for when the user is Box Brushing.
 * **`secondBoxCorner: vector2`** = The second corner for when the user is Box Brushing.
 * **`isPainting: bool`** = Whether the user is currently painting on the grid.

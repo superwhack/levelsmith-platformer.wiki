@@ -11,7 +11,7 @@ The patrolling enemy moves back and forth, it harms the player if it makes conta
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Patrolling enemy glides off of slopes instead of following them down smoothly.
+* None
 ***
 
 ## Feature List / Breakdown of Features
@@ -19,7 +19,7 @@ _List of features and descriptions within system._
 
 **Feature Name:**
 * Enemy moves right and left wherever it spawns in.
-* Property to restrict enemy movement to disable falling, property to increase move speed
+* Property to restrict enemy movement to disable falling, property to increase move speed, property to determine initial direction.
 
 ***
 
@@ -27,6 +27,7 @@ _List of features and descriptions within system._
 
 * **`moveSpeed: float`** = Changes the move speed of the enemy.
 * **`restricted: bool`** = If it's true, the enemy cannot move onto empty air and will turn around when it would.
+* **`direction: bool`** = The initial direction that the enemy moves in, an arrow indicates this for the player to understand.
 
 
 ## Important Functions

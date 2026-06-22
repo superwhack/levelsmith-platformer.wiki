@@ -23,6 +23,7 @@
   * [Tool Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Button)
 
 **Misc**
+* [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global Script)
 * [Saving and Loading Maps](https://github.com/superwhack/levelsmith-platformer/wiki/Saving-and-Loading-Maps)
 
 ## Editor

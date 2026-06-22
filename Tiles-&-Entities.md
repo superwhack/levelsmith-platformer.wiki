@@ -70,4 +70,4 @@ Potentially add directional collisions to the bounce tile
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* No Notes
+* The collision shape for the slopes does not perfectly match the actual shape of the slope. The corner of the right angle is one pixel smaller.

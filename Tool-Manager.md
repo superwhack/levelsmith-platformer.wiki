@@ -64,8 +64,6 @@ _Name the most important variables, their type, and what their purpose is_
 * **`prevEntity: int`** = The selected tile before dragging.
 * **`brushObject: int`** = The ID of the currently used object.
 
-* **`holdTimer: float`** = The time the user needs to hold left-click to pick up an entity.
-
 * **`clickOnUI: bool`** = Whether the user has clicked on a UI element.
 
 * **`firstBoxCorner: vector2`** = The first corner for when the user is Box Brushing.

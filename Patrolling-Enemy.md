@@ -39,7 +39,7 @@ _List of features and descriptions within system._
 ## Future Work / Risks
 
 **Future Work:**
-1. Snapping them to the ground so they don't fly over slopes.
+1. Raycasts so they interact with slow and bounce tiles
 
 **Risks:**
 * None

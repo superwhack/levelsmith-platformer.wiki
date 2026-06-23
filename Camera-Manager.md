@@ -76,6 +76,12 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func clamp_camera_to_level() -> void`**: Prevents the camera from leaving the level outside of the roam/level bounds.
 
+* **`func camera_encloses_roam(roamingBounds: Rect2) -> bool`**: Returns if the camera fully encloses the level bounds as a rect.
+
+* **`func get_camera_rect() -> Rect2`**: Returns the camera rect
+
+* **`func get_min_zoom_to_fit_roam() -> float`**: Returns the minimum zoom to fit the roaming area.
+
 ***
 
 ## Future Work / Risks (Global)

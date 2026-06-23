@@ -13,6 +13,7 @@ This system only consists of subsystems.
 * [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
+* [Main Menu Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
 ***
 
 ## Related Controls
@@ -36,6 +37,7 @@ _List of features and descriptions within system._
 **Feature Name:**
 * **State Switch**: Switches the state from editing/playing. This sets all flags and scenes as the user may expect when switching.
 * **Saving and Loading Tilemaps**: Saves and loads tilemaps from their resource in the user folder.
+* **Creating a Border**: Creates a border around the buildable grid.
 
 ***
 
@@ -45,7 +47,9 @@ _Name the most important variables, their type, and what their purpose is_
 * **`editorManager: Node2D`** = An exported reference to the editor manager.
 * **`toolManager : Node2D`** = An exported reference to the tool manager.
 * **`gameManager: Node2D`** = An exported reference to the game manager.
+* **`entityManager: Node2D`** = An exported reference to the entity manager.
 * **`audioManager: Node`** = An exported reference to the audio manager.
+* **`cameraManager: Camera2D`** = An exported reference to the camera manager.
 * **`editorManagerCanvas: CanvasLayer`** = An exported reference to the UI for the editor manager.
 * **`gameManagerCanvas: CanvasLayer`** = An exported reference to the UI for the game manager.
 * **`mainMenuControl: Control`** = An exported reference to the main menu control node.
@@ -56,6 +60,8 @@ _Name of the most important functions, their parameters, and what they do._
 * **`func level_complete() -> void`**: Puts the user back into the edit scene, and sets the level as validated.
 
 * **`func level_setup( levelName: String, newSize: Vector2i ) -> void`**: creates new level -> grid size area, name, create gridlines, adjust camera bounds, enter edit state ( calls edit() ).
+
+* **`func create_bedrock_border() -> void`**: Creates a border of unbreakable tiles around the grid.
 
 * **`func edit() -> void`**: Puts the user into the edit state. Sets the states of many nodes and components as appropriate for the edit state. 
 

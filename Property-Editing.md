@@ -48,6 +48,8 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`selectedEntity: Node2D`** = The currently selected entity by the property menu.
 
+* **`playerHealth: float`** = The player's maximum health, which will be reflected and editable in the property menu.
+
 * **`playerSpeed: float`** = The player speed, which will be reflected and editable in the property menu.
 
 * **`playerJumpHeight: float`** = The player jump height, which will be reflected and editable in the property menu.
@@ -74,7 +76,6 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Add similar property functionality for the enemies
 
 **Risks:**
 * None.

@@ -3,7 +3,7 @@
 The Camera System controls how the game camera behaves in both Editor Mode (`EDIT`) and Play Mode (`PLAY`) using a single `Camera2D` node.
 
 It supports:
-- Free camera movement in editor mode (WASD + edge scrolling + panning)
+- Free camera movement in editor mode (WASD + panning)
 - Smooth player-follow camera in play mode
 - Zoom in/out using mouse wheel or + and - key
 - Level boundary clamping based on world size
@@ -19,7 +19,6 @@ This system replaces multiple camera controllers with a single unified state-bas
 
 ### Editor Mode
 - `WASD` or arrow keys → Move camera
-- Mouse at screen edges → Move camera
 - Mouse wheel or + and - keys → Zoom in/out
 - Middle mouse button and dragging moves
 
@@ -28,9 +27,8 @@ This system replaces multiple camera controllers with a single unified state-bas
 - No manual input
 
 ## Feature List
-- Edge scrolling camera movement
 - Zoom system with limits
-- tilemap boundary clamp
+- Tilemap boundary clamp
 - Automatic tilemap-centering on start
 
 ## Important Variables
@@ -38,8 +36,6 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`roamCellCount: float`** = An exported variable that determines how far a user can pan away from the level scene before being clamped.
 * **`moveSpeed: float`** = An exported variable that determines how fast a user can move around the level scene when using WASD.
-* **`edgeScrollSpeed: float`** = An exported variable that determines how fast a user can edge scroll.
-* **`edgeScrollMargin: float`** = An exported variable that determines how far the mouse must be from the edge for the user to edge scroll.
 * **`isPanning: bool`** = Whether the user is in the middle of panning the camera.
 * **`panSpeed: float`** = How fast the user can pan the screen via middle mouse button click.
 
@@ -48,7 +44,7 @@ _Name the most important variables, their type, and what their purpose is_
 * **`maxZoomIn: float`** = An exported variable that determines how close a user can zoom in.
 * **`playZoom: float`** = An exported variable that determines how zoomed a camera is on the player. 
 
-* **`tileSet: TileMapLayer`** = An exported variable for the main tile map.
+* **`gridLines: TileMapLayer`** = An exported variable for the grid lines tile map.
 * **`levelBounds: Rect2`** = The absolute level bounds so that the camera cannot zoom out too much.
 * **`roamBounds: float`** = The absolute roam bounds so that the camera cannot drag too far out.
 
@@ -99,3 +95,4 @@ _List and description of upcoming work/risks._
 - State switching is handled externally by `MasterManager`
 - Camera assumes a rectangular tilemap level world
 - Code follows modular function separation for readability
+- Edge scrolling has been removed

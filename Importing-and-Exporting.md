@@ -68,6 +68,9 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func clone_data(directory: String) -> void`**: Clones all data from the default folders so that there are basic assets when creating a new level. 
 
+* **`func match_enemy_type(enemy: Dictionary, locatedEnemy: Node2D) -> void`**: Matches enemy type to the correct one, and imports their data correctly.
+* **`func repair_corrupted_enemies(tileMap: TileMapLayer) -> void`**: Repairs any broken/corrupted enemies with the default data.
+
 ***
 
 ## Future Work / Risks

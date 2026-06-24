@@ -32,10 +32,11 @@ _List of known bugs. Be descriptive but keep it brief!_
 ## Feature List / Breakdown of Features
 _List of features and descriptions within system._
 
-**Edit Button**: Brings the user back to the edit state and scene, setting everything back as it was.
-**Reset Button**: Resets the scene, putting the player, enemies, and anything else back to where it was.
-**Player**: The player itself, which the user can control. The movement properties are also applied during this state.
-**Enemies**: Enemies exist in this state and scene, and begin to execute their functionality on ready.
+* **Edit Button**: Brings the user back to the edit state and scene, setting everything back as it was.
+* **Reset Button**: Resets the scene, putting the player, enemies, and anything else back to where it was.
+* **Pause Button**: Pauses the scene, hiding some UI and giving the player the option to unpause.
+* **Player**: The player itself, which the user can control. The movement properties are also applied during this state.
+* **Enemies**: Enemies exist in this state and scene, and begin to execute their functionality on ready.
 
 ***
 
@@ -45,6 +46,8 @@ _Name the most important variables, their type, and what their purpose is_
 * **`enum playState { PLAY, PAUSE }`** = The current state of the play scene, which can be paused by the user.
 
 * **`var player : CharacterBody2D`** = A direct reference to the player, which is retrieved on scene start.
+
+* **`var playerPreset : Resource`** = The selected player preset.
 
 
 ## Important Functions
@@ -63,7 +66,6 @@ _List and description of upcoming work/risks._
 
 **Future Work:**
 1. Using FPS to make animations
-2. Adding a true pause
 
 
 **Risks:**

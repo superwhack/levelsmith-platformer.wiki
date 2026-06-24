@@ -15,7 +15,7 @@ Tiles are terrain-based blocks, while entities have modifiable properties and ca
 
 ## Related Controls
 
-**Key(s): Numbers 1-7**
+**Key(s): Numbers 1-8**
 * Hotkey for swapping tiles/entities currently being placed.
 ***
 
@@ -31,10 +31,11 @@ _List of features and descriptions within system._
 **Tiles:**
 * Solid: Default impassable tile.
 * One-Way: Floor tile that can be passed through from the sides and underneath. Can be passed from above by pressing down.
-* Death: K.O.s the player and resets their position upon impact.
+* Hazard: Deals damage to the player upon impact.
 * Ice: Causes the player to slide with low friction while standing on it. Increases player speed cap while running on.
 * Sticky: Slows the player's physics while standing on it. Slows falling while on the side of it, can be climbed on while underneath and dismounted by pressing down.
 * Bounce: Gives the player a significant boost in whatever direction they hit it.
+* Death: K.O.s the player and resets their position upon impact.
 * Slope: A tile with an angled surface that allows the player to travel up or down without jumping. Can be rotated before placing.
 * Bedrock: An uneditble tile that spawn when a new level is made. It act as border to prevent player character goes out of bounds.
 
@@ -60,9 +61,7 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-Create enemies and their logic
 Create a menu that opens when completing the level
-Potentially add directional collisions to the bounce tile
 
 **Risks:**
 * Tiles and Entities must not be able to overwrite each other through editing.

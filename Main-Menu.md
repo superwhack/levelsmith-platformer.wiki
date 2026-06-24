@@ -23,7 +23,7 @@ Root Page. Three main parts. The title section which displays the name of the ga
 Allows you to name a level and set the height and width of the new level. Two buttons to create the level which brings you to the editor state with that level loaded. The cancel button closes the overlay and brings you back to the main menu.
 
 ### Import Level Overlay
-Allows you to import a level through a filepath. A button allows you to open file explorer to select a file to import in. Open brings you to the editor state of the loaded level. Cancel closes the overlay and returns to the main menu
+Allows you to import a level through a filepath. A button allows you to open file explorer to select a file to import in. Open brings you to the editor state of the loaded level. Cancel closes the overlay and returns to the main menu.
 
 ***
 
@@ -50,13 +50,14 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func create_new_level() -> void`**: Sends the level name and world size to Master Manager to create a new level. Creates an error popup if the user doesn't set a world name.
 
+* **`func import_level() -> void`**: Takes the user's specified level path and sends it to the Import Export and Master managers. The level folder is copied to `user://Levels/` and then imported. An error popup will notify the user if the selected folder has an invalid structure.
+
 ***
 
 ## Future Work / Risks
 
 **Future Work:**
 * Fill the "load level" panel with levels on the user's machine.
-* Make the "import level" button functional.
 
 **Risks:**
 None

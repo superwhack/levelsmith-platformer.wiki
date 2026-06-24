@@ -13,6 +13,8 @@ There are three different types of enemies that are children of the BaseEnemyCla
 
 **Subsystems:**
 * [Patrolling Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Patrolling-Enemy)
+* [Flying Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Flying-Enemy)
+* [Shooting Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Shooting-Enemy)
 
 ***
 
@@ -31,7 +33,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 **Patrolling Enemy:**
 * Property Ground Speed: Controls how fast the enemy moves on the ground.
-* Property Restricted: Controls if the enemy turns when it would pass over an empty tile.
+* Property Restricted: Controls if the enemy turns or falls when it would pass over an empty tile.
 
 **Shooting Enemy:**
 * Property Direction: Controls the direction that the enemy is shooting.
@@ -57,6 +59,10 @@ _List of known bugs. Be descriptive but keep it brief!_
 * **`func assign_script(id: String, position: Vector2i) -> void`**: Assigns the script of the given ID (located in the Resources/Enemies folder) to an enemy at the given position.
 
 * **`func apply_script(file: Resource) -> void`**: Applies the effects of the given properties in the file to the enemy, this function is used by finding the enemy at the location specified in the script.
+
+* **`func apply_gravity(delta: float) -> void`**: Applies the gravitational forces to the enemies.
+
+* **`func check_out_of_bounds() -> bool`**: Checks if the enemy is outside of the bounds of the level.
 
 ***
 

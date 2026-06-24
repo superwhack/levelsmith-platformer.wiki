@@ -36,6 +36,7 @@ _List of features and descriptions within system._
 * Sticky: Slows the player's physics while standing on it. Slows falling while on the side of it, can be climbed on while underneath and dismounted by pressing down.
 * Bounce: Gives the player a significant boost in whatever direction they hit it.
 * Slope: A tile with an angled surface that allows the player to travel up or down without jumping. Can be rotated before placing.
+* Bedrock: An uneditble tile that spawn when a new level is made. It act as border to prevent player character goes out of bounds.
 
 **Entities:**
 * Goal: An endpoint for the level. The player must be able to reach this entity for the level to be verified.

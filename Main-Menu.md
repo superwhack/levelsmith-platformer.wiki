@@ -31,14 +31,23 @@ Allows you to import a level through a filepath. A button allows you to open fil
 _Name the most important variables, their type, and what their purpose is_
 
 * **`buttonNewLevel : Button`** = An example of all references to buttons in the script.
+
 * **`overlayNewLevel : ColorRect`** = A reference to the overlay for creating a new level. Hidden by default.
+
 * **`fieldNewLevelName : LineEdit`** = A reference to the input field for creating a new level. 
+
 * **`spinBoxNewLevelX : SpinBox`** = A reference to the input field for setting a new level's horizontal size. Minimum is 2. Also has a Y equivalent.
+
+* **`spinBoxNewLevelX : SpinBox`** = A reference to the input field for setting a new level's horizontal size. Minimum is 2. Also has a Y equivalent.
+
+* **`fileExplorer : FileDialog`** = A reference to a basic file explorer dialog.
+
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
 * **`func _ready() -> void`**: Connects all buttons to functions through their pressing signals.
+
 * **`func create_new_level() -> void`**: Sends the level name and world size to Master Manager to create a new level. Creates an error popup if the user doesn't set a world name.
 
 ***

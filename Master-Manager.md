@@ -63,6 +63,8 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func create_bedrock_border() -> void`**: Creates a border of unbreakable tiles around the grid.
 
+* **`func main_menu() -> void`**: Hides non-main menu elements an displays the main menu to the user.
+
 * **`func edit() -> void`**: Puts the user into the edit state. Sets the states of many nodes and components as appropriate for the edit state. 
 
 * **`func play() -> void`**: Puts the user into the play state. Sets the states of many nodes and components as appropriate for the play state. 

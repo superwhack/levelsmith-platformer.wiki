@@ -10,6 +10,7 @@ The player controller is what handles player input in the testing mode as well a
 **Connecting Systems:**
 * [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
+* [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
 
 ***
 
@@ -17,7 +18,7 @@ The player controller is what handles player input in the testing mode as well a
 _List of related controls._
 
 **Key(s):**
-* **Space:** Jump, if there's enough coyote time left then can jump in midair
+* **Space or W or ↑:** Jump, if there's enough coyote time left then can jump in midair
 * **A or ←:** Move Left
 * **D or →:** Move Right
 * **S or ↓:** Drop down through One-Way tiles or detach from sticky tile above
@@ -37,7 +38,7 @@ _List of related controls._
 **Player Interaction:**
 * Player touches different tile types to interact with them.
 * Depending on the type, the player encounters a different effect.
-* All tiles except death tiles can only be interacted with by landing on top of them.
+* All tiles except death tiles can affect the player from all sides.
 * When moving out of bounds, the player is killed.
 
 **Modifiable Values:**
@@ -61,6 +62,8 @@ _List of related controls._
 
 * **`playerMovementPreset : PlayerMovementPreset`** = The currently selected and applied player movement preset.
 
+* **`maxHealth : int`** = The maximum amount of health the player can have.
+
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
@@ -72,6 +75,16 @@ _Name of the most important functions, their parameters, and what they do._
 * **`func take_damage(amount: int) -> void`**: Deals *amount* damage to the player based on their health, and if their health is <= 0, executes die().
 
 * **`func detect_tiles() -> void`**: Detect the object the player is touching, including enemies or tiles, and apply the correct effects based on that collision.
+
+* **`func detect_enemies(body: Node2D) -> void`**: If an enemy is touching the player take damage.
+
+* **`func detect_projectiles(area: Area2D) -> void`**: If a projectile is touching the player take damage.
+
+* **`func bounce() -> void`**: Exerts a vertical force on the player.
+
+* **`func apply_preset(preset: PlayerMovementPreset) -> void`**: Sets all of the player's values to those of the selected preset.
+
+* **`func check_out_of_bounds() -> bool`**: Checks if the player is outside of the bounds of the level.
 
 ***
 

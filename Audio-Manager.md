@@ -31,17 +31,17 @@ PlayerDeath, PlayerJump, Victory, EnemyDeath, LevelMusic
 ***
 ## Important Variables
 
-**available_players: Array[AudioStreamPlayer]** = All AudioStreamPlayers not currently playing audio, new sound effects can be run in these.  
+* **`available_players : Array[AudioStreamPlayer]`** = All AudioStreamPlayers not currently playing audio, new sound effects can be run in these.  
 
-**inuse_players: Array[AudioStreamPlayer]** = All AudioStreamPlayers that are currently playing audio, these are stored so volume changes impact currently played effects.  
+* **`inuse_players : Array[AudioStreamPlayer]`** = All AudioStreamPlayers that are currently playing audio, these are stored so volume changes impact currently played effects.  
 
-**queue: Array[String]** = An array of filepaths with audio to play, can be .mp4 or .wav.
+* **`queue : Array[String]`** = An array of filepaths with audio to play, can be .mp4 or .wav.
 
 ## Important Functions
 
-**func play_(UI_)effect(effectName: String) -> void**: Plays a sound effect or UI effect, sound effects get routed through the currently created Audio folder in the user's Roaming directory, UI sound effects are stored in the project. This function adds the effect to the queue to play during the next _process frame a player is available.  
+* **`func play_(UI_)effect(effectName: String) -> void`**: Plays a sound effect or UI effect, sound effects get routed through the currently created Audio folder in the user's Roaming directory, UI sound effects are stored in the project. This function adds the effect to the queue to play during the next _process frame a player is available.  
 
-**func play_(UI_)music(musicName: String) -> void**: Stops the currently played music being held by musicPlayer, starts music at the specified filepath. Filepath handling works the same as play_(UI_)effect.
+* **`func play_(UI_)music(musicName: String) -> void`**: Stops the currently played music being held by musicPlayer, starts music at the specified filepath. Filepath handling works the same as play_(UI_)effect.
 
 ***
 

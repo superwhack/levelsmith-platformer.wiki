@@ -41,6 +41,7 @@ _List of features and descriptions within system._
 
 **Entities:**
 * Goal: An endpoint for the level. The player must be able to reach this entity for the level to be verified.
+* Coin: A collectable entity. The player simply need to collide with it to collect them.
 * Spawnpoint: The point where the player spawns in the game state.
    * Limit: 1
 * Patrolling Enemy: An enemy that moves horizontally on the ground.

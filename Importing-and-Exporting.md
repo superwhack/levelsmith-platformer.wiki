@@ -9,16 +9,12 @@ The user can import the level from a folder stored locally on their computer, th
 
 ## Related Controls
 
-**Key(s): \\**
-  * Temporary key for saving to Level01
-
-**Key(s): ]**
-  * Temporary key for loading from Level01
+N/A
 
 ***
 
 ## Bugs
-None
+Importing and Exporting custom assets is not fully implemented on a per-level basis.
 ***
 
 ## Feature List / Breakdown of Features

@@ -1,7 +1,7 @@
 ## System Summary
 Different types of enemies
 
-There are three different types of enemies that are children of the BaseEnemyClass, EnemyPatrol, EnemyFly, and EnemyStationary. These three enemies pose threat to the player and should be avoided or stomped on during gameplay.
+There are three different types of enemies that are children of the BaseEnemyClass, EnemyPatrol, EnemyFly, and EnemyShooting. These three enemies pose threat to the player and should be avoided or stomped on during gameplay.
 ***
 
 ## Connected Systems

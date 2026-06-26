@@ -40,6 +40,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 * Property Fire Rate: Controls how fast the enemy fires.
 * Property Shot Speed: Controls the speed of the projectiles the enemy fires.
 * Projectile Bounce: Toggle for allowing the player to jump on projectiles.
+* Gravity: Toggle for giving the shooting enemy gravity
 
 **Flying Enemy:**
 * Property Flying Speed: Controls the speed the enemy is flying at.

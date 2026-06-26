@@ -25,6 +25,9 @@ Allows you to name a level and set the height and width of the new level. Two bu
 ### Import Level Overlay
 Allows you to import a level through a filepath. A button allows you to open file explorer to select a file to import in. Open brings you to the editor state of the loaded level. Cancel closes the overlay and returns to the main menu.
 
+### Level List
+Displays a grid list of all the levels currently stored in the user's directory, allowing the user to load any level by double clicking on them. This list will only display valid levels, so if any files are missing, it will not appear in the list.
+
 ***
 
 ## Important Variables
@@ -42,6 +45,11 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`fileExplorer : FileDialog`** = A reference to a basic file explorer dialog.
 
+* **`leveList: GridContainer`** = A reference to the grid container for the levels.
+
+* **`levelListItem: PackedScene`** = A reference to a packed scene of the level list items.
+
+
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
@@ -52,12 +60,14 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func import_level() -> void`**: Takes the user's specified level path and sends it to the Import Export and Master managers. The level folder is copied to `user://Levels/` and then imported. An error popup will notify the user if the selected folder has an invalid structure.
 
+* **`func fill_level_list() -> void`**: Fills the level list with all of the levels in the user directory. Has multiple helper functions for setting levels up for display, getting world size from a file, and getting folder/file validation.
+
 ***
 
 ## Future Work / Risks
 
 **Future Work:**
-* Fill the "load level" panel with levels on the user's machine.
+* Giving the main menu a visual refresh so that there is less white space.
 
 **Risks:**
 None

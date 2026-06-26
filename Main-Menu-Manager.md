@@ -37,13 +37,15 @@ _List of known bugs. Be descriptive but keep it brief!_
     - Cancel Button: hides the import level pop-up
     - Browse Button: opens file dialog, doesn't have functionality at the moment
 
+- Level Grid
+    - Load Level: Double clicking on the level cards within the level grid loads a level for the user.
+
 - Quit Button: exits the application
 
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
 **masterManager: Node2D** = A reference to Master Manager.
-
 
 **buttonNewLevel: Button** = A reference to New Level button in Main Menu Control Node.
 

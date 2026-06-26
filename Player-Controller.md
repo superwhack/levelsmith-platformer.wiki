@@ -26,13 +26,15 @@ _List of related controls._
 
 ## Bugs
 
-* Player moves up slopes slower than normal movement
+* Player moves up slopes slower than normal movement, down is faster
 ***
 
 ## Feature List / Breakdown of Features
 
 **Player Controlling:**
 * Player can jump and move around the environment
+* Player can double jump if the property is enabled
+* Player can wall jump off of different tiles if the property is enabled, and can wall slide on tiles that aren't ice.
 * Friction and air control alter how quickly the player can accelerate or decelerate on ice tiles or in midair
 
 **Player Interaction:**
@@ -42,7 +44,7 @@ _List of related controls._
 * When moving out of bounds, the player is killed.
 
 **Modifiable Values:**
-* Different stats (movement speed, fall speed, jump height, FPS, coyote time, and air control) are all present.
+* Different stats (wall jump, double jump movement speed, fall speed, jump height, FPS, coyote time, and air control) are all present.
 * Modifying the values changes how the player moves around in the level.
 * Four different presets for easily setting a movement preset for the player.
 
@@ -63,6 +65,11 @@ _List of related controls._
 * **`playerMovementPreset : PlayerMovementPreset`** = The currently selected and applied player movement preset.
 
 * **`maxHealth : int`** = The maximum amount of health the player can have.
+
+* **`doubleJump: bool`** = Determines if the player can double jump.
+
+* **`wallJump: bool`** = Determines if the player can jump and slide on walls.
+
 
 
 ## Important Functions
@@ -93,10 +100,9 @@ _List and description of upcoming work/risks._
 
 **Future Work:**
 1. Using FPS to make animations
-2. Changing hitbox to a rectangle.
 
 **Risks:**
-* Due to how collision detection currently works, the hitbox for the player is still a circle and not a rectangle, currently I am not aware of a fix for collision detection so it doesn't mess up when dealing with a flat hitbox.
+* None currently
 ***
 
 ## Miscellaneous Notes

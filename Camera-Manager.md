@@ -17,19 +17,17 @@ This system replaces multiple camera controllers with a single unified state-bas
 
 ## Related Controls
 
-### Editor Mode
-- `WASD` or arrow keys → Move camera
-- Mouse wheel or + and - keys → Zoom in/out
-- Middle mouse button and dragging moves
+### Editor State
+- **`WASD` or arrow keys**: Move Camera
+- **Scroll wheel or `+` and `-`**: Zoom in and out
+- **Middle Mouse Button**: Move Camera
 
-### Play Mode
-- Camera follows player automatically
-- No manual input
+### Play State
+- Camera will follow the player's position automatically.
 
 ## Feature List
-- Zoom system with limits
-- Tilemap boundary clamp
-- Automatic tilemap-centering on start
+- Minimum Zoom depends on the level size, allowing it to fully display levels regardless of how big they are.
+- Scrolling in the editor state has a limit of 4 cells beyond the edge of the level.
 
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
@@ -99,6 +97,5 @@ _List and description of upcoming work/risks._
 
 - System is single-node for simplicity
 - State switching is handled externally by `MasterManager`
-- Camera assumes a rectangular tilemap level world
 - Code follows modular function separation for readability
 - Edge scrolling has been removed

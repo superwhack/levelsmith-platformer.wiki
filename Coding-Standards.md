@@ -29,7 +29,7 @@ enum ExampleEnum {
 }
 ```
 
-**Functions:** 
+**Functions (Includes Lambdas):** 
 * Name: snake_case
 * Parameters: camelCase
 ```

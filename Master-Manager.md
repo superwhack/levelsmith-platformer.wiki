@@ -84,7 +84,7 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Implement saving and loading of maps
+None
 
 **Risks:**
 * None

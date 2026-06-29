@@ -6,6 +6,7 @@ The user can import the level from a folder stored locally on their computer, th
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
+* [Main Menu](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 
 ## Related Controls
 
@@ -14,14 +15,17 @@ N/A
 ***
 
 ## Bugs
-Importing and Exporting custom assets is not fully implemented on a per-level basis.
+None
 ***
 
 ## Feature List / Breakdown of Features
 
 **New Level Creation:**
-* Create file structure for new level at specified location in user's Roaming folder
+* Create a file structure for the new level at specified location in user's Roaming folder
 * Copy over all default assets into the files so the user can easily see what they should change.
+* Create a default JSON file with no enemies and a player object with default stats.
+* Create a default CSV file with empty cells spanning the given level size.
+
 **Exporting:**
 * Copy over all player data into a JSON file and save it.
 * Copy over all tile data into a CSV file, including rotation if applicable, then save it.
@@ -37,12 +41,13 @@ Importing and Exporting custom assets is not fully implemented on a per-level ba
 * Exact copy of the tileSet, with the tiles being represented by their ID integer (-1 for no tile, 0 solid, etc.)
 * All sceneCollections additionally have a vertical bar separating their entity's ID and what scene they are.
 * All slopes additionally have a vertical bar separating their ID from their rotation when applicable
+
 **JSON Structure:**
-* Enemy data goes first
-  * Stores location of enemy in tileSet
-  * Stores all associated enemy properties
-* Player data is next
-  * Stores all player properties
+* Enemy data (Array)
+  * Stores the location of the enemy in grid coordinates.
+  * Stores all associated enemy properties in object literals.
+* Player data (Object literal)
+  * Stores all player properties. 
 
 ***
 
@@ -50,8 +55,10 @@ Importing and Exporting custom assets is not fully implemented on a per-level ba
 _Name the most important variables, their type, and what their purpose is_
 
 * **`levelPath: String`** = The path of the exporting level.
+* **`levelAssetPath: String`** = The path of the exporting level's assets subfolder.
 * **`defaultPath: String`** = The default path of assets for cloning.
-
+* **`importedLevelSize: Vector2`** = The size of the imported level's grid.
+* **`levelImported: signal`** = Emitted when a level is imported, allowing other managers to set necessary information.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
@@ -72,10 +79,7 @@ _Name of the most important functions, their parameters, and what they do._
 ## Future Work / Risks
 
 **Future Work:**
-1. Importing doesn't change world size yet since we don't have a level of a different size to test with.
-2. Without enemies being implemented, they aren't included in the JSON yet.
-3. A proper menu with buttons to save/load from.
-4. Copy assets from the specified import to replace current sprites and assets, not done since I'm not sure of the final structure inside the Godot project yet.
+N/A
 
 **Risks:**
 * Adding more information requires adding more to save.
@@ -84,4 +88,4 @@ _Name of the most important functions, their parameters, and what they do._
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* None
+* The `levelPathName` variable has no current use and is better off being deleted.

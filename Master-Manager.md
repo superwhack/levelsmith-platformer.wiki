@@ -14,7 +14,7 @@ This system only consists of subsystems.
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 * [Main Menu Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
-* [Import/Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Importing_and_Exporting)
+* [Import/Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Importing-and-Exporting)
 ***
 
 ## Related Controls

@@ -74,9 +74,9 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func main_menu() -> void`**: Puts the user into the menu state. Sets the states of many nodes and components as appropriate for the menu state. 
 
-* **`func save_tilemap() -> void`**: Saves the tile map as a scene file into the user folder. 
+* **`func save_tilemap() -> void`**: Saves the editor state's tile map as a scene file into the user folder. 
 
-* **`func load_tilemap() -> void`**: Loads the tile map located in the user folder. 
+* **`func load_tilemap() -> void`**: Loads the tile map in the user folder to the play state. 
 
 ***
 

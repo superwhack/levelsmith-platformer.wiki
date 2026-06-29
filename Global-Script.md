@@ -28,7 +28,7 @@ _List of features and descriptions within system._
 * `Tool`: The tools used during the editor state.
 * `HotbarState`: The state of the object hotbar in the editor state.
 * `BoxBrushState`: The state of the box brush, to determine wait times for confirmation.
-* `TileType`: The different tiles and their numeric indices. (MUST MATCH `TILESET.TRES`)
+* `TileType`: The different tiles and their numeric indices. (MUST MATCH `TileSet.tres`)
 * `EntityType`: The numeric indices of the entities and props.
 
 **Global Signals:**
@@ -42,8 +42,9 @@ _List of features and descriptions within system._
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-* **`ERASING_TILE: int`** = The index of the erasing tile graphic. Used purely for previews.
-* **`tileSize: int`** = the size of all cells in pixels.
+* **`BEDROCK_TILE: int = 9998`** = The index of the border tile that surrounds every level.
+* **`ERASING_TILE: int = 9999`** = The index of the erasing tile graphic. Used purely for previews.
+* **`TILE_SIZE: int = 128`** = The size of all cells in pixels.
 
 
 ## Important Functions
@@ -66,4 +67,4 @@ N/A
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* `tileSize` should have its name edited to fit coding standards: "CELL_SIZE"
+* `TILE_SIZE` should have its name edited for consistency: "CELL_SIZE"

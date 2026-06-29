@@ -56,6 +56,7 @@ _List and description of upcoming work/risks._
 
 **Future Work:**
 1. Create new popup templates for other message types (if needed).
+2. Apply styling to the popup that fits the rest of the UI.
 
 **Risks:**
 * No risks

@@ -26,17 +26,21 @@ _List of related controls._
 
 **Tile Keys:**
 * 1: Solid
-* 2: Death
+* 2: Hazard
 * 3: One-Way
 * 4: Ice
 * 5: Sticky
 * 6: Bounce
-* 7: Slope
+* 7: Death
+* 8: Slope
 
 **Entity Keys:**
 * 1: Goal
 * 2: Player
-* 3: Patrolling Enemy
+* 3: Coin
+* 4: Patrolling Enemy
+* 5: Shooting Enemy
+* 6: Flying Enemy 
 
 **Prop Keys:**
 * 1-5: Props 1 to 5
@@ -49,7 +53,7 @@ _List of related controls._
 
 ## Feature List / Breakdown of Features
 
-* **Hotkeys**: Hotkeys for each tile, entity, prop, and tool for easy switching.
+* **Hotkeys**: Hotkeys exist for each tile, entity, prop, and tool for easy switching.
 ***
 
 ## Important Variables

@@ -90,7 +90,7 @@ const MY_UNRELATED_VARIABLE = 42
 ## y: Second number 
 ## Returns the sum of both numbers
 ## https://stackoverflow.com/questions
-func add_nums(x: int, y: int) -> int:
+func add_numbers(x: int, y: int) -> int:
 	# Adds both numbers together
 	return x + y
 ```

@@ -4,10 +4,12 @@ This scene holds three distinct but connected parts. The Main Menu Screen, New L
 
 ## Connected Systems
 
-**Connecting Systems: None**
-
+**Connecting Systems: **
+* [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
+* [Import/Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Import-Export-Manager)
 
 ## Related Controls
+
 
 
 ## Bugs
@@ -23,9 +25,9 @@ Root Page. Three main parts. The title section which displays the name of the ga
 Allows you to name a level and set the height and width of the new level. Two buttons to create the level which brings you to the editor state with that level loaded. The cancel button closes the overlay and brings you back to the main menu.
 
 ### Import Level Overlay
-Allows you to import a level through a filepath. A button allows you to open file explorer to select a file to import in. Open brings you to the editor state of the loaded level. Cancel closes the overlay and returns to the main menu.
+Allows you to import a level through a file path. A button allows you to open file explorer to select a file to import in. Open brings you to the editor state of the loaded level. Cancel closes the overlay and returns to the main menu.
 
-### Level List
+### Load Level List
 Displays a grid list of all the levels currently stored in the user's directory, allowing the user to load any level by double clicking on them. This list will only display valid levels, so if any files are missing, it will not appear in the list.
 
 ***
@@ -41,11 +43,9 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`spinBoxNewLevelX : SpinBox`** = A reference to the input field for setting a new level's horizontal size. Minimum is 2. Also has a Y equivalent.
 
-* **`spinBoxNewLevelX : SpinBox`** = A reference to the input field for setting a new level's horizontal size. Minimum is 2. Also has a Y equivalent.
-
 * **`fileExplorer : FileDialog`** = A reference to a basic file explorer dialog.
 
-* **`leveList: GridContainer`** = A reference to the grid container for the levels.
+* **`levelList: GridContainer`** = A reference to the grid container for the levels.
 
 * **`levelListItem: PackedScene`** = A reference to a packed scene of the level list items.
 

@@ -120,17 +120,17 @@ func add_nums(x: int, y: int) -> int:
     * One space before and after operators in equations/functions
     * One space after colon and before equals when typing variables
 ```
-var myVar: int = 3 + 5 * 10; 
+var myVariable : int = 3 + 5 * 10; 
 
-func myFunc():
+func my_function() -> void:
     var myFloat: float = false;
     
-    for num in range(myVar):
+    for number in range(myVariable):
         myFloat += 0.1;
 
     print(str(myFloat));
 
-func myOtherFunc():
+func my_other_function():
     # code continues below
 ```
 

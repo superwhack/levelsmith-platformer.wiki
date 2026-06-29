@@ -55,3 +55,4 @@
 * [Patrolling Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Patrolling-Enemy)
 * [Flying Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Flying-Enemy)
 * [Shooting Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Shooting-Enemy)
+* [Moving Platform](https://github.com/superwhack/levelsmith-platformer/wiki/Moving-Platform)

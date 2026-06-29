@@ -14,6 +14,7 @@ This system only consists of subsystems.
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 * [Main Menu Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
+* [Import/Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Importing_and_Exporting)
 ***
 
 ## Related Controls
@@ -62,6 +63,8 @@ _Name of the most important functions, their parameters, and what they do._
 * **`func level_setup( levelName: String, newSize: Vector2i ) -> void`**: creates new level -> grid size area, name, create gridlines, adjust camera bounds, enter edit state ( calls edit() ).
 
 * **`func create_bedrock_border() -> void`**: Creates a border of unbreakable tiles around the grid.
+
+* **`func import_level_and_edit() -> void`**: Imports the level data stored in the Import/Export Manager into the editor state's tile map, then switches to the edit state.
 
 * **`func main_menu() -> void`**: Hides non-main menu elements an displays the main menu to the user.
 

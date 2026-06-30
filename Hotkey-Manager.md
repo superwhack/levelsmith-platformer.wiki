@@ -44,7 +44,7 @@ _List of related controls._
 * 6: Flying Enemy 
 
 **Prop Keys:**
-* 1-5: Props 1 to 5
+* 1-6: Props 1 to 6
 ***
 
 ## Bugs

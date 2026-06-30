@@ -39,9 +39,9 @@ _Name the most important variables, their type, and what their purpose is_
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-* **`func update_preview_object(mousePosition: Vector2, prevPosition: Vector2, isRed: bool) -> void`**: Updates the preview object based on the _mousePosition_. Will also clear the previous preview based on _prevPosition_, and sets the preview to be red and invalid if _isRed_ is true.
+* **`func update_preview_object(mousePosition: Vector2, prevPosition: Vector2, isRed: bool) -> void`**: Updates the preview object based on the `mousePosition`. Will also clear the previous preview based on `prevPosition`, and sets the preview to be red and invalid if `isRed` is true.
 
-* **`func update_box_preview(firstCorner: Vector2, secondCorner: Vector2) -> void`**: Updates the Box Brush preview object based on the _firstCorner_ and _secondCorner_, which will fill in the area selected by the user with the selected brushObject. 
+* **`func update_box_preview(firstCorner: Vector2, secondCorner: Vector2) -> void`**: Updates the Box Brush preview object based on the `firstCorner` and `secondCorner`, which will fill in the area selected by the user with the selected brush object. 
 
 ***
 

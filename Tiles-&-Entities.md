@@ -8,6 +8,7 @@ Tiles are terrain-based blocks, while entities have modifiable properties and ca
 
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+* [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
 
 **Subsystems:**
 * [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
@@ -16,7 +17,7 @@ Tiles are terrain-based blocks, while entities have modifiable properties and ca
 ## Related Controls
 
 **Key(s): Numbers 1-8**
-* Hotkey for swapping tiles/entities currently being placed.
+* Hotkey for swapping tiles/entities currently being placed. (See Hotkey Manager)
 ***
 
 ## Bugs
@@ -37,18 +38,18 @@ _List of features and descriptions within system._
 * Bounce: Gives the player a significant boost in whatever direction they hit it.
 * Death: K.O.s the player and resets their position upon impact.
 * Slope: A tile with an angled surface that allows the player to travel up or down without jumping. Can be rotated before placing.
-* Bedrock: An uneditble tile that spawn when a new level is made. It act as border to prevent player character goes out of bounds.
+* Bedrock: A solid tile generated outside of the level bounds, preventing any entities from going outside. Can't be modified.
 
 **Entities:**
 * Goal: An endpoint for the level. The player must be able to reach this entity for the level to be verified.
 * Coin: A collectable entity. The player simply need to collide with it to collect them.
-* Spawnpoint: The point where the player spawns in the game state.
+* Player: The point where the player spawns in the game state.
    * Limit: 1
 * Patrolling Enemy: An enemy that moves horizontally on the ground.
    * Properties: Movement Speed, Restricted
    * Restriction Toggle: If enabled, prevents the enemy from falling off edges.
 * Shooting Enemy: An enemy that stays in-place. Shoots projectiles.
-   * Properties: Direction, Shot Speed, Fire Rate, Bounceable Projectiles
+   * Properties: Direction, Shot Speed, Fire Rate, Bounceable Projectiles, Gravity
 * Flying Enemy: An enemy that moves in mid-air between two points, only in cardinal directions.
    * Properties: Movement Speed, Movement Endpoint
 * Stationary Enemy: An enemy that stands completely still and does nothing.
@@ -62,7 +63,8 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-Create a menu that opens when completing the level
+When hitting the goal, create a victory popup.
+Potentially have goals transition to other levels.
 
 **Risks:**
 * Tiles and Entities must not be able to overwrite each other through editing.

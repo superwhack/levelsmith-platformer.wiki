@@ -9,7 +9,8 @@ The asset manager is a menu that allows the user to import and use their own ass
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 
 **Subsystems:**
-* None
+* [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
+* [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
 ***
 
 ## Related Controls
@@ -67,13 +68,9 @@ The asset manager is a menu that allows the user to import and use their own ass
 
 * **`mainTileMap: TileMapLayer`** = A reference to the main tile map.
 
-* **`previewTileSet: TileMapLayer`** = A reference to the preview tile set and tile map.
+* **`imageSwapping : Control`** = A reference to the image swapping script.
 
-* **`tileTypes: Array[String]`** = An array of all the tile names/types. Set immediately. 
-
-* **`entityTypes: Array[String]`** = An array of all the entity names/types. Set immediately.
-
-* **`animations: Array[String]`** = An array of all the animations. Set immediately. 
+* **`animationSwapping : Control`** = A reference to the animation swapping script.
 
 ## Important Functions
 
@@ -85,15 +82,7 @@ The asset manager is a menu that allows the user to import and use their own ass
 
 * **`func validate_image(image: Image) -> bool`**: Determines if _image_ is valid based on multiple criteria.
 
-* **`func get_animation_from_folder(folderPath: String) -> Array[Image]`**: Returns an array with all images in the folder, expected to be a series of sprites for an animation, within the given _folderPath_.
-
-* **`func clear_imagae() -> DirAccess`**: Clears all stored image assets.
-
-* **`func replace_image(newImagePath: String) -> void`**: Replaces the currently selected image at the given _newImagePath_.
-
-* **`func find_file_by_name(targetFileName: String, currentDirectory: String = filePath) -> String`**: Searches for a _targetFileName_ in _currentDirectory_.
-
-* **`func find_directory_by_name(targetDirectoryName: String, currentDirectory: String = filePath) -> String`**: Searches for the _targetDirectoryName_ within a _currentDirectory_.
+* **`func clear_image() -> DirAccess`**: Clears all stored image assets.
 
 ***
 

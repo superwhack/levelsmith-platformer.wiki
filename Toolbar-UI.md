@@ -8,6 +8,7 @@ UI Bar displaying all placeable objects. The icons update based on the currently
 **Connecting Systems:**
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+* [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
 
 **Subsystems:**
 * None
@@ -16,14 +17,14 @@ UI Bar displaying all placeable objects. The icons update based on the currently
 
 ## Related Controls
 
-**Key(s): (Mouse press)**
-* Click on the items within the UI bar to select which object is currently being placed
-**Key(s): (Brush or Box Brush selected)**
-* Changes the tilebar to show tile selection.
-**Key(s): (Cursor selected)**
-* Changes the tilebar to show entity selection
-**Key(s): (Mouse press on dropdown)**
-* With the cursor selected, switches between entities and props being accessible
+**Mouse Click:**
+* Click on the items within the UI bar to select which object is currently being placed.
+**Select Brush/Box Brush:**
+* Changes the object bar to display tiles.
+**Select Cursor:**
+* Changes the objectt bar to display entities/props (along with the dropdown).
+**Entity/Prop Dropdown**
+* Switch between placing Entities and Props using the Cursor tool.
 ***
 
 ## Bugs
@@ -33,10 +34,12 @@ UI Bar displaying all placeable objects. The icons update based on the currently
 
 ## Feature List / Breakdown of Features
 
-**Object Buttons:**
-* Buttons for each placeable object
-* When clicked, that object is placeable
-* Icon updates based on the tile map
+**Object Switch:**
+* Click the buttons or use the hotkeys to swap between objects. 
+* Changes selectable objects based on the current tool.
+
+**Tool Switch:**
+* Click the buttons or use the hotkeys to swap between tools.
 
 ***
 
@@ -47,7 +50,6 @@ UI Bar displaying all placeable objects. The icons update based on the currently
 * **`tileMap: TileMapLayer`** = A reference to the tile map.
 * **`tileButton: TextureButton`** = A reference to the button to select the placeable tile. There is one of these for each tile type.
 * **`propButton: TextureButton`** = A reference to the button to select the placeable prop. There is one of these for each prop type.
-
 
 ## Important Functions
 
@@ -63,7 +65,7 @@ UI Bar displaying all placeable objects. The icons update based on the currently
 ## Future Work / Risks
 
 **Future Work:**
-1. Add final enemy type and sixth prop
+1. Add stationary enemy and 6th prop.
 
 **Risks:**
 * No current risks

@@ -24,6 +24,7 @@
 
 **Misc**
 * [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
+* [FileSearch](https://github.com/superwhack/levelsmith-platformer/wiki/FileSearch)
 
 ## Editor
 **Tiles & Entities**

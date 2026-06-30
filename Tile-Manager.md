@@ -8,7 +8,7 @@ _List of connecting/parent/subsystems._
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
-* [Tiles and Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
+* [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
 
 ***
 
@@ -38,10 +38,10 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`editorManager: Node2D`** = An exported reference to the editor manager.
 * **`toolManager: Node2D`** = An exported reference to the tool manager.
-* **`tileSet: TileMapLayer`** = An exported reference to the main tile set/map.
-* **`previewTile: TileMapLayer`** = An exported reference to the preview tile set/map.
+* **`tileMap: TileMapLayer`** = An exported reference to the main tile map.
+* **`previewTile: TileMapLayer`** = An exported reference to the preview tile map.
 
-* **`brushObject: int`** = An onready variable for the ID of the brush object.
+* **`brushObject: int`** = An onready variable for the ID of the object being placed. Pulled from Tool Manager.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._

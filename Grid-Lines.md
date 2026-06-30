@@ -1,5 +1,5 @@
 ## System Summary
-The Grid Lines is a simple TileMapLayer that simply holds the grid lines in each cell, and gets auto-populated once a level is created or loaded. 
+The Grid Lines is a simple TileMapLayer that holds the grid lines in each cell, and gets auto-populated once a level is created or loaded. 
 ***
 
 ## Connected Systems
@@ -17,7 +17,8 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 ## Feature List / Breakdown of Features
 
-* **Grid Lines**: The TileMapLayer where grid line tiles are placed into. This allows the user to see all of the grid 
+* **Grid Lines**: The TileMapLayer where grid line tiles are placed into. This allows the user to see all of the grid.
+* **Mipmaps**: Allow the grid lines to be viewable from further zooms.
 
 ***
 

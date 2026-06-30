@@ -5,6 +5,7 @@ Handles the "preview tile map", which is a transparent tile map in front of the 
 ## Connected Systems
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
+* [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
 
 ## Bugs
 
@@ -48,8 +49,7 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Implement tiles placed in editor carrying over to play mode
-2. Implement saving and loading of maps
+* N/A
 
 **Risks:**
 * None.

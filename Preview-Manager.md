@@ -31,7 +31,7 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`editorManager: Node2D`** = A reference to the editor manager.
 * **`toolManager: Node2D`** = A reference to the tool manager.
-* **`tileSet: TileMapLayer`** = A reference to the main tile set.
+* **`tileMap: TileMapLayer`** = A reference to the main tile set.
 * **`brushObject: int`** = The current object selected to be used by tools.
 
 

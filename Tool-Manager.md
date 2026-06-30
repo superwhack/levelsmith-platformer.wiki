@@ -30,6 +30,7 @@ _List of related controls._
 * **Left-Click**: Places the brush's currently selected entity in the clicked cell. Access the property menu of entities.
 * **Right-Click**: Deletes an entity in the clicked cell.
 * **Click & Drag**: Move any tile or object around to move it on the canvas.
+* **Ctrl-Click & Drag**: Copy an entity and place the new one elsewhere.
 ***
 
 ## Bugs
@@ -43,7 +44,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 * **Tools**: Different tools have different functionality, and each behave in their own way as handled by this manager.
   * **Brush**: The Brush tool can be clicked or dragged onto the grid space to create or delete tiles. This tool cannot delete entities, nor edit their properties.
   * **Box Brush**: The Box Brush tool can be dragged on the grid space to fill or delete a specified area. This tool will skip over entities, refusing to fill or delete them.
-  * **Cursor Tool**: The Cursor tool can be clicked on the grid to place or delete entities. When clicking on a entity, it will also open up the property menu, allowing for specific properties to be tweaked freely. It can also be held on an entity to drag them around on the grid. 
+  * **Cursor Tool**: The Cursor tool can be clicked on the grid to place or delete entities. When clicking on a entity, it will also open up the property menu, allowing for specific properties to be tweaked freely. It can also be held on an entity to drag them around on the grid or to duplicate entities with their properties. 
 ***
 
 ## Important Variables

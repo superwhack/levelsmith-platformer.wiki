@@ -8,6 +8,7 @@ _List of connecting/parent/subsystems._
 **Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
+* [Tiles and Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
 
 ***
 

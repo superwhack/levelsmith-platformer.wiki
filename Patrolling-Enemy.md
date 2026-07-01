@@ -17,9 +17,9 @@ _List of known bugs. Be descriptive but keep it brief!_
 ## Feature List / Breakdown of Features
 _List of features and descriptions within system._
 
-**Feature Name:**
-* Enemy moves right and left wherever it spawns in.
-* Property to restrict enemy movement to disable falling, property to increase move speed, property to determine initial direction.
+**Patrolling Behavior:**
+* The enemy moves horizontally when it spawns in. Its starting direction can be set to left or right.
+* Restricted patrolling enemies will pivot when reaching the edge of a platform.
 
 ***
 
@@ -39,7 +39,7 @@ _List of features and descriptions within system._
 ## Future Work / Risks
 
 **Future Work:**
-1. Raycasts so they interact with slow and bounce tiles
+1. Add interactions with tile types such as slow and bounce.
 
 **Risks:**
 * None

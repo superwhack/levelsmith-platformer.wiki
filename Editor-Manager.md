@@ -85,7 +85,8 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-2. None at the moment, but more managers under Editor Manager may be added as needed.
+
+None at the moment, but more managers under Editor Manager may be added as needed.
 
 **Risks:**
 * The Tile types are distinguished by an atlas source ID. This must be in synchronization with the global TileType enumerator. Desync issues may result otherwise.

@@ -15,19 +15,19 @@ The asset manager is a menu that allows the user to import and use their own ass
 
 ## Related Controls
 
-**Key(s): (Asset Manager button press)**
+**Asset Manager Button:**
 * Opens the Asset Manager and pauses background functionality
 
-**Key(s): (Close button press)**
+**Close Button:**
 * Closes the Asset Manager and resumes background functionality
 
-**Key(s): (Asset list item press)**
+**Asset List Item:**
 * Selects an asset item and shows its preview
 
-**Key(s): (Load button press)**
+**Load Button:**
 * Opens the file dialog and allows the user to select a file to replace the currently selected asset
 
-**Key(s): (Reset button press)**
+**Reset Button:**
 * Resets the selected asset to its default image
 
 ***
@@ -40,25 +40,17 @@ The asset manager is a menu that allows the user to import and use their own ass
 ## Feature List / Breakdown of Features
 
 **Asset tabs:**
-* Tabs containing the different asset lists
-* Images, animations, audio
+* Asset Manager contains tabs for replacing images, animations, and audio.
 
 **Asset list:**
-* List of all assets of the tab type
-* Each list item is selectable
+* Each tab has a list of every asset in its category. Clicking a list item allows the user to preview the asset (including animation frames).
 
 **Load functionality:**
-* Ability for the player to load a file and replace the selected asset
+* The user can load a single image file to replace the selected asset image.
 * If the player is missing even a default texture, it will be replaced by a missing texture.
 
-**Reset functionality:**
-* Ability for the user to reset the selected asset to its default asset
-
-**Asset image preview:**
-* A preview of what the selected asset's current image is
-
 **Error Messages:**
-* Pop up error messages show for unsuccessful processes
+* Pop up error messages show for unsuccessful processes.
 
 ***
 

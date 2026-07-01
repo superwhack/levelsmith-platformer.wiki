@@ -53,7 +53,7 @@ _List of features and descriptions within system._
 * Flying Enemy: An enemy that moves in mid-air between two points, only in cardinal directions.
    * Properties: Movement Speed, Movement Endpoint
 * Stationary Enemy: An enemy that stands completely still and does nothing.
-   * Properties: Gravity
+   * Properties: Gravity, Direction
 * Prop: A collision-less decorative object.
    * Properties: Rotation
 

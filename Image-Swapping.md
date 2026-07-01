@@ -15,8 +15,7 @@ _List of connecting/parent/subsystems._
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Bug 1
-* Bug 2
+* None
 ***
 
 ## Feature List / Breakdown of Features
@@ -28,8 +27,7 @@ _List of features and descriptions within system._
 * This loaded image gets added to the tileset in place of whichever tile it is replacing
 
 **Image Previewing:**
-* Users can preview a selected image
-* This will allow them to see what their image will look like in the project
+* A user can preview what any tile or non-animated entity looks like, whether using the default or their custom asset.
 ***
 
 ## Important Variables
@@ -37,7 +35,6 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`mainTileMap: TileMapLayer`** = Reference to the main tile map for the purposes of switching the tile textures.
 * **`tileTypes : Array[String]`** = Array of all of the tile types in the project. There is also one for props.
-
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
@@ -58,12 +55,10 @@ _List and description of upcoming work/risks._
 1. Making the goal image swappable
 
 **Risks:**
-* Risk 1
+* N/A
 ***
 
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Note 1
-    * Subnote 1
-* Note 2
+* N/A

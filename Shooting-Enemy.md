@@ -28,6 +28,8 @@ The Shooting Enemy fires a projectile in a given direction consistently while in
 * **`direction: float`** = What direction the enemy fires in in degrees, starting on the positive x-axis and moving clockwise.
 * **`shotSpeed: float`** = How fast the projectiles travel.
 * **`fireRate: float`** = How fast the enemy fires.
+* **`gravity: bool`** = If gravity applies to the enemy.
+* **`random: bool`** = If the enemy fires in random direction instead of a determined one.
 
 
 ## Important Functions

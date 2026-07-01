@@ -21,6 +21,7 @@
   * [Text List Button](https://github.com/superwhack/levelsmith-platformer/wiki/Text-List-Button)
   * [Tile Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Button)
   * [Tool Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Button)
+* [Playstate UI](https://github.com/superwhack/levelsmith-platformer/wiki/Playstate-UI)
 
 **Misc**
 * [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)

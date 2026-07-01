@@ -42,6 +42,7 @@ _List of related controls._
 * 4: Patrolling Enemy
 * 5: Shooting Enemy
 * 6: Flying Enemy 
+* 7: Stationary Enemy
 
 **Prop Keys:**
 * 1-6: Props 1 to 6

@@ -21,7 +21,7 @@ The manager also serves as the central coordinator for gameplay UI, including th
 
 * [[Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)]
 * [[Enemies](https://github.com/superwhack/levelsmith-platformer/wiki/Enemies)]
-* Coin System
+* Coin
 * Timer UI
 * Pause Menu
 * Win Screen

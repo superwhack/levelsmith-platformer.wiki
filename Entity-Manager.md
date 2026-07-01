@@ -24,7 +24,7 @@ Controls are as listed in the Tool Manager, as this manager only handles the fun
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Empty cells can be moved and break the cursor tool.
+* None
 ***
 
 ## Feature List / Breakdown of Features
@@ -41,6 +41,7 @@ _Name the most important variables, their type, and what their purpose is_
 
 * **`goalCount : int = 0`** = The amount of goal entities currently in the level.
 * **`movingResource : Resource`** = The property file pertaining to the entity being moved.
+* **`duplicatingResource : Resource`** = The property file pertaining to the entity being duplicated.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
@@ -51,6 +52,7 @@ _Name of the most important functions, their parameters, and what they do._
 * **`func place_entity(clickPosition: Vector2) -> void`**: Places an entity at the clicked position. Extra steps are taken depending on the entity type. Enemies will have new property files instantiated, and props will have their rotation applied.
 * **`func delete_entity(clickPosition: Vector2) -> void`**: Deletes an entity at the clicked position. Deleted enemies will have their corresponding property files removed.
 * **`func edit_properties(clickPosition: Vector2) -> void`**: Opens the property menu for the selected entity for editing. Only works on the player or enemies.
+* **`func duplicate_entity(clickPos: Vector2) -> void`**: Stores the info on the clicked entity for duplicating.
 * **`func move_entity(previousClickPos: Vector2) -> void`**: Stores the info on the clicked entity for moving. Enemy properties are stored in `movingResource`.
 * **`func drop_entity() -> void`**: Drops the entity being moved at the mouse's current position. Returns the entity to its original spot if dropping out of bounds or on another object.
 ***

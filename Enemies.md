@@ -15,6 +15,7 @@ There are three different types of enemies that are children of the BaseEnemyCla
 * [Patrolling Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Patrolling-Enemy)
 * [Flying Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Flying-Enemy)
 * [Shooting Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Shooting-Enemy)
+* [Stationary Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Stationary-Enemy)
 
 ***
 
@@ -47,7 +48,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 * Property Endpoint: Sets the second point the enemy will fly to and from.
 
 **Stationary Enemy:**
-* Property Floating: Controls if the enemy has gravity applied or if it hovers.
+* Property Gravity: Controls if the enemy has gravity applied or if it hovers.
 
 ***
 

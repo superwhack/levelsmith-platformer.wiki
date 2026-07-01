@@ -25,7 +25,7 @@ _List of features and descriptions within system._
 
 ## Important Variables
 
-* **`moveSpeed: float`** = Changes the move speed of the enemy.
+* **`groundSpeed: float`** = Changes the move speed of the enemy.
 * **`restricted: bool`** = If it's true, the enemy cannot move onto empty air and will turn around when it would.
 * **`direction: bool`** = The initial direction that the enemy moves in, an arrow indicates this for the player to understand.
 

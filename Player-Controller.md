@@ -1,7 +1,5 @@
 ## System Summary
-The player control is what enables the player to move and interact with the level they've built in the testing mode.
-
-The player controller is what handles player input in the testing mode as well as how the player interacts with the environment existing in the level, it is what handles the logic when certain tile types are hit and all of the different values that can be modified in the editor pertaining to the player (speed, jump height, etc). There are also four different movement presets available for the player, allowing users to easily set their movement type.
+The player controller allows the user to move the player while testing a level. It handles player physics and interactions with different tile types using ray casts, and it applies any custom properties set by the user in the editor state. The player properties are organized into several presets that can be chosen to aid the user's direction.
 
 ***
 
@@ -18,35 +16,30 @@ The player controller is what handles player input in the testing mode as well a
 _List of related controls._
 
 **Key(s):**
-* **Space or W or ↑:** Jump, if there's enough coyote time left then can jump in midair
+* **Space, W or ↑:** Jump, either from the ground or while coyote time is still left.
 * **A or ←:** Move Left
 * **D or →:** Move Right
-* **S or ↓:** Drop down through One-Way tiles or detach from sticky tile above
+* **S or ↓:** Drop through One-Way tiles.
 ***
 
 ## Bugs
 
-* Player moves up slopes slower than normal movement, down is faster
+* Slopes may cause odd behaviors, such as the player moving upwards more slowly than downwards.
 ***
 
 ## Feature List / Breakdown of Features
 
 **Player Controlling:**
-* Player can jump and move around the environment
-* Player can double jump if the property is enabled
-* Player can wall jump off of different tiles if the property is enabled, and can wall slide on tiles that aren't ice.
-* Friction and air control alter how quickly the player can accelerate or decelerate on ice tiles or in midair
+* The player is always able to jump and move. If toggled, the player can also wall jump, double jump, and slide on walls that aren't composed of ice tiles.
+* Friction and air control alter how quickly the player can accelerate or decelerate on ice tiles or in midair.
 
 **Player Interaction:**
-* Player touches different tile types to interact with them.
-* Depending on the type, the player encounters a different effect.
-* All tiles except death tiles can affect the player from all sides.
-* When moving out of bounds, the player is killed.
+* Using ray casts, the player will interact differently with each tile type, depending on what side the player makes contact from.
+* The player cannot exit the boundary of the level due to the border. They also cannot wall jump on the border.
 
 **Modifiable Values:**
-* Different stats (wall jump, double jump movement speed, fall speed, jump height, FPS, coyote time, and air control) are all present.
-* Modifying the values changes how the player moves around in the level.
-* Four different presets for easily setting a movement preset for the player.
+* All numeric stats and toggles (wall jump, double jump movement speed, fall speed, jump height, FPS, coyote time, and air control) can be modified. This affects how the player controls and allows for many combinations of properties.
+* Four presets exist to auto-set the player's stats according to an archetype.
 
 ***
 

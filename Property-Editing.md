@@ -24,6 +24,7 @@ _List of related controls._
 
 **Slider:**
 * Used to change all numeric values for player and enemies, such as jump height and shooting speed.
+* Text field can also be used to adjust values.
 
 **Dropdown:**
 * Applies stat presets for the player. Changed properties are applied to a custom preset.

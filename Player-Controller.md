@@ -45,39 +45,30 @@ _List of related controls._
 
 ## Important Variables
 
+* **`maxHealth : int`** = The maximum amount of health the player can have.
 * **`groundSpeed : float`** = The speed of the player when on the ground.
-
-* **`jumpheight : float`** = The amount of tiles the player can jump.
-
+* **`jumpHeight : float`** = The amount of tiles the player can jump.
 * **`airControl : float`** = The amount of control the player has midair. 
-
-* **`fallSpeed : float`** = How quickly the player falls in air.
-
+* **`fallSpeed : float`** = How quickly the player falls in the air.
 * **`coyoteTime : float`** = How long after stepping off a platform the player can still jump.
 
 * **`playerMovementPreset : PlayerMovementPreset`** = The currently selected and applied player movement preset.
 
-* **`maxHealth : int`** = The maximum amount of health the player can have.
-
 * **`doubleJump: bool`** = Determines if the player can double jump.
-
 * **`wallJump: bool`** = Determines if the player can jump and slide on walls.
-
-
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-* **`func run() -> void`**: Handles left and right movement for the player, including deceleration when there is no input. The airControl variable also effects the movement speed of the player in air within this function.
+* **`func animate() -> void`**: Handles the player's animation state based on various factors, such as whether they're in the invulnerability after taking damage or are not on the ground.
 
+* **`func walk() -> void`**: Handles left and right movement for the player, including deceleration when there is no input. The airControl variable also effects the movement speed of the player in air within this function.
 * **`func jump() -> void`**: Handles the jumping of the player based on the jumpHeight.
 
 * **`func take_damage(amount: int) -> void`**: Deals *amount* damage to the player based on their health, and if their health is <= 0, executes die().
 
 * **`func detect_tiles() -> void`**: Detect the object the player is touching, including enemies or tiles, and apply the correct effects based on that collision.
-
 * **`func detect_enemies(body: Node2D) -> void`**: If an enemy is touching the player take damage.
-
 * **`func detect_projectiles(area: Area2D) -> void`**: If a projectile is touching the player take damage.
 
 * **`func bounce() -> void`**: Exerts a vertical force on the player.

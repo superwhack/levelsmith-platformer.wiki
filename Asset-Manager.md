@@ -52,6 +52,14 @@ The asset manager is a menu that allows the user to import and use their own ass
 **Error Messages:**
 * Pop up error messages show for unsuccessful processes.
 
+**Image Swapping**
+* Another script used specifically for swapping the images within the asset manager
+* Added in order to make the asset manager script smaller and more concise
+
+**Animation Swapping**
+* Another script used specifically for swapping the animations within the asset manager
+* Added in order to make the asset manager script smaller and more concise
+
 ***
 
 ## Important Variables

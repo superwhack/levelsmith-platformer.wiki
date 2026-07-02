@@ -50,11 +50,21 @@ _List of known bugs. Be descriptive but keep it brief!_
 **Stationary Enemy:**
 * Property Gravity: Controls if the enemy has gravity applied or if it hovers.
 
+**Animations:**
+* All enemies are animated, each with different animations.
+* Every enemy has a death animation.
+* Stationary enemy has an idle animation.
+* Patrolling enemy has a walking animation.
+* Shooting enemy has an idle and a shoot animation.
+* Flying enemy has a flying animation.
+
 ***
 
 ## Important Variables
 
 **`PropertyFile: Resource`** = The property file that the enemy is drawing it's properties from..
+
+**`animatedSprites : AnimatedSprite2D`** = The animated sprite component of the enemy for transitioning between animations.
 
 ## Important Functions
 
@@ -71,9 +81,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 ## Future Work / Risks
 
 **Future Work:**
-1. Flying Enemy
-2. Stationary Enemy
-3. Give the patrolling enemy smoother movement down slopes
+1. Give the patrolling enemy smoother movement down slopes
 
 **Risks:**
 * None

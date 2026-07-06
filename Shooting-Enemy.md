@@ -20,6 +20,7 @@ The Shooting Enemy fires a projectile in a given direction consistently while in
 * If the projectile makes contact with the player, it harms them.
 * If the projectile makes contact with a tile, it gets deleted.
 * If the projectile leaves the screen, it gets deleted.
+* If enabled, the player can bounce on projectiles.
 
 ***
 
@@ -28,7 +29,8 @@ The Shooting Enemy fires a projectile in a given direction consistently while in
 * **`direction: float`** = What direction the enemy fires in in degrees, starting on the positive x-axis and moving clockwise.
 * **`shotSpeed: float`** = How fast the projectiles travel.
 * **`fireRate: float`** = How fast the enemy fires.
-* **`gravity: bool`** = If gravity applies to the enemy.
+* **`gravityOn: bool`** = If gravity applies to the enemy.
+* **`projBounce: bool`** = Whether the projectiles can be bounced on by the player.
 * **`random: bool`** = If the enemy fires in random direction instead of a determined one.
 
 
@@ -41,9 +43,8 @@ The Shooting Enemy fires a projectile in a given direction consistently while in
 ## Future Work / Risks
 
 **Future Work:**
-1. Merging the branch into main.
-2. Option for toggleable invulnerability on these enemies
-3. Bullet bouncing
+1. Option for toggleable invulnerability on these enemies
+2. A visual difference between bouncy and normal bullets
 
 ***
 

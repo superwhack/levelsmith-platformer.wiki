@@ -13,6 +13,7 @@
 * [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
 * [Import Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Importing-and-Exporting)
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
+* [Animation Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Manager)
 
 **UI**
 * [PopUp Manager](https://github.com/superwhack/levelsmith-platformer/wiki/PopUp-Manager)

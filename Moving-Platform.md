@@ -26,12 +26,9 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 ## Feature List / Breakdown of Features
 
-**Base Enemy (Inherited):**
-* Uses shared enemy interface (Enemy.gd).
-
 **Moving Platform Entity:**
-* Property Flying Speed: Controls how fast the moving platform travels between points. Higher values = faster movement.
-* Property Point B Offset: Defines the second movement point relative to the spawn position. X controls horizontal distance, Y controls vertical distance. Supports diagonal movement (e.g., Offset (256, 0) -> moves right, Offset (0, -256) -> moves up, Offset (256, 256) -> moves diagonally).
+* Flying Speed: Controls how fast the moving platform travels between points. Higher values = faster movement.
+* Point B Offset: Defines the second movement point relative to the spawn position. X controls horizontal distance, Y controls vertical distance. Supports diagonal movement (e.g., Offset (256, 0) -> moves right, Offset (0, -256) -> moves up, Offset (256, 256) -> moves diagonally).
 * Moves in a straight line between Point A (spawn position) and Point B (Point A + Offset).
 * Automatically switches direction when reaching a point.
 * Uses normalized direction vector for smooth motion.
@@ -46,11 +43,11 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 **`propertyFile: Resource`** = Stores the currently assigned MovingPlatform resource.
 
-**`point_a: Vector2`** = Spawn position (set when platform is placed).
+**`pointA: Vector2`** = Spawn position (set when platform is placed).
 
-**`point_b: Vector2`** = Calculated endpoint based on offset.
+**`pointB: Vector2`** = Calculated endpoint based on offset.
 
-**`target_point: Vector2`** = Current movement destination.
+**`targetPoint: Vector2`** = Current movement destination.
 
 **`speed: float`** = Movement speed of the platform.
 

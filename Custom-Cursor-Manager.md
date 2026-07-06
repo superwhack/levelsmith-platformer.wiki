@@ -39,6 +39,8 @@ _List of features and descriptions within system._
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
+* **`customIcon : Texture2D`** = Example of a preloaded icon texture. (exists for all tools and invalid variants)
+
 * **`selectorFrame : Sprite2D`** = A frame indicator that highlights the cell the mouse hovers over.
 * **`selectorState : enum`** = Dictates the state of the selector frame.
 * **`currentMousePosition : Vector2`** = Where the mouse is at any given time.

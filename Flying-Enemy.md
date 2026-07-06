@@ -22,22 +22,21 @@ Unlike Patrol enemies, Flying Enemies are not constrained to ground navigation a
 ## Bugs
 _List of known bugs. Be descriptive but keep it brief!_
 
-* Very small offset values result in nearly invisible movement (must ensure slider range is sufficient)
-* May get stuck on props if approached at an unusual angle
+* None
 
 ***
 
 ## Feature List / Breakdown of Features
 
 **Base Enemy (Inherited):**
-* When landed on, the player defeats them and gets a bounce.
-* When run into from another direction, the player takes damage.
-* Supports health system.
-* Uses shared enemy interface (Enemy.gd).
+* When landed on from above, the player will bounce on and KO the enemy.
+* Colliding from other directions damages the player.
+* Has variable health, which is auto-set to 1.
+* Inherits from `BaseEnemyClass.gd`.
 
 **Flying Enemy:**
-* Property Flying Speed: Controls how fast the enemy travels between points. Higher values = faster movement.
-* Property Point B Offset: Defines the second movement point relative to the spawn position. X controls horizontal distance, Y controls vertical distance. Supports diagonal movement (e.g., Offset (256, 0) -> moves right, Offset (0, -256) -> moves up, Offset (256, 256) -> moves diagonally).
+* Flying Speed: Controls how fast the enemy travels between points. Higher values = faster movement.
+* Point B Offset: Defines the second movement point relative to the spawn position. X controls horizontal distance, Y controls vertical distance. Supports diagonal movement if both X and Y values aren't 0.
 * Moves in a straight line between Point A (spawn position) and Point B (Point A + Offset).
 * Automatically switches direction when reaching a point.
 * Uses normalized direction vector for smooth motion.
@@ -51,17 +50,23 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 **`propertyFile: Resource`** = Stores the currently assigned FlyingPreset resource.
 
-**`point_a: Vector2`** = Spawn position (set when enemy is placed).
+**`pointA: Vector2`** = Spawn position (set when enemy is placed).
 
-**`point_b: Vector2`** = Calculated endpoint based on offset.
+**`pointB: Vector2`** = Calculated endpoint based on offset.
 
-**`target_point: Vector2`** = Current movement destination.
+**`targetPoint: Vector2`** = Current movement destination.
 
 **`speed: float`** = Movement speed of the enemy.
+
+**`previewLine: Line2D`** = A UI graphic displaying the enemy's flight path while editing its properties.
 
 ***
 
 ## Important Functions
+
+* **`func fly_behavior() -> void`**: Moves the enemy every frame.
+
+* **`func update_line_preview(x: int, y: int) -> void`**: Ensures the preview line matches the enemy's points and offset.
 
 * **`func assign_script(id: String, position: Vector2i) -> void`**: Assigns a FlyingPreset resource to the enemy based on a generated ID. Loads the correct .tres file from disk, assigns it to propertyFile, and sets the enemy's identity in the editor system.
 

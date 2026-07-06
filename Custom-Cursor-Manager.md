@@ -31,6 +31,7 @@ _List of features and descriptions within system._
    * Red: When deleting tiles
    * Yellow: When hovering over an entity with the cursor tool (to edit)
    * Cyan: When moving entities
+   * Magenta: When copying entities
    * Invisible: When in a non-placeable area
 
 ***

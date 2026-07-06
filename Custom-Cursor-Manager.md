@@ -19,7 +19,8 @@ _List of features and descriptions within system._
 
 **Custom Cursor:**
 * Visually reflects the user's current tool (Brush, Box Brush and Cursor)
-* Displays an X if the user is unable to place an object in the current cell.
+* Each icon has a variant with an X to indicate invalid placement.
+* Cursor tool is a hand which will point at editable entities and "grab" moving entities
 * Reverts to the cursor image when hovering on UI elements.
 * Takes Global State into account, if not in EDIT state -> mouse sprite is the basic cursor icon
 
@@ -37,7 +38,6 @@ _List of features and descriptions within system._
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-* **`invalidSprite : Sprite2D`** = An X icon that appears when hovering over an unplaceable area.
 * **`selectorFrame : Sprite2D`** = A frame indicator that highlights the cell the mouse hovers over.
 * **`selectorState : enum`** = Dictates the state of the selector frame.
 * **`currentMousePosition : Vector2`** = Where the mouse is at any given time.

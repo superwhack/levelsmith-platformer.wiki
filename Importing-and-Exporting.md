@@ -30,6 +30,7 @@ None
 * Copy over all player data into a JSON file and save it.
 * Copy over all tile data into a CSV file, including rotation if applicable, then save it.
 * Copy over all files in `user://Assets`, which contains all the level's custom assets.
+* Takes a screenshot of the level using an alternative camera.
 
 **Importing:**
 * Read a JSON file and set up the player's properties to match the data.

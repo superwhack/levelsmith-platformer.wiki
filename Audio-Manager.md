@@ -10,8 +10,7 @@ The Audio Manager controls all audio being played, with the music and sound effe
 
 ## Related Controls
 
-**Key(s): M**
-* A temporary control for the audio, it's muted by default and M can be pressed to unmute/mute it.
+* Control for audio is found in the settings menu
 ***
 
 ## Bugs
@@ -24,10 +23,11 @@ The Audio Manager controls all audio being played, with the music and sound effe
 **Audio:**
 * User can place appropriately named audio files into the Audio folder to play custom sound effects/music during testing
 * If files don't exist, fallback is handled with default sound effects during gameplay
-* Basic sound effects play during editing (To be added)
+* Folder can be used to create multiple possible audio sources
+* Basic sound effects play during editing
 
 All audio files that can be added by the user:
-PlayerDeath, PlayerJump, Victory, EnemyDeath, LevelMusic
+PlayerDeath, PlayerJump, Victory, EnemyDeath, LevelMusic, Walking effect for Ice, Sticky, and Standard tiles, Bounce effect
 ***
 ## Important Variables
 

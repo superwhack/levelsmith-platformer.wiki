@@ -24,6 +24,7 @@ This system replaces multiple camera controllers with a single unified state-bas
 
 ### Play State
 - Camera will follow the player's position automatically.
+- Settings to adjust deadzone, follow speed, zoom level, and if it clamps to the level's bounds.
 
 ## Feature List
 - Minimum Zoom depends on the level size, allowing it to fully display levels regardless of how big they are.

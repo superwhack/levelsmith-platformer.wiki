@@ -18,6 +18,7 @@ _List of connecting/parent/subsystems._
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
 * [Custom Cursor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Custom-Cursor-Manager)
 * [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
+* [Level Screenshot Camera](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Screenshot-Camera)
 
 
 ***
@@ -77,6 +78,8 @@ _Name of the most important functions, their parameters, and what they do._
 * **`func check_out_of_bounds(mousePosition: Vector2i) -> bool`**: Returns whether the mouse is considered out of bounds of the grid.
 
 * **`func open_asset_manager() -> void`**: Opens up the asset manager, and pauses the editing scene. 
+
+* **`func screenshot_level() -> Image`**: Takes a screenshot of the level by hiding the UI and turning on the level screenshot camera for one frame.
 
 
 ***

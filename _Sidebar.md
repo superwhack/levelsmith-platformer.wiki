@@ -47,6 +47,7 @@
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Main Menu Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu-Manager)
 * [Level Screenshot Camera](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Screenshot-Camera)
+* [Icon Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Icon-Manager)
 * [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
 * [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
 

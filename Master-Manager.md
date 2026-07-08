@@ -37,6 +37,7 @@ _List of features and descriptions within system._
 
 **Feature Name:**
 * **State Switch**: Switches the state from editing/playing. This sets all flags and scenes as the user may expect when switching.
+* **Loading Screen Transitions**: Displays a screen wipe animation before expensive state transitions begin and hides it only after the destination state has finished initializing.
 * **Saving and Loading Tilemaps**: Saves and loads tilemaps from their resource in the user folder.
 * **Creating a Border**: Creates a border around the buildable grid.
 
@@ -53,30 +54,32 @@ _Name the most important variables, their type, and what their purpose is_
 * **`cameraManager: Camera2D`** = An exported reference to the camera manager.
 * **`editorManagerCanvas: CanvasLayer`** = An exported reference to the UI for the editor manager.
 * **`gameManagerCanvas: CanvasLayer`** = An exported reference to the UI for the game manager.
+* **`loadingScreen: CanvasLayer`** = An exported reference to the loading screen overlay used during state transitions.
+* **`loadingAnimation: AnimationPlayer`** = An exported reference to the AnimationPlayer that controls the screen wipe animations.
 * **`mainMenuControl: Control`** = An exported reference to the main menu control node.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-* **`func level_complete() -> void`**: Puts the user back into the edit scene, and sets the level as validated.
+* **`func screen_wipe_in() -> void`**: Plays the screen wipe animation that covers the screen before expensive loading or initialization begins.
 
-* **`func level_setup( levelName: String, newSize: Vector2i ) -> void`**: creates new level -> grid size area, name, create gridlines, adjust camera bounds, enter edit state ( calls edit() ).
+* **`func screen_wipe_out() -> void`**: Plays the screen wipe animation that reveals the destination state after loading has completed.
 
-* **`func create_bedrock_border() -> void`**: Creates a border of unbreakable tiles around the grid.
+* **`func level_setup(levelName: String, newSize: Vector2i) -> void`**: Creates a new level by initializing the world size, camera, level data, and entering the edit state.
 
-* **`func import_level_and_edit() -> void`**: Imports the level data stored in the Import/Export Manager into the editor state's tile map, then switches to the edit state.
+* **`func create_bedrock_border() -> void`**: Creates a border of unbreakable tiles around the buildable grid.
 
-* **`func main_menu() -> void`**: Hides non-main menu elements an displays the main menu to the user.
+* **`func import_level_and_edit() -> void`**: Imports the selected level into the editor, restores saved properties, and transitions into the edit state.
 
-* **`func edit() -> void`**: Puts the user into the edit state. Sets the states of many nodes and components as appropriate for the edit state. 
+* **`func edit() -> void`**: Transitions the project into the editor state, restoring editor UI, tools, and enemy positions.
 
-* **`func play() -> void`**: Puts the user into the play state. Sets the states of many nodes and components as appropriate for the play state. 
+* **`func play() -> void`**: Transitions the project into the play state, saves the current level, initializes gameplay, and loads the playable tilemap.
 
-* **`func main_menu() -> void`**: Puts the user into the menu state. Sets the states of many nodes and components as appropriate for the menu state. 
+* **`func main_menu() -> void`**: Transitions the project into the main menu state, hides gameplay/editor systems, and refreshes the level list.
 
-* **`func save_tilemap() -> void`**: Saves the editor state's tile map as a scene file into the user folder. 
+* **`func save_tilemap() -> void`**: Saves the editor tilemap as a PackedScene in the user folder.
 
-* **`func load_tilemap() -> void`**: Loads the tile map in the user folder to the play state. 
+* **`func load_tilemap() -> void`**: Loads the saved tilemap from the user folder into the Game Manager.
 
 ***
 

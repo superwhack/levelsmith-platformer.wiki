@@ -23,6 +23,7 @@
   * [Tile Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Button)
   * [Tool Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Button)
 * [Playstate UI](https://github.com/superwhack/levelsmith-platformer/wiki/Playstate-UI)
+* [Editor UI](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-UI)
 
 **Misc**
 * [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
@@ -50,6 +51,10 @@
 * [Icon Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Icon-Manager)
 * [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
 * [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
+
+**UI**
+* [Editor UI](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-UI)
+
 
 ## Game
 **Managers**

@@ -53,6 +53,7 @@ _List and description of upcoming work/risks._
 
 **Future Work:**
 1. Ensure textures are forced to be 32x32.
+2. This system could potentially be replaced by turning props into scenes and having the icons be child nodes.
 
 **Risks:**
 * None

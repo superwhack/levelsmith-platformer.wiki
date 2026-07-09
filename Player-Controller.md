@@ -47,6 +47,8 @@ _List of related controls._
 
 * **`maxHealth : int`** = The maximum amount of health the player can have.
 * **`groundSpeed : float`** = The speed of the player when on the ground.
+* **`baseAcceleration : float`** = The speed of the player's acceleration when starting movement or when continuing movement in current direction.
+* **`baseDeceleration : float`** = The speed of the player's deceleration when moving in the opposite direction or when movement is stopping..
 * **`jumpHeight : float`** = The amount of tiles the player can jump.
 * **`airControl : float`** = The amount of control the player has midair. 
 * **`fallSpeed : float`** = How quickly the player falls in the air.
@@ -56,6 +58,7 @@ _List of related controls._
 
 * **`doubleJump: bool`** = Determines if the player can double jump.
 * **`wallJump: bool`** = Determines if the player can jump and slide on walls.
+* **`wallJumpDecay: bool`** = Determines if the player starts falling when jumping off the same wall.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._

@@ -33,6 +33,7 @@ _List of features and descriptions within system._
    * Cyan: When moving entities
    * Magenta: When copying entities
    * Invisible: When in a non-placeable area
+* A dashed version of this frame will appear on entities being edited. It will auto-hide when the property menu is not visible.
 
 ***
 
@@ -42,6 +43,7 @@ _Name the most important variables, their type, and what their purpose is_
 * **`customIcon : Texture2D`** = Example of a preloaded icon texture. (exists for all tools and invalid variants)
 
 * **`selectorFrame : Sprite2D`** = A frame indicator that highlights the cell the mouse hovers over.
+* **`entityHighlight : Sprite2D`** = An alternate selector frame that appears on an entity currently being edited.
 * **`selectorState : enum`** = Dictates the state of the selector frame.
 * **`currentMousePosition : Vector2`** = Where the mouse is at any given time.
 
@@ -50,6 +52,7 @@ _Name of the most important functions, their parameters, and what they do._
 
 * **`func _process(delta : float) -> void`**: Updates the positions and behaviors selector frame and custom cursor every frame.
 * **`func update_selector_state() -> void`**: Changes the state of the selector frame according to various conditions, such as erasing, moving or disappearing on invalid positions.
+* **`func highlight_selected_entity() -> void`**: Sets the position of the entity highlight sprite and displays it.
 
 ***
 

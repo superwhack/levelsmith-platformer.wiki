@@ -40,6 +40,7 @@ _List of features and descriptions within system._
 * **Loading Screen Transitions**: Displays a screen wipe animation before expensive state transitions begin and hides it only after the destination state has finished initializing.
 * **Saving and Loading Tilemaps**: Saves and loads tilemaps from their resource in the user folder.
 * **Creating a Border**: Creates a border around the buildable grid.
+* **Screen Transitions**: Shows a loading screen with a dithered fade transition whenever switching between screens.
 
 ***
 
@@ -57,6 +58,8 @@ _Name the most important variables, their type, and what their purpose is_
 * **`loadingScreen: CanvasLayer`** = An exported reference to the loading screen overlay used during state transitions.
 * **`loadingAnimation: AnimationPlayer`** = An exported reference to the AnimationPlayer that controls the screen wipe animations.
 * **`mainMenuControl: Control`** = An exported reference to the main menu control node.
+* **`loadingTweenTime: float`** = A value describing how long the loading screen appears/disappears
+* **`loadingHold: float`** = A value describing how long the loading screen holds before disappearing.
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._

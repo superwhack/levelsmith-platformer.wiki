@@ -29,6 +29,10 @@ _List of features and descriptions within system._
 * When an object is deleted, an icon at the same cell is also deleted and removed from the heap.
 * When a level is imported, icons for applicable objects are created by scanning the entire tile map.
 
+**List of Icon uses:**
+* Foreground/background props
+* Copying entities
+
 ***
 
 ## Important Variables
@@ -37,7 +41,6 @@ _Name the most important variables, their type, and what their purpose is_
 * **`iconTexture : Texture2D`** = Example of an icon texture that's preloaded.
 * **`ICON_OFFSET : Vector2`** = A constant vector that offsets the icons to the top right of a cell.
 * **`iconHeap : Dictionary[Vector2, Sprite2D]`** = The list of icons that currently exist in the editor state. Stores them by position, meaning one icon per position can exist.
-
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._

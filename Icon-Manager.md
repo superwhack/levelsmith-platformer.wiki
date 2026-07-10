@@ -65,4 +65,4 @@ _List and description of upcoming work/risks._
 ## Miscellaneous Notes
 _A place for miscellaneous notes pertaining to this system._
 
-* Currently, this manager only adds foreground/background icons to props, but it can easily be expanded to other entities where it may be useful.
+* N/A

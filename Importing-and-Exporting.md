@@ -49,6 +49,10 @@ None
   * Stores all associated enemy properties in object literals.
 * Player data (Object literal)
   * Stores all player properties. 
+* Settings (Object literal)
+  * Stores the values for all play mode settings.
+* Animations (Object literal)
+  * Stores the saved fps for all animations.
 
 ***
 

@@ -37,6 +37,7 @@
 * [Toolbar UI](https://github.com/superwhack/levelsmith-platformer/wiki/Toolbar-UI)
 * [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
 * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
+* [Preview Line](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Line)
 
 **Tools**
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)

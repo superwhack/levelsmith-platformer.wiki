@@ -59,7 +59,11 @@ _Name the most important variables, their type, and what their purpose is_
 * **`playerDeceleration: float`** = The player deceleration when trying to slow down, which will be reflected and editable in the property menu.
 * **`playerJumpHeight: float`** = The player jump height, which will be reflected and editable in the property menu.
 * **`playerAirControl: float`** = The player air control, which will be reflected and editable in the property menu.
-* **`playerFallSpeed: float`** = The player fall speed, which will be reflected and editable in the property menu.
+* **`playerGravity: float`** = The player's gravity, which will be reflected and editable in the property menu.
+* **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
+
+* **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
+* **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
 * **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
 
 * **`selectedPreset: Resource`** = The property file for the selected enemy type. Used to set their sliders to the default values.

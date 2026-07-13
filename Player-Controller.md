@@ -19,7 +19,7 @@ _List of related controls._
 * **Space, W or ↑:** Jump, either from the ground or while coyote time is still left.
 * **A or ←:** Move Left
 * **D or →:** Move Right
-* **S or ↓:** Drop through One-Way tiles.
+* **S or ↓:** Drop through One-Way tiles if the ability to do so is enabled.
 ***
 
 ## Bugs
@@ -56,6 +56,7 @@ _List of related controls._
 
 * **`playerMovementPreset : PlayerMovementPreset`** = The currently selected and applied player movement preset.
 
+* **`oneways: bool`** = Determines if the player can drop through oneway tiles.
 * **`doubleJump: bool`** = Determines if the player can double jump.
 * **`wallJump: bool`** = Determines if the player can jump and slide on walls.
 * **`wallJumpDecay: bool`** = Determines if the player starts falling when jumping off the same wall.

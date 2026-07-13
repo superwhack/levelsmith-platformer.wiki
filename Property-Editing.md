@@ -62,6 +62,7 @@ _Name the most important variables, their type, and what their purpose is_
 * **`playerGravity: float`** = The player's gravity, which will be reflected and editable in the property menu.
 * **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
 
+* **`playerSlopeSlowdown: bool`** = Determines if the player gets slowed down/sped up by moving up and down slopes.
 * **`playerOneways: bool`** = The player ability to drop through one ways, which will be reflected and editable in the property menu.
 * **`playerDoubleJump: bool`** = The player ability to double jump, which will be reflected and editable in the property menu.
 * **`playerWallJump: bool`** = The player ability to wall jump, which will be reflected and editable in the property menu.

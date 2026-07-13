@@ -63,11 +63,11 @@ _List of features and descriptions within system._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-When hitting the goal, create a victory popup.
 Potentially have goals transition to other levels.
 
 **Risks:**
 * Tiles and Entities must not be able to overwrite each other through editing.
+* The physics quadrant size is 1, which can lead to performance hits at extremely large level sizes.
 ***
 
 ## Miscellaneous Notes

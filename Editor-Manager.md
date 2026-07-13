@@ -93,6 +93,7 @@ None at the moment, but more managers under Editor Manager may be added as neede
 
 **Risks:**
 * The Tile types are distinguished by an atlas source ID. This must be in synchronization with the global TileType enumerator. Desync issues may result otherwise.
+* The tilemap's physics quadrant size is 1, to avoid issues with concave collision shapes. This will cause *significant* performance hits in large levels. In the future, this could be fixed with loading parts of larger levels during runtime. Unfortunately, there is no other way to avoid concave collision shapes breaking.
 ***
 
 ## Miscellaneous Notes

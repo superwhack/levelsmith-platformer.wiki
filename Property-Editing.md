@@ -62,9 +62,10 @@ _Name the most important variables, their type, and what their purpose is_
 * **`playerGravity: float`** = The player's gravity, which will be reflected and editable in the property menu.
 * **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
 
-* **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
-* **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
-* **`playerCoyoteTime: float`** = The player coyote time, which will be reflected and editable in the property menu.
+* **`playerOneways: bool`** = The player ability to drop through one ways, which will be reflected and editable in the property menu.
+* **`playerDoubleJump: bool`** = The player ability to double jump, which will be reflected and editable in the property menu.
+* **`playerWallJump: bool`** = The player ability to wall jump, which will be reflected and editable in the property menu.
+* **`playerWallJumpDecay: bool`** = The player's wall jumps having decaying speed, which will be reflected and editable in the property menu.
 
 * **`selectedPreset: Resource`** = The property file for the selected enemy type. Used to set their sliders to the default values.
 * **`selectedPlayerPreset: Resource`** = The player movement preset, which is reflected and editable in the property menu.

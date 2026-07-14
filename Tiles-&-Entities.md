@@ -38,7 +38,7 @@ _List of features and descriptions within system._
 * Bounce: Gives the player a significant boost in whatever direction they hit it.
 * Death: K.O.s the player and resets their position upon impact.
 * Slope: A tile with an angled surface that allows the player to travel up or down without jumping. Can be rotated before placing.
-* Bedrock: A solid tile generated outside of the level bounds, preventing any entities from going outside. Can't be modified.
+* Bedrock: A solid tile generated outside of the level bounds, preventing any entities from going outside. Has wall/corner variants. Can't be modified.
 
 **Entities:**
 * Goal: An endpoint for the level. The player must be able to reach this entity for the level to be verified.

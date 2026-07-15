@@ -53,6 +53,8 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 **`progress: float`** = Starting progress of the moving platform
 
+**`easing : bool`** = If true, the platform slows down when close to either endpoint.
+
 ***
 
 ## Important Functions

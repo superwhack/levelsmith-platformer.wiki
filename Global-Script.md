@@ -36,6 +36,7 @@ _List of features and descriptions within system._
 * `reload`: Emitted when the level scene is reloaded.
 * `complete`: Emitted when the player reaches the goal, returning to editor state.
 * `levelCreated`: Emitted when a new level is created from the main menu.
+* `checkpointCollected`: Emitted whenever the player reaches a checkpoint.
 
 ***
 

@@ -54,6 +54,9 @@ _List of features and descriptions within system._
    * Properties: Movement Speed, Movement Endpoint
 * Stationary Enemy: An enemy that stands completely still and does nothing.
    * Properties: Gravity, Direction
+* Moving Platform: A platform that moves and can be stood on.
+   * Properties, Movement Speed, Offset X/Y, Line Preview, Momentum, Easing
+* Checkpoint: A checkpoint that saves the player's spawn there when they die.
 * Prop: A collision-less decorative object.
    * Properties: Rotation
 

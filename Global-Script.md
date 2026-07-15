@@ -43,7 +43,7 @@ _List of features and descriptions within system._
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-* **`BEDROCK_CORNER: int = 9998`** = The first index of the border tile that surrounds every level. Used as the margin in several other scripts to prevent placing.
+* **`BEDROCK_CORNER: int = 9997`** = The first index of the border tile that surrounds every level. Used as the margin in several other scripts to prevent placing.
 * **`BEDROCK_WALL: int = 9998`** = The second index of the border tile that surrounds every level.
 * **`ERASING_TILE: int = 9999`** = The index of the erasing tile graphic. Used purely for previews.
 * **`TILE_SIZE: int = 128`** = The size of all cells in pixels.

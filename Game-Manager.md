@@ -15,7 +15,7 @@ The manager also serves as the central coordinator for gameplay UI, including th
 ### Connecting Systems
 
 * [[Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)]
-* [[Global signal system(`death`, `complete`, `reload`, `onCoinCollected`, `onCheckpointCollected`)](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)]
+* [[Global signal system(`death`, `complete`, `reload`, `onCoinCollected`, `checkpointCollected`)](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)]
 
 ### Subsystems
 
@@ -57,6 +57,7 @@ The Game Manager additionally handles the following UI controls:
 * **Pause System** – Pauses and resumes gameplay while swapping between gameplay UI and the pause menu.
 * **Level Reset** – Reloads the current playable level and restores all gameplay state.
 * **Coin Tracking** – Counts collectible coins, tracks collected coins, and updates both gameplay and completion UI.
+* **Checkpoint Tracking** - Keeps track of the player's current checkpoint if they have one, respawning them there on death.
 * **Gameplay Timer** – Records elapsed playtesting time and continuously updates the timer display.
 * **Win Screen** – Stops gameplay upon reaching the goal, displays final completion statistics, and provides replay/editor options.
 * **Replay Functionality** – Immediately restarts the current level from the win screen.
@@ -79,6 +80,7 @@ The Game Manager additionally handles the following UI controls:
 
 * **`var player : CharacterBody2D`** – Reference to the active player instance.
 * **`var playerStartingPosition : Vector2`** – Stores the player's initial spawn location.
+* **`var playerCheckpointPosition` : Vector2 = Vector2(-1, -1) = Stores the player's checkpoint spawn position.
 * **`var playerPreset : Resource`** – The currently selected movement preset applied during play.
 
 ### Timer
@@ -123,7 +125,12 @@ Toggles between paused and active gameplay by:
 * Ignoring pause requests after level completion.
 
 ---
+### `func full_restart() -> void`
 
+* Fully reloads the playable level, run when entering from the MasterManager or when clicking on the restart button
+* Resets the checkpoint
+
+--- 
 ### `func reset() -> void`
 
 Reloads the playable level by:
@@ -174,6 +181,12 @@ Updates a UI label with the current collected coin count out of the total availa
 ### `func _on_coin_collected()`
 
 Responds to the global coin collection signal by increasing the collected coin count and refreshing the UI.
+
+---
+
+### `func collect_checkpoint(newSpawn: Vector2)`
+
+Responds to the global checkpoint signal by setting a new checkpoint position for the player.
 
 ---
 

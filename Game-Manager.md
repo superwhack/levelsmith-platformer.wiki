@@ -15,7 +15,7 @@ The manager also serves as the central coordinator for gameplay UI, including th
 ### Connecting Systems
 
 * [[Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)]
-* [[Global signal system(`death`, `complete`, `reload`, `onCoinCollected`)](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)]
+* [[Global signal system(`death`, `complete`, `reload`, `onCoinCollected`, `onCheckpointCollected`)](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)]
 
 ### Subsystems
 

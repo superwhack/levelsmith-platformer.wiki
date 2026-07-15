@@ -55,6 +55,11 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 **`easing : bool`** = If true, the platform slows down when close to either endpoint.
 
+**`visiblePath: bool`** = If true, the platform's path line is visible to the player in play mode.
+
+**`momentumShare: bool`** = If true, the platform's velocity gets shared with the player when they move off of it.
+
+
 ***
 
 ## Important Functions

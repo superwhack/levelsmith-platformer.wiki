@@ -33,6 +33,10 @@ _List of related controls._
 * The player is always able to jump and move. If toggled, the player can also wall jump, double jump, and slide on walls that aren't composed of ice tiles.
 * Friction and air control alter how quickly the player can accelerate or decelerate on ice tiles or in midair.
 
+**Player Finite State Machine:**
+* The player's animations and abilities are largely determined by a Finite State Machine.
+* Player's state moves between Grounded, Running, Jumping, Bouncing, Falling, Sliding, Victory, and Dead.
+
 **Player Interaction:**
 * Using ray casts, the player will interact differently with each tile type, depending on what side the player makes contact from.
 * The player cannot exit the boundary of the level due to the border. They also cannot wall jump on the border.
@@ -44,6 +48,8 @@ _List of related controls._
 ***
 
 ## Important Variables
+
+* **`currentState : PlayerState` = Stores the player's current state to play animations with
 
 * **`maxHealth : int`** = The maximum amount of health the player can have.
 * **`groundSpeed : float`** = The speed of the player when on the ground.

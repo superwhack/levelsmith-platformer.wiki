@@ -61,6 +61,8 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 **`delay: float` = The delay, in seconds, that the platform has before it starts moving after hitting a target point
 
+**`alwaysActive: bool` = When on, the platform starts moving before being on screen. Makes it easy to line up platforms.
+
 
 ***
 

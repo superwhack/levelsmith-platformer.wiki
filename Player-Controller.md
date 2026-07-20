@@ -65,6 +65,7 @@ _List of related controls._
 * **`oneways: bool`** = Determines if the player can drop through oneway tiles.
 * **`doubleJump: bool`** = Determines if the player can double jump.
 * **`wallJump: bool`** = Determines if the player can jump and slide on walls.
+* **`wallJumpStrength: float`** = Determines the player's wall jump strength.
 * **`wallJumpDecay: bool`** = Determines if the player starts falling when jumping off the same wall.
 
 ## Important Functions

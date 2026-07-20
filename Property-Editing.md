@@ -66,6 +66,7 @@ _Name the most important variables, their type, and what their purpose is_
 * **`playerOneways: bool`** = The player ability to drop through one ways, which will be reflected and editable in the property menu.
 * **`playerDoubleJump: bool`** = The player ability to double jump, which will be reflected and editable in the property menu.
 * **`playerWallJump: bool`** = The player ability to wall jump, which will be reflected and editable in the property menu.
+* **`playerWallJump: float`** = The player's wall jump strength.
 * **`playerWallJumpDecay: bool`** = The player's wall jumps having decaying speed, which will be reflected and editable in the property menu.
 
 * **`selectedPreset: Resource`** = The property file for the selected enemy type. Used to set their sliders to the default values.

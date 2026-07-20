@@ -24,6 +24,8 @@ _List of related controls._
 * Z: Use brush tool
 * X: Use box brush tool
 * C: Use cursor tool
+* F: Toggle Foreground/Background props
+* Ctrl-S: Export current level.
 
 **Tile Keys:**
 * 1: Solid

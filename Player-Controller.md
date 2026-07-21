@@ -34,7 +34,7 @@ _List of related controls._
 * Friction and air control alter how quickly the player can accelerate or decelerate on ice tiles or in midair.
 
 **Player Finite State Machine:**
-* The player's animations and abilities are largely determined by a Finite State Machine.
+* The player's animations and abilities are determined by a Finite State Machine.
 * Player's state moves between Grounded, Running, Jumping, Bouncing, Falling, Sliding, Victory, and Dead.
 
 **Player Interaction:**
@@ -60,6 +60,11 @@ _List of related controls._
 * **`fallSpeed : float`** = How quickly the player falls in the air.
 * **`coyoteTime : float`** = How long after stepping off a platform the player can still jump.
 
+* **`isCoyoteActive : bool`** = true if coyote time remaining is > 0
+* **`isPlayerGrounded : bool`** = true if the player body is on a solid surface
+* **`wallJumpConditionsMet : bool`** = true if player is lined up with wall on either side
+* **`wallSlideConditionsMet : bool`** = true if wallJumpConditions is met and player holds input in direction of detetected wall
+
 * **`playerMovementPreset : PlayerMovementPreset`** = The currently selected and applied player movement preset.
 
 * **`oneways: bool`** = Determines if the player can drop through oneway tiles.
@@ -68,13 +73,41 @@ _List of related controls._
 * **`wallJumpStrength: float`** = Determines the player's wall jump strength.
 * **`wallJumpDecay: bool`** = Determines if the player starts falling when jumping off the same wall.
 
+## Important Enums
+
+* **`WallDirection`**
+LEFT
+RIGHT
+NONE
+
+* **`PlayerState`**
+GROUNDED
+RUNNING
+JUMPING
+WALL_JUMPING
+FALLING
+SLIDING
+BOUNCING
+TILE_EFFECT_BOUNCE
+HURT
+DEAD
+VICTORY
+
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-* **`func animate() -> void`**: Handles the player's animation state based on various factors, such as whether they're in the invulnerability after taking damage or are not on the ground.
+* **`func set_state( state : PlayerState, function : Callable = Callable()) -> void`**: handles state transitions through a match statement, can think of it like a _ready func for entering a new player state that sets up all important variables, Callable function able to be passed in if an external function needs to be called when setting the state
+
+* **`func apply_state_logic( delta: float ) -> void`**: Handles state every frame state logic through a match statement, can think of it like a _process func for running the current player state
 
 * **`func walk() -> void`**: Handles left and right movement for the player, including deceleration when there is no input. The airControl variable also effects the movement speed of the player in air within this function.
+
 * **`func jump() -> void`**: Handles the jumping of the player based on the jumpHeight.
+
+* **`func wall_jump() -> void`**: Holds wall jumping logic to be called in the transition to the wall jump state
+
+* **`Func resolve_wall_jumps() -> void`**: Uses side raycast array to detect wall based on ray directions and set the values of wallDirection & the wall + wallslide condition booleans mentioned above
+
 
 * **`func take_damage(amount: int) -> void`**: Deals *amount* damage to the player based on their health, and if their health is <= 0, executes die().
 
@@ -94,7 +127,7 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Using FPS to make animations
+* None currently
 
 **Risks:**
 * None currently

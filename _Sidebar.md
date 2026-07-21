@@ -6,6 +6,9 @@
 **Resources**
 * [Page Template](https://github.com/superwhack/levelsmith-platformer/wiki/Systems-Page-Template-(replace-with-system-name))
 
+**Known Issues**
+* [list of issues](https://github.com/superwhack/levelsmith-platformer/wiki/Known-Issues)
+
 ## Universal
 **Managers**
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)

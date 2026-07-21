@@ -43,7 +43,7 @@ Allow each level to use a customizable background selected through the Asset Man
 
 ---
 
-## Sound Level Adjustment
+## Sound Level Adjustment *(Mostly Complete – Still Needs Work)*
 
 Allow creators to customize the playback volume of individual sounds without modifying code by exposing audio settings in the Asset Manager.
 

@@ -2,7 +2,7 @@
 
 ## Hitbox Switching
 
-### Overview
+### Summary
 
 Hitbox Switching allows level designers to choose between **Small**, **Medium**, and **Large** collision shapes for both the player and enemies directly from the Asset Manager. This feature gives creators more control over gameplay difficulty and character behavior without modifying code. A built-in preview ensures that the selected hitbox accurately represents the collision area before it is applied. All instances of the selected entity should automatically update when the hitbox is changed, ensuring consistency throughout the level.
 
@@ -23,7 +23,7 @@ Hitbox Switching allows level designers to choose between **Small**, **Medium**,
 
 ## Alternative Win Conditions
 
-### Overview
+### Summary
 
 Alternative Win Conditions expand the existing goal system by allowing goals to require more than simply reaching the exit. Designers will be able to create objectives such as collecting a certain number of coins, defeating a specified number of enemies, or completing the level within a time limit. Each goal can have different requirements, allowing multiple objectives within a single level. Goals that are not yet satisfied appear visually disabled, providing players with clear feedback about remaining objectives.
 
@@ -47,7 +47,7 @@ Alternative Win Conditions expand the existing goal system by allowing goals to 
 
 ## Level Background
 
-### Overview
+### Summary
 
 The Level Background system allows designers to customize the visual backdrop of each level using the Asset Manager. Rather than every level sharing the same appearance, creators can select different background images to better match the level theme. In the future, the system may also support scrolling backgrounds that move independently of gameplay, creating a parallax effect.
 
@@ -62,7 +62,7 @@ The Level Background system allows designers to customize the visual backdrop of
 
 ## Sound Level Adjustment
 
-### Overview
+### Summary
 
 Sound Level Adjustment gives creators control over the playback volume of individual sounds directly from the Asset Manager. Instead of requiring hardcoded volume values, sound levels become editable project data that can be saved with the level. This allows balancing audio without modifying scripts.
 
@@ -77,7 +77,7 @@ Sound Level Adjustment gives creators control over the playback volume of indivi
 
 ## Tile Settings *(Mostly Complete – Awaiting Review)*
 
-### Overview
+### Summary
 
 Tile Settings allow designers to customize the behavior of special tiles through the Level Settings menu. Instead of relying on fixed values, gameplay properties such as bounce strength can be adjusted per level. These settings become part of the level data and affect gameplay for both players and applicable enemies.
 
@@ -94,7 +94,7 @@ Tile Settings allow designers to customize the behavior of special tiles through
 
 ## Health Pickup
 
-### Overview
+### Summary
 
 The Health Pickup introduces a collectible item that restores lost player health during gameplay. It is intended to support longer or more difficult levels by giving players opportunities to recover without restarting. The design also leaves room for future expansion into a more general power-up system.
 
@@ -114,7 +114,7 @@ The Health Pickup introduces a collectible item that restores lost player health
 
 ## Controller Support
 
-### Overview
+### Summary
 
 Controller Support aims to make both the editor and gameplay fully usable with a gamepad. Although primarily designed for mouse and keyboard, supporting controllers would improve accessibility and better prepare the project for potential Steam releases. The goal is for every major workflow to be navigable without requiring a mouse.
 

@@ -9,6 +9,9 @@
 **Known Issues**
 * [list of issues](https://github.com/superwhack/levelsmith-platformer/wiki/Known-Issues)
 
+**Future Works**
+* [Planned Tasks](https://github.com/superwhack/levelsmith-platformer/wiki/Future-Works)
+
 ## Universal
 **Managers**
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)

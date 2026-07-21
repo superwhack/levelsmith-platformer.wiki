@@ -28,7 +28,7 @@ Expand the goal system beyond simply reaching the exit by allowing designers to 
 - Level objectives are shown when gameplay begins.
 - Goal properties are saved and loaded with the level.
 - Timer-only levels automatically fail if all timer goals expire.
-- *(Stretch)* Optional custom goal names displayed on the completion screen.
+- Optional custom goal names displayed on the completion screen.
 
 ---
 
@@ -39,7 +39,7 @@ Allow each level to use a customizable background selected through the Asset Man
 - Background displayed behind the playable level.
 - Background selected through the Asset Manager.
 - Default background included for new levels.
-- *(Stretch)* Optional scrolling/parallax backgrounds.
+- Optional scrolling/parallax backgrounds.
 
 ---
 
@@ -76,8 +76,8 @@ Add a collectible item that restores player health, making longer levels more fo
 - Does nothing if the player already has full health.
 - Uses trigger-style collision instead of standard physics.
 - Properly saved and loaded with levels.
-- *(Stretch)* Option to fully restore health.
-- *(Future)* Could become part of a generic power-up system.
+- Option to fully restore health.
+- Could become part of a generic power-up system.
 
 ---
 

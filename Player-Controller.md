@@ -76,21 +76,21 @@ _List of related controls._
 ## Important Enums
 
 * **`WallDirection`**
-LEFT
-RIGHT
+LEFT, 
+RIGHT, 
 NONE
 
 * **`PlayerState`**
-GROUNDED
-RUNNING
-JUMPING
-WALL_JUMPING
-FALLING
-SLIDING
-BOUNCING
-TILE_EFFECT_BOUNCE
-HURT
-DEAD
+GROUNDED, 
+RUNNING, 
+JUMPING, 
+WALL_JUMPING, 
+FALLING, 
+SLIDING, 
+BOUNCING, 
+TILE_EFFECT_BOUNCE, 
+HURT, 
+DEAD, 
 VICTORY
 
 ## Important Functions

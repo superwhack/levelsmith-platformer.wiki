@@ -33,9 +33,13 @@ PlayerDeath, PlayerJump, Victory, EnemyDeath, LevelMusic, Walking effect for Ice
 
 * **`available_players : Array[AudioStreamPlayer]`** = All AudioStreamPlayers not currently playing audio, new sound effects can be run in these.  
 
+* **`walking_player: AudioStreamPlayer`** = The AudioStreamPlayer that gets used to play walking sounds whenever the player moves, runs repeatedly as long as the player is walking.
+
 * **`inuse_players : Array[AudioStreamPlayer]`** = All AudioStreamPlayers that are currently playing audio, these are stored so volume changes impact currently played effects.  
 
 * **`queue : Array[String]`** = An array of filepaths with audio to play, can be .mp4 or .wav.
+
+* **`soundLevels : Dictionary`** = Contains references to sound effects with different individual volume values. Used more prominently in VolumeSlider branch.
 
 ## Important Functions
 
@@ -43,16 +47,17 @@ PlayerDeath, PlayerJump, Victory, EnemyDeath, LevelMusic, Walking effect for Ice
 
 * **`func play_(UI_)music(musicName: String) -> void`**: Stops the currently played music being held by musicPlayer, starts music at the specified filepath. Filepath handling works the same as play_(UI_)effect.
 
+* **`func find_audio_in_folder(folderPath: String) -> AudioStream`**: Takes in the folderPath for a sound effect and reads the file inside of it, if the file is a valid extension, attach it to a new AudioStream and return it to be played within the AssetManager.
+
 ***
 
 ## Future Work / Risks
 
 **Future Work:**
-1. Adding in the proper sound effects and music for building and testing, everything right now is temporary.
-2. Moving the read audio into the level's folder inside LevelSmith_Labs folder.
+1. Merge branch for adjusting volume of individual assets into main.
 
 **Risks:**
-* If the user puts in a file that's not .mp3 or .wav, it won't work.
+* If the user puts in a file that's not .mp3, .wav, .ogg, it won't work.
 ***
 
 ## Miscellaneous Notes

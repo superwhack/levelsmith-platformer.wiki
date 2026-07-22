@@ -1,0 +1,80 @@
+# Adding Objects
+
+All objects are stored in `TileSet.tres`, where they are given an ID and data depending on their type.
+
+<img width="1269" height="247" alt="image" src="https://github.com/user-attachments/assets/bdc218b4-175f-4adb-9c6b-749f9a8edeae" />
+
+Additionally, object IDs are stored as enum values in `Global.gd.`
+
+<img width="193" height="516" alt="image" src="https://github.com/user-attachments/assets/435866c3-6bd8-4540-a15d-a3d802f79207" />
+
+To add an object, create a new "tile" in the tile set, and ensure its ID is unique from other objects. (READ BELOW FOR ID RULES ON SPECIFIC OBJECT TYPES)
+
+## Adding Tiles
+* Tiles have IDs between 0 and 500.
+* Tiles must be added using an atlas source, which is a simple image of the tile. Images of tiles should be in `res://Assets/Defaults/Assets/Sprites/Tiles.`
+* Tiles must have a single alternative variant with a dark/red modulate. This will take effect when hovering on an invalid slot using the tile.
+* Tiles must have a hitbox, created using Physics Layer 0, as well as a custom data layer called "name" which is simply the name of the tile. This can be used to add unique behavior when the player is standing on a certain tile.
+
+<img width="688" height="211" alt="image" src="https://github.com/user-attachments/assets/fb5d00c3-abf3-41a9-b37f-844f2a97f0db" />
+
+<img width="688" height="203" alt="image" src="https://github.com/user-attachments/assets/6bc8994a-26b5-4594-b9ab-504492d3b4c3" />
+
+## Adding Entities
+* Entities have IDs between 500 and 600.
+* Entities must be added using a scene collection source. This allows entire scenes to function as tiles in the tile map.
+* Entities always have animations rather than static images. Store images for entities in `res://Assets/Sprites/Entities`, create a folder for a new entity, and create subfolders for each of the entity's animations. All images pertaining to an animation should be in that respective animation's subfolder.
+
+* Entities should have a "preview" variant in `Scenes/Preview` that's a script-less image of the entity. This prevents the preview from interacting with the main tile map via collision.
+* Preview variants of entities should be added as alternative tiles to the main entity with an ID of **2**.
+
+## Adding Props
+* Props have IDs of at least 600.
+* Props must be added using an atlas source, similarly to tiles. Images of props should be in `res://Assets/Defaults/Assets/Sprites/Props`.
+* Props will have 7 alternative tiles, with 8 total variants.
+   * Props with IDs 0 to 3 will have a z-index of 1, being in the foreground.
+   * Props with IDs 4 to 7 will have a z-index of -1, being in the background.
+   * The 4 variants of props act as rotations in the clockwise direction. 
+
+<img width="838" height="119" alt="image" src="https://github.com/user-attachments/assets/ad172405-a1e6-46f9-841a-f7394509ec34" />
+
+   * IDs 1 and 5 will be rotated 90° clockwise. Enable "Flip H" and "Transpose."
+   * IDs 2 and 6 will be rotated 180°. Enable "Flip H" and "Flip V."
+   * IDs 3 and 7 will be rotated 270° clockwise. Enable "Flip V" and "Transpose."
+
+## Adding Object Buttons
+
+In the editor state, objects have respective buttons to allow the user to select them.
+
+<img width="552" height="63" alt="image" src="https://github.com/user-attachments/assets/f9954a86-70fd-4328-aab2-2db21a986e19" />
+
+These buttons are stored in `TileSwitch.tscn` and divided into sections based on the object type.
+
+<img width="279" height="255" alt="image" src="https://github.com/user-attachments/assets/642bda9e-77ce-4c01-bc72-6dcb81c62294" />
+
+Each section contains a list of buttons, based on the template scene `TilebarButton.tscn.` To add a new button, add an instance of this scene to the appropriate section, and fill all the exported variables using the inspector.
+
+<img width="327" height="219" alt="image" src="https://github.com/user-attachments/assets/96c9581a-d6df-49be-8c77-511142b86978" />
+
+* This Item ID: Set this to the ID of the object this button pertains to.
+* Tilebar: Drag the root Control node into this field.
+* Is Texture Updating: Enable to ensure this button's texture updates with custom assets (MORE INFO BELOW)
+* Entity Name: Fill in to make this compatible with swapping animations (MORE INFO BELOW)
+* Button Type: Set to Tile, Entity or Prop appropriately.
+* Button Image: Automatically set to this object's child TextureRect. Do not modify.
+
+## Hotkey Compatibility
+
+## Miscellaneous Behavior
+
+# Asset Swapping
+
+To add compatibility with the asset manager (and allow an object to have its asset swappable,) different steps are taken for each object type.
+
+# Tile & Prop Image Swapping
+
+To make a tile or prop compatible with image swapping, simply add it to the appropriate string array in `ImageSwapping.gd`.
+
+<img width="775" height="89" alt="image" src="https://github.com/user-attachments/assets/94f3fe4f-02a4-4349-9464-219c5f708463" />
+
+# Entity Animation Swapping

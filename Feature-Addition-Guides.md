@@ -135,15 +135,49 @@ To make a tile or prop compatible with image swapping, simply add it to the appr
 ## Entity Animation Swapping
 
 To make an entity compatible with animation swapping, complete the following steps:
+To make an entity compatible with animation swapping, complete the following steps:
 1. Add a string array at the top of 'AnimationSwapping.gd', named "(entityType)Animations", full of the names of its animations.
+
+<img width="897" height="144" alt="image" src="https://github.com/user-attachments/assets/9b7e2513-2190-4893-939f-efd9a3996b03" />
+
 2. In the create_file_tree() function within 'AssetManager.gd', add a for loop for your new entity following the same pattern as the others. Make a directory at "(assets folder filepath)/Animations/EntityName/(animation name)".
+
+<img width="622" height="51" alt="image" src="https://github.com/user-attachments/assets/de52494c-5b84-4c1e-8996-7b464a5b058d" />
+
 3. At the top of 'AnimationManager.gd', add an array of AnimatedSprite2D called "entityNameSprites" along with an AnimatedSprite2D called "entityNameTemplateSprite". The array holds all of the sprites for that entity within the level to switch out their sprites. The template sprite holds the up to date sprite based on the animations added for quicker loading. Add the array to the "allAnimatedSprites" array.
+
+<img width="464" height="59" alt="image" src="https://github.com/user-attachments/assets/7dab1013-889f-4aed-a3b9-e671fb82660c" />
+
 4. In the create_template_sprites() function within 'AnimationManager.gd', add the animations to the template sprite the same way the others within this function have. Set the "entityNameTemplateSprite" to a new AnimatedSprite2D, set its sprite_frames to new SpriteFrames. For each animation that the entity should have, add the animation and set the animation's loop mode to none if it should only play once. set the current animation of the template sprite to whichever should be shown in the edit state. Be sure to remove the sprite_frames' default animation.
+
+<img width="912" height="252" alt="image" src="https://github.com/user-attachments/assets/0fd936fb-9479-48de-9cd3-3d8aedaabbc2" />
+
 5. In the update_animation_fps() function in 'AnimationManager.gd', add a check for if the animationName contains a string unique to your animation, if it does, call set_animation_speed() on the template sprite to change the animation to a different fps.
+
+<img width="730" height="56" alt="image" src="https://github.com/user-attachments/assets/20854faa-8411-4c98-88dd-65b1501d7f43" />
+
 6. Do a similar step for the get_animation_fps() function within 'AnimationManager.gd', but be sure to use get_animation_speed() rather than set_animation_speed().
 7. In the get_all_sprites() function within 'AnimationManager.gd', add a for loop to add all animated sprites within the scene to your array of sprites (Your entity MUST be part of a group that can be iterated through).
+
+<img width="488" height="52" alt="image" src="https://github.com/user-attachments/assets/caa6f442-6530-4d4c-b8e0-90a7d7cefd83" />
+
 8. In the get_default_animation_by_name() function in 'AnimationManager.gd', add a check for if the animation name has a string unique to the new animation, set the entityName to the name of the new entity.
+
+<img width="273" height="54" alt="image" src="https://github.com/user-attachments/assets/e5af014a-76b8-4d23-8292-7cc87eeabd89" />
+
 9. In the refresh_animations() function in 'AnimationManager.gd', iterate through all sprites within the new array, and set their sprite_frames to that of the template sprite.
+
+<img width="542" height="54" alt="image" src="https://github.com/user-attachments/assets/3dcd3bbe-47ae-4b64-b2a9-a6ba731021b7" />
+
 10. In the update_template_sprites() function within 'AnimationManager.gd', iterate through all animations within the template sprite, and call replace_animation_by_name on the template sprite's animation
+
+<img width="547" height="54" alt="image" src="https://github.com/user-attachments/assets/ac291382-48ee-4925-a24a-4a0d61df15e0" />
+
 11. In the "animations" section within the make_new_level() function in 'ImportExportManager.gd', add the new animations and set their default fps to 8.0.
+
+<img width="221" height="251" alt="image" src="https://github.com/user-attachments/assets/0ac913b8-9d8f-4c0c-b536-e23128c7cda1" />
+
 12. In the "animations" section within the export_level() function in 'ImportExportManager.gd', add the new animations following the same format as the rest.
+13. Create a folder for the new entity assets at "res://Assets/Sprites/Entities/(EntityName). Within that folder, create folders for each animation of that entity. In each of those folders, add the frames for the corresponding animations, naming them 1.png, 2.png, 3.png, and so on based on which frame they are within the animation.
+
+<img width="231" height="311" alt="image" src="https://github.com/user-attachments/assets/98e96187-1f4b-4ab8-a4c9-3949e7396d98" />

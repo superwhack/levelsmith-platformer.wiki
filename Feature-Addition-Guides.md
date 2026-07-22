@@ -2,7 +2,7 @@
 
 All objects are stored in `TileSet.tres`, where they are given an ID and data depending on their type.
 
-<img width="1269" height="247" alt="image" src="https://github.com/user-attachments/assets/bdc218b4-175f-4adb-9c6b-749f9a8edeae" />
+<img width="480" height="247" alt="image" src="https://github.com/user-attachments/assets/efc91936-f383-436e-826d-a823b179cad2" />
 
 Additionally, object IDs are stored as enum values in `Global.gd.`
 

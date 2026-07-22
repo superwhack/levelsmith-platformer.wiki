@@ -34,7 +34,7 @@
 **Misc**
 * [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
 * [FileSearch](https://github.com/superwhack/levelsmith-platformer/wiki/FileSearch)
-* [Global Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Settings)
+* [Global Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Settings-Menu)
 
 ## Editor
 **Tiles & Entities**
@@ -51,6 +51,7 @@
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
 * [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
 * [Asset Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Asset-Manager)
+* [Level Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Settings-Menu)
 
 **Misc**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)

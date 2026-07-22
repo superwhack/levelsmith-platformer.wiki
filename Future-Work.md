@@ -31,6 +31,17 @@ Expand the goal system beyond simply reaching the exit by allowing designers to 
 - Optional custom goal names displayed on the completion screen.
 
 ---
+## Global Settings Additions
+Add more to the global settings menu to increase user accessibility.
+- Auto Saving with a control for how often it should occur
+- Language, adding in Spanish would be the first thing
+- Colourblind mode toggle
+   - Changes the textures on the default tiles to make it clearer which is which (Adding symbols to them would work)
+- Resolution Changing
+- Themes / Light and Dark Mode
+- Units of Measurement
+   - Imperial / Metric
+
 
 ## Level Background
 

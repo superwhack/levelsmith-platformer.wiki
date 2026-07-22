@@ -71,10 +71,10 @@ Each section contains a list of buttons, based on the template scene `TilebarBut
 
 To add compatibility with the asset manager (and allow an object to have its asset swappable,) different steps are taken for each object type.
 
-# Tile & Prop Image Swapping
+## Tile & Prop Image Swapping
 
 To make a tile or prop compatible with image swapping, simply add it to the appropriate string array in `ImageSwapping.gd`.
 
 <img width="775" height="89" alt="image" src="https://github.com/user-attachments/assets/94f3fe4f-02a4-4349-9464-219c5f708463" />
 
-# Entity Animation Swapping
+## Entity Animation Swapping

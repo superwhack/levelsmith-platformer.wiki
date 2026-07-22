@@ -3,7 +3,6 @@ Global Settings Menu is where application-wide settings are changed, currently t
 ***
 
 ## Connected Systems
-_List of connecting/parent/subsystems._
 
 **Connecting Systems:**
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
@@ -13,7 +12,6 @@ _List of connecting/parent/subsystems._
 ***
 
 ## Related Controls
-_List of related controls._
 
 **Key(s): (Esc)**
 * Closes the menu

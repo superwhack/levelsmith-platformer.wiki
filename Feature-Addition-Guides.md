@@ -28,6 +28,8 @@ To add an object, create a new "tile" in the tile set, and ensure its ID is uniq
 * Entities should have a "preview" variant in `Scenes/Preview` that's a script-less image of the entity. This prevents the preview from interacting with the main tile map via collision.
 * Preview variants of entities should be added as alternative tiles to the main entity with an ID of **2**.
 
+## Entity Properties
+
 ## Adding Props
 * Props have IDs of at least 600.
 * Props must be added using an atlas source, similarly to tiles. Images of props should be in `res://Assets/Defaults/Assets/Sprites/Props`.

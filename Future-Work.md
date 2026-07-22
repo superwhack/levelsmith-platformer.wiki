@@ -77,7 +77,14 @@ Expose gameplay properties for special tiles through the Level Settings menu, al
 - Slider ranges limited to reasonable gameplay values.
 
 ---
+## Enemy Level Settings
+Add additional settings that affect all enemies within a level.
+- Always Active: Disables the check on enemies to have them not move until on screen.
+- Tile Interaction: When disabled, turns off checks for enemies interacting with bounce/slow tiles. (Maybe add in a separate toggle for death block interaction.)
+- Enemy/Enemy Interaction: When disabled, enemies won't collide with each other.
 
+
+---
 ## Health Pickup
 
 Add a collectible item that restores player health, making longer levels more forgiving and providing a foundation for future power-up systems.

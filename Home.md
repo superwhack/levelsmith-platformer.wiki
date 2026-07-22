@@ -3,7 +3,12 @@
 Welcome to the **Foundry2D Wiki**! This wiki serves as the primary documentation for Foundry2D, covering its features, systems, workflows, and development practices. Whether you're using the editor to prototype levels or contributing to the project, you'll find information here to help you get started.
 
 ## What is Foundry2D?
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/superwhack/levelsmith-platformer/main/levelsmith-platformer/Assets/UserInterface/Logo.png"
+   alt="Foundry2D Logo" 
+   width="700"
+   height = "300">
+</p>
 Foundry2D is a **rapid 2D level prototyping tool** built in Godot. It allows users to quickly create platformer levels by placing tiles, entities, and gameplay objects through an intuitive visual editor. The project was designed to streamline the level creation process while remaining flexible enough to support a wide variety of mechanics and gameplay ideas.
 
 Some of Foundry2D's key features include:

@@ -43,8 +43,7 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Add default animations for idle and death
-2. Add Asset Manager compatibility
+1. None
 
 **Risks:**
 * N/A

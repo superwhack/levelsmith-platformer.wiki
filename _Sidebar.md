@@ -7,7 +7,7 @@
 * [Page Template](https://github.com/superwhack/levelsmith-platformer/wiki/Systems-Page-Template-(replace-with-system-name))
 
 **Known Issues**
-* [list of issues](https://github.com/superwhack/levelsmith-platformer/wiki/Known-Issues)
+* [List of Issues](https://github.com/superwhack/levelsmith-platformer/wiki/Known-Issues)
 
 **Future Works**
 * [Planned Tasks](https://github.com/superwhack/levelsmith-platformer/wiki/Future-Works)

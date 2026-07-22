@@ -4,7 +4,7 @@ This scene holds three distinct but connected parts. The Main Menu Screen, New L
 
 ## Connected Systems
 
-**Connecting Systems: **
+**Connecting Systems:**
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 * [Import/Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Import-Export-Manager)
 
@@ -32,7 +32,30 @@ Displays a grid list of all the levels currently stored in the user's directory,
 
 ***
 
+## Important Variables
+_Name the most important variables, their type, and what their purpose is_
 
+* **`Buttons`** = An export group of a series of clickable buttons on the main menu.
+* **`Overlays`** = An export group of overlays that can be displayed to the user on the main menu.
+* **`New Level`** = An export group for all the UI related to creating a new level.
+* **`Import Level`** = An export group for all the UI related to importing an already existing level. 
+* **`Duplicate Level`** = An export group for all the UI related to duplicating an already existing level. 
+* **`MetaData`** = An export group for all the UI labels and textures that get replaced when selecting a level with different metadata.
+* **`exportLevelButton`** = A button that exports the selected level to the user's given folder.
+* **`levelList`** = A reference to the VBoxContainer that will contain all the level list items. 
+* **`Level List Item`** = An exported reference to the level list item packed scene, used to instantiate new level list items as needed. 
+* **`globalSettingsButton`** = A button that opens up the global settings menu for the entire tool. 
+
+## Important Functions
+_Name of the most important functions, their parameters, and what they do._
+
+* **`func ready() -> void`**: Assigns all proper signals, and does appropriate signals per being web/application build. 
+
+* **`func overlay_show/hide...() -> void`**: Shows or hides the appropriate overlay to the user. 
+
+* **`func import_level() -> void`**: Imports and loads the level from the given directory. Fails if the file path given is incorrect to what is expected.
+
+***
 
 
 

@@ -65,6 +65,12 @@ Each section contains a list of buttons, based on the template scene `TilebarBut
 
 ## Hotkey Compatibility
 
+All hotkey inputs for selecting objects are handled in `HotkeyManager.gd`. To add a hotkey, ensure the appropriate key input exists. (Currently, keys 1 to 9 have select inputs.) Then, in the appropriate section, add an elif statement for selecting the newly added button using the next free index of the button array.
+
+<img width="519" height="361" alt="image" src="https://github.com/user-attachments/assets/9cd357a7-49f1-4e3c-b5f7-dcd5fb523494" />
+
+The button arrays are automatically populated if the tilebar button was properly added to the scene. (See _Adding Object Buttons_)
+
 ## Miscellaneous Behavior
 
 # Asset Swapping

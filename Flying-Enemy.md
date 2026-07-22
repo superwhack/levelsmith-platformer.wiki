@@ -20,8 +20,6 @@ Unlike Patrol enemies, Flying Enemies are not constrained to ground navigation a
 ***
 
 ## Bugs
-_List of known bugs. Be descriptive but keep it brief!_
-
 * None
 
 ***
@@ -43,6 +41,7 @@ _List of known bugs. Be descriptive but keep it brief!_
 * Uses direct velocity-based movement (no pathfinding).
 * Ignores gravity.
 * Can collide with level geometry.
+* Preview line demonstrates the way the flying enemy will move and is always visible in the editor.
 
 ***
 
@@ -100,6 +99,11 @@ _List of known bugs. Be descriptive but keep it brief!_
 **Future Work:**
 1. Add support for variable movement patterns (e.g., sine wave, circular)
 2. Add visual indicators for patrol path in editor
+3. Add progress from moving platforms
+4. Add line visibility from moving platforms
+5. Add easing from moving platforms
+6. Add delay from moving platforms
+7. Make flying enemy and moving platforms have a child node that marks them as entities 'on rails' to avoid duplication
 
 **Risks:**
 * None

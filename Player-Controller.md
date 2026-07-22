@@ -16,15 +16,15 @@ The player controller allows the user to move the player while testing a level. 
 _List of related controls._
 
 **Key(s):**
-* **Space, W or ↑:** Jump, either from the ground or while coyote time is still left.
-* **A or ←:** Move Left
-* **D or →:** Move Right
+* **Space, W or ↑:** Jump, either from the ground or while coyote time is still left. Wall jump if it's enabled. Double jump if it's enabled. Get a higher bounce off of hazard tiles or enemies.
+* **A or ←:** Move Left, When against a wall start wall sliding if Wall Jump is enabled
+* **D or →:** Move Right, When against a wall start wall sliding if Wall Jump is enabled
 * **S or ↓:** Drop through One-Way tiles if the ability to do so is enabled.
 ***
 
 ## Bugs
 
-* Slopes may cause odd behaviors, such as the player moving upwards more slowly than downwards.
+* Weird collision can sometimes happen with raycasts
 ***
 
 ## Feature List / Breakdown of Features
@@ -35,7 +35,7 @@ _List of related controls._
 
 **Player Finite State Machine:**
 * The player's animations and abilities are determined by a Finite State Machine.
-* Player's state moves between Grounded, Running, Jumping, Bouncing, Falling, Sliding, Victory, and Dead.
+* Player's state moves between Grounded, Running, Jumping, Bouncing, Falling, Sliding, Victory, Hurt, Bounce Tile Bouncing, and Dead.
 
 **Player Interaction:**
 * Using ray casts, the player will interact differently with each tile type, depending on what side the player makes contact from.
@@ -127,13 +127,12 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-* None currently
+* More properties to adjust (Enemy bounce strength, wall slide speed, max ice speed, ice acceleration above top speed, etc.)
 
 **Risks:**
 * None currently
 ***
 
 ## Miscellaneous Notes
-_A place for miscellaneous notes pertaining to this system._
 
 * None

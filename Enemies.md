@@ -1,7 +1,7 @@
 ## System Summary
 Different types of enemies
 
-There are three different types of enemies that are children of the BaseEnemyClass, EnemyPatrol, EnemyFly, and EnemyShooting. These three enemies pose threat to the player and should be avoided or stomped on during gameplay.
+There are four different types of enemies that are children of the BaseEnemyClass, EnemyPatrol, EnemyFly, EnemyStationary and EnemyShooting. These four enemies pose threat to the player and should be avoided or stomped on during gameplay. Additionally the MovingPlatform is also a child of this class, although it doesn't pose any threat to the player.
 ***
 
 ## Connected Systems
@@ -16,11 +16,11 @@ There are three different types of enemies that are children of the BaseEnemyCla
 * [Flying Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Flying-Enemy)
 * [Shooting Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Shooting-Enemy)
 * [Stationary Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Stationary-Enemy)
+* [Moving Platform](https://github.com/superwhack/levelsmith-platformer/wiki/Moving-Platform)
 
 ***
 
 ## Bugs
-_List of known bugs. Be descriptive but keep it brief!_
 
 * None
 ***
@@ -31,24 +31,28 @@ _List of known bugs. Be descriptive but keep it brief!_
 * When landed on, the player defeats them and gets a bounce, larger if they're holding jump.
 * When run into from another direction, the player takes damage.
 * All enemy types have properties that can be adjusted.
+* Enemies can have tile interactions toggled typically.
 
 **Patrolling Enemy:**
 * Property Ground Speed: Controls how fast the enemy moves on the ground.
 * Property Restricted: Controls if the enemy turns or falls when it would pass over an empty tile.
+* Property Facing: Controls which direction the enemy is initially facing.
 
 **Shooting Enemy:**
 * Property Direction: Controls the direction that the enemy is shooting.
+* Property Random Direction: Disables direction and makes the enemy fire randomly instead.
 * Property Fire Rate: Controls how fast the enemy fires.
 * Property Shot Speed: Controls the speed of the projectiles the enemy fires.
 * Projectile Bounce: Toggle for allowing the player to jump on projectiles.
-* Gravity: Toggle for giving the shooting enemy gravity
+* Gravity: Toggle for giving the shooting enemy gravity and allowing for vertical tile interaction.
 
 **Flying Enemy:**
 * Property Flying Speed: Controls the speed the enemy is flying at.
 * Property Endpoint: Sets the second point the enemy will fly to and from.
 
 **Stationary Enemy:**
-* Property Gravity: Controls if the enemy has gravity applied or if it hovers.
+* Property Gravity: Controls if the enemy has gravity applied or if it hovers, also enabled vertical tile collisions.
+* Property Facing: Controls which way the enemy is facing.
 
 **Animations:**
 * All enemies are animated, each with different animations.
@@ -76,12 +80,15 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 * **`func check_out_of_bounds() -> bool`**: Checks if the enemy is outside of the bounds of the level.
 
+* **`func detect_tiles(horizontal: bool = false) -> void`**: Checks tile collisions under and above, if horizontal is true then it also checks for horizontal collisions. Can collide with bounce and slow tiles.
+
 ***
 
 ## Future Work / Risks
 
 **Future Work:**
-1. Give the patrolling enemy smoother movement down slopes
+1. Rename class, Enemy doesn't work since MovingPlatform is also a child of it (and that isn't an enemy)
+2. More enemies?
 
 **Risks:**
 * None

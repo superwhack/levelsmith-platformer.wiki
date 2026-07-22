@@ -1,6 +1,6 @@
 # Welcome to the levelsmith-platformer(Foundry2D) wiki!
 
-Welcome to the **Foundry2D Wiki**! This wiki serves as the primary documentation for Foundry2D, covering its features, systems, workflows, and development practices. Whether you're using the editor to prototype levels or contributing to the project, you'll find information here to help you get started.
+This wiki serves as the primary documentation for Foundry2D, covering its features, systems, workflows, and development practices. Whether you're using the editor to prototype levels or contributing to the project, you'll find information here to help you get started.
 
 ## What is Foundry2D?
 <p align="center">

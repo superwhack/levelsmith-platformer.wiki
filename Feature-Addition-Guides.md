@@ -29,6 +29,53 @@ To add an object, create a new "tile" in the tile set, and ensure its ID is uniq
 * Preview variants of entities should be added as alternative tiles to the main entity with an ID of **2**.
 
 ## Entity Properties
+* This section covers adding properties to existing entities and also creating the first properties to an entity. If you are dealing with a new entity, you will need to start with creating a resource file.
+
+### Resource File
+* If the entity didn't have properties before, create a new Preset file for it inside Scripts/Editor/Properties.<br>
+<kbd><img width="546" height="315" alt="image" src="https://github.com/user-attachments/assets/1ea91502-038c-4df9-9d30-c387320f6172" /></kbd>
+* Then in Resources/PlayerPresets, create a new resource inside the folder. After it's been created as a standard resource, attach the Preset file created earlier as a script for it.<br>
+<kbd><img width="345" height="440" alt="image" src="https://github.com/user-attachments/assets/d39bceca-e9ce-4876-bf4f-1f35998f0259" /></kbd>
+<kbd><img width="347" height="567" alt="image" src="https://github.com/user-attachments/assets/3e851918-48f1-4cf1-b8cc-0bed44c5c6fd" /></kbd>
+
+
+### Property Menu
+* If adding properties onto a new entity, first create the margin container in the PropertyMenu scene that the entity will belong to, as well as a VBox underneath it to contain each individual property. Then add the margin to the PropertyMenu.gd script and link it in using the inspector.<br>
+<kbd><img width="295" height="402" alt="image" src="https://github.com/user-attachments/assets/8870a419-85cb-471b-820a-63bed628997d" /></kbd>
+<kbd><img width="322" height="295" alt="image" src="https://github.com/user-attachments/assets/cafa5cec-d822-43d4-97fe-9d04a5641975" /></kbd>
+
+* When adding in a new property, you need to create a way for the user to change it. There are currently three scenes that can be instantiated as a child of the Entity Property Menu VBox. They are PropertySlider, PropertyDropdown, and PropertyToggle. Once instantiated, the menus have different exports than can be changed in the inspector, Dropdown and Toggle both have name, and the Slider has name, unit (optional), Min/Max, Slider Step, and value append (optional).<br>
+<kbd><img width="327" height="507" alt="image" src="https://github.com/user-attachments/assets/73316f2b-0ac6-49e7-9787-6663bff4fbfa" /></kbd>
+
+* First, in the script add the property and connect it to the property created, if the entity didn't have properties before, add in the @export_group for it as well.<br>
+<kbd><img width="631" height="496" alt="image" src="https://github.com/user-attachments/assets/63e98ee7-f876-4cd4-9823-7c233f57e1eb" /></kbd>
+
+* Now take the new property and connect it to the required functions, sliders gets connected to _on_drag_ended (which will eventually run update_values), checkboxes and dropdowns get connected to update_values directly.<br>
+<kbd><img width="596" height="417" alt="image" src="https://github.com/user-attachments/assets/addefa5f-6a62-4372-b4a5-bf2e682dbca4" /></kbd>
+
+
+* If creating a new entity for the menu, add in the code to change the name of the menu in the _process() function (also any repeated updates get handled here like .adjust_arrow()). Additionally when creating a new entity, the menu needs to be wired into show_menu() to appear when clicked.<br>
+<kbd><img width="510" height="351" alt="image" src="https://github.com/user-attachments/assets/a673ba11-9066-47ec-9a1d-0ee9d5f05094" /></kbd>
+<kbd><img width="550" height="310" alt="image" src="https://github.com/user-attachments/assets/89d87ff7-4cae-4525-9251-f44744aa0399" /></kbd>
+
+
+* Add the property into the update_sliders() function, this runs when the menu is first loaded and fetches the values to set all properties too depending on what's in the tres files for each entity.<br>
+<kbd><img width="747" height="430" alt="image" src="https://github.com/user-attachments/assets/034a4899-d713-4101-aa08-d79fce624eb5" /></kbd>
+
+* Now add the property into update_values() as well, this function runs whenever any value gets changed by a slider, toggle, or dropdown. It updates the entity's property file to be up to date with modified values.<br>
+<kbd><img width="791" height="385" alt="image" src="https://github.com/user-attachments/assets/488f511a-a39b-4905-bd37-34447490e0c7" /></kbd>
+
+### Import Export Manager
+* In Import Export manager, two key areas need to be changed whenever a new property is added. First you must go into export_level(), add the entity into it if it wasn't already there, otherwise just add in a line for the property.<br>
+<kbd><img width="617" height="441" alt="image" src="https://github.com/user-attachments/assets/c10786ff-37ac-4321-b093-9c3437557ac5" /></kbd>
+
+* Then, in match_enemy_type, add in the property so it gets properly loaded when importing a level. Add in the case to the match statement if the entity didn't exist or didn't have properties before.<br>
+<kbd><img width="631" height="267" alt="image" src="https://github.com/user-attachments/assets/713be7cf-306d-445c-8ae2-ab4cbdf65f40" /></kbd>
+
+### Example Script
+* The entity's script needs to read the values saved on it's property file, it does this in assign_script() and apply_script().
+<kbd><img width="742" height="567" alt="image" src="https://github.com/user-attachments/assets/a4e3ffd4-bc69-4d2d-8961-cab215235264" /></kbd>
+
 
 ## Adding Props
 * Props have IDs of at least 600.

@@ -9,7 +9,6 @@ The patrolling enemy moves back and forth, it harms the player if it makes conta
 ***
 
 ## Bugs
-_List of known bugs. Be descriptive but keep it brief!_
 
 * None
 ***
@@ -20,6 +19,7 @@ _List of features and descriptions within system._
 **Patrolling Behavior:**
 * The enemy moves horizontally when it spawns in. Its starting direction can be set to left or right.
 * Restricted patrolling enemies will pivot when reaching the edge of a platform.
+* Direction determines which way the enemy will initially face
 
 ***
 
@@ -39,13 +39,11 @@ _List of features and descriptions within system._
 ## Future Work / Risks
 
 **Future Work:**
-1. Add interactions with tile types such as slow and bounce.
+1. Add a property to allow it to jump up a tile.
 
 **Risks:**
 * None
 ***
 
 ## Miscellaneous Notes
-_A place for miscellaneous notes pertaining to this system._
-
 * None

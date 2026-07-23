@@ -59,9 +59,9 @@ _List of known bugs. Be descriptive but keep it brief!_
 
 **`momentumShare: bool`** = If true, the platform's velocity gets shared with the player when they move off of it.
 
-**`delay: float` = The delay, in seconds, that the platform has before it starts moving after hitting a target point
+**`delay: float`** = The delay, in seconds, that the platform has before it starts moving after hitting a target point
 
-**`alwaysActive: bool` = When on, the platform starts moving before being on screen. Makes it easy to line up platforms.
+**`alwaysActive: bool`** = When on, the platform starts moving before being on screen. Makes it easy to line up platforms.
 
 
 ***

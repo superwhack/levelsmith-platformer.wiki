@@ -47,6 +47,7 @@
 | | Move | Left Mouse Button + Drag |
 | | Delete | Right Mouse Button |
 | | Duplicate | <kbd>Ctrl</kbd> + Left Mouse Button |
+| | Rotate *(props only)* | <kbd>R</kbd> |
 
 ---
 

@@ -44,7 +44,7 @@ Afterward, you may find these pages helpful:
 - [Asset Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Asset-Manager)
 - [Importing & Exporting Levels](https://github.com/superwhack/levelsmith-platformer/wiki/Importing-and-Exporting)
 - [Known Issues](https://github.com/superwhack/levelsmith-platformer/wiki/Known-Issues)
-- [Future Work](https://github.com/superwhack/levelsmith-platformer/wiki/Future-Works)
+- [Future Work](https://github.com/superwhack/levelsmith-platformer/wiki/Future-Work)
 
 ## Contributing
 

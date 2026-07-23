@@ -136,6 +136,14 @@ Use Ctrl + Z and Ctrl + Y to undo and redo changes.
 - Track a history of changes
 - Undo and restore those changes without losing progress
 
+---
+
+## Changeable Grid Size
+
+Change the size of a level after it has been created
+
+- Either have this available in the level settings, or add little handles on the edges of the playable area that allow for it to be resized.
+- Should keep level content, only erase if making it smaller
 
 ## Other Polish Bits
 
@@ -161,3 +169,15 @@ Smaller tasks that can make the project more fleshed out
 - Keep property menu on screen after returning to editor, if it was open before going into the play mode.
 - Changeable controls, for editor and play mode.
 - Better onboarding
+- Value snapping for sliders
+- Eyedropper tool for tools
+- Allow the property menu to be moved around
+- Reorder the animations in the animation swapper for each entity.
+- More feedback from the cursor for each tool
+- Toggleable visible track for moving platforms
+- If a property fails to import when loading a level, give a popup and load default properties
+- Editable sprites for the projectile types
+- More editable properties for the enemies
+- Center camera to mouse button
+- Additional animation for double jump and wall jump
+- Change player animation speed based on movement speed

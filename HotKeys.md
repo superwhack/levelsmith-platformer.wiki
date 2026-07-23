@@ -32,13 +32,13 @@
 |------|--------|--------|
 | **Brush Tool** <kbd>Z</kbd> | Paint | Left Mouse Button |
 | | Erase | Right Mouse Button |
-| | Rotate *(Entities & Props only)* | <kbd>R</kbd> |
+| | Rotate *(Slope prop only)* | <kbd>R</kbd> |
 
 | Tool | Action | Key(s) |
 |------|--------|--------|
 | **Box Brush Tool** <kbd>X</kbd> | Fill Area | Left Mouse Button |
 | | Erase Area | Right Mouse Button |
-| | Rotate *(Entities & Props only)* | <kbd>R</kbd> |
+| | Rotate *(Slope prop only)* | <kbd>R</kbd> |
 | | Confirm Placement | <kbd>Space</kbd> |
 
 | Tool | Action | Key(s) |
@@ -47,7 +47,6 @@
 | | Move | Left Mouse Button + Drag |
 | | Delete | Right Mouse Button |
 | | Duplicate | <kbd>Ctrl</kbd> + Left Mouse Button |
-| | Rotate *(Entities & Props only)* | <kbd>R</kbd> |
 
 ---
 

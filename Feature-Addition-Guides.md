@@ -62,8 +62,8 @@ To add an object, create a new "tile" in the tile set, and ensure its ID is uniq
 * Add the property into the update_sliders() function, this runs when the menu is first loaded and fetches the values to set all properties too depending on what's in the tres files for each entity.<br>
 <kbd><img width="747" height="430" alt="image" src="https://github.com/user-attachments/assets/034a4899-d713-4101-aa08-d79fce624eb5" /></kbd>
 
-* Now add the property into update_values() as well, this function runs whenever any value gets changed by a slider, toggle, or dropdown. It updates the entity's property file to be up to date with modified values.<br>
-<kbd><img width="791" height="385" alt="image" src="https://github.com/user-attachments/assets/488f511a-a39b-4905-bd37-34447490e0c7" /></kbd>
+* Now add the property into update_values() as well, this function runs whenever any value gets changed by a slider, toggle, or dropdown. It updates the entity's property file to be up to date with modified values. Remember to set up default values in case the imported level lacks that property on the entity.<br>
+<kbd><img width="690" height="225" alt="image" src="https://github.com/user-attachments/assets/49c909ef-13fc-4f43-90f9-ab84a77dd38f" /></kbd>
 
 ### Import Export Manager
 * In Import Export manager, two key areas need to be changed whenever a new property is added. First you must go into export_level(), add the entity into it if it wasn't already there, otherwise just add in a line for the property.<br>

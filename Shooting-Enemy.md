@@ -34,6 +34,8 @@ The Shooting Enemy fires a projectile in a given direction consistently while in
 * **`fireRate: float`** = How fast the enemy fires.
 * **`gravityOn: bool`** = If gravity applies to the enemy.
 * **`projBounce: bool`** = Whether the projectiles can be bounced on by the player.
+* **`persistence: bool`** = If true, the projectiles won't disappear when off screen.
+* **`alwaysActive: bool`** = If true, the shooting enemy is always processing to fire and has physics.
 
 
 ## Important Functions

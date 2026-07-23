@@ -108,3 +108,56 @@ Provide full controller compatibility for both gameplay and editor functionality
 - Visual highlighting of the currently selected UI element.
 - Compatible with property menus and editor controls.
 - Intended to support complete editor workflows using only a controller.
+
+---
+
+## Level chaining
+
+Ability to connect multiple levels together so they can be played in sequence.
+
+- Create "worlds", which are groups of levels that chain together
+- Import and export worlds.
+- (THIS WOULD BE REALLY DIFFICULT AND PROBABLY VERY INSECURE) Export a level/world as its own executable.
+
+---
+
+## Texture Packs
+
+Export and/or import all the assets from a level at once.
+
+- Ability to effectively reskin any given level. Turn your level from default to Mario to Sonic!
+- Ability to partially import from a texture pack.
+
+---
+
+## Undo and Redo
+
+Use Ctrl + Z and Ctrl + Y to undo and redo changes.
+- Track a history of changes
+- Undo and restore those changes without losing progress
+
+
+## Other Polish Bits
+
+Smaller tasks that can make the project more fleshed out
+
+- Toggleable input buffering on the player
+- More shortcuts (especially relating to switching between play / edit)
+- Editable forgiveness range for tile/enemy detection
+- Describe shortcuts/hotkeys better in game
+- Circular slider to select the angle for the shooting enemy
+- More detailed control text on the bottom
+- Better indication of tile mode / entity mode
+- Colorblind accessibility with tile icons.
+- Editable background color
+- Hitbox visibility in asset manager
+- Enemies interact with tile effects
+- Pathfinding for flying enemies
+- Adjustable volumes per sound effect
+- Invisible walls
+- Multiple basic blocks, or the ability to have multiple different assets for the same tile type.
+- Copy and paste in the property menu
+- Rotatable one-way tiles
+- Keep property menu on screen after returning to editor, if it was open before going into the play mode.
+- Changeable controls, for editor and play mode.
+- Better onboarding

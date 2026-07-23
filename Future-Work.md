@@ -145,6 +145,8 @@ Change the size of a level after it has been created
 - Either have this available in the level settings, or add little handles on the edges of the playable area that allow for it to be resized.
 - Should keep level content, only erase if making it smaller
 
+---
+
 ## Other Polish Bits
 
 Smaller tasks that can make the project more fleshed out

@@ -33,15 +33,19 @@ This system replaces multiple camera controllers with a single unified state-bas
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-* **`roamCellCount: float`** = An exported variable that determines how far a user can pan away from the level scene before being clamped.
-* **`moveSpeed: float`** = An exported variable that determines how fast a user can move around the level scene when using WASD.
+* **`roamCellCount: float`** = A variable that determines how far a user can pan away from the level scene before being clamped.
+* **`moveSpeed: float`** = A variable that determines how fast a user can move around the level scene when using WASD.
 * **`isPanning: bool`** = Whether the user is in the middle of panning the camera.
 * **`panSpeed: float`** = How fast the user can pan the screen via middle mouse button click.
 
-* **`zoomSpeed: float`** = An exported variable that determines how fast a user can zoom in or out the camera.
-* **`maxZoomOut: float`** = An exported variable that determines how far a user can zoom out.
-* **`maxZoomIn: float`** = An exported variable that determines how close a user can zoom in.
-* **`playZoom: float`** = An exported variable that determines how zoomed a camera is on the player. 
+* **`zoomSpeed: float`** = A variable that determines how fast a user can zoom in or out the camera.
+* **`maxZoomOut: float`** = A variable that determines how far a user can zoom out.
+* **`maxZoomIn: float`** = A variable that determines how close a user can zoom in.
+
+* **`playZoom: float`** = A variable that determines how zoomed a camera is on the player. Set in level settings.
+* **`followSpeed: float`** = A variable that determines how quickly the camera follows the player as a percentage. Set in level settings.
+* **`deadzone: float`** = A variable that determines how far the player can move outside the centre of the screen before the camera follows. Set in level settings.
+* **`cameraPlayClamp: bool`** = A variable that determines if the camera is clamped into the level bounds during play or not. Set in level settings.
 
 * **`gridLines: TileMapLayer`** = An exported variable for the grid lines tile map.
 * **`levelBounds: Rect2`** = The absolute level bounds so that the camera cannot zoom out too much.
@@ -87,7 +91,7 @@ _Name of the most important functions, their parameters, and what they do._
 _List and description of upcoming work/risks._
 
 **Future Work:**
-1. Adding setting toggles for certain camera movements, such as edge pan.
+1. None
 
 **Risks:**
 * No known risks.

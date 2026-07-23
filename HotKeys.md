@@ -38,7 +38,7 @@
 |------|--------|--------|
 | **Box Brush Tool** <kbd>X</kbd> | Fill Area | Left Mouse Button |
 | | Erase Area | Right Mouse Button |
-| | Rotate *(Slope prop only)* | <kbd>R</kbd> |
+| | Rotate *(Slope only)* | <kbd>R</kbd> |
 | | Confirm Placement | <kbd>Space</kbd> |
 
 | Tool | Action | Key(s) |

@@ -25,7 +25,7 @@ The manager also serves as the central coordinator for gameplay UI, including th
 
 ## Related Controls
 
-Gameplay controls are documented under the [[Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)].
+Gameplay controls are documented under the [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller).
 
 The Game Manager additionally handles the following UI controls:
 

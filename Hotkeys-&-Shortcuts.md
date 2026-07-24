@@ -14,6 +14,20 @@
 
 # Editor Controls
 
+## Camera Controls
+| Action | Key(s) |
+|--------|--------|
+| Move Up | <kbd>W</kbd> |
+| Move Down | <kbd>S</kbd> |
+| Move Left | <kbd>A</kbd> |
+| Move Right | <kbd>D</kbd> |
+| Pan Camera | <kbd>Middle Mouse Button</kbd> + Drag |
+| Fast Pan | <kbd>Middle Mouse Button</kbd> + <kbd>Shift</kbd> + Drag |
+| Zoom In | <kbd>Scroll Up</kbd>, <kbd>+</kbd> |
+| Zoom Out | <kbd>Scroll Down</kbd>, <kbd>-</kbd> |
+
+## Misc
+
 ## Brush Tool
 | Action | Key(s) |
 |--------|--------|
@@ -60,8 +74,6 @@
 
 | Action | Key(s) |
 |--------|--------|
-
-| Mute (Temporary) | <kbd>M</kbd> |
 | Zoom In | <kbd>=</kbd> |
 | Zoom Out | <kbd>-</kbd> |
 | Copy (Modifier) | <kbd>Ctrl</kbd> |

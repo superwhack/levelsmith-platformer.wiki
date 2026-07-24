@@ -28,19 +28,20 @@ _List of features and descriptions within system._
 **Preview Line:**
 * Displays the plane where a flying enemy or moving platform will move.
 * Updates when the offset for its parent entity is changed via the property menu
-* Endpoint is an arrow that points in the direction of the movement path.
 ***
 
 ## Important Variables
 _Name the most important variables, their type, and what their purpose is_
 
-* **`endpoint : Sprite2D`** = An arrow sprite that rotates according to where the preview line points.
+
+* **`startpoint : Sprite2D`** = A sprite that originates at the center of the tile of its parent entity.
+* **`endpoint : Sprite2D`** = A sprite that rotates according to where the preview line points.
 * **`parent : Node2D`** = A reference to the parent entity. 
 
 ## Important Functions
 _Name of the most important functions, their parameters, and what they do._
 
-* **`func update(offset : Vector2) -> void`**: Updates the line's position, points and arrow direction. 
+* **`func update(offset : Vector2) -> void`**: Updates the line's position and points direction. 
 
 ***
 

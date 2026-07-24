@@ -52,6 +52,7 @@
 * [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
   * [Level Screenshot Camera](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Screenshot-Camera)
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
+* [Asset Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Asset-Manager)
 * [Custom Cursor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Custom-Cursor-Manager)
 
 **Tiles & Entities**
@@ -64,18 +65,17 @@
 * [Shooting Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Shooting-Enemy)
 * [Stationary Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Stationary-Enemy)
 * [Moving Platform](https://github.com/superwhack/levelsmith-platformer/wiki/Moving-Platform)
-
-**Tools**
 * [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
-* [Asset Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Asset-Manager)
-  * [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
-  * [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
-  * [Audio Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Swapping)
-* [Level Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Settings-Menu)
+
+**Asset Swapping**
+* [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
+* [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
+* [Audio Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Swapping)
 
 **UI**
 * [Editor UI](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-UI)
 * [Toolbar UI](https://github.com/superwhack/levelsmith-platformer/wiki/Toolbar-UI)
+* [Level Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Settings-Menu)
 
 ## Game Specific
 **Managers**

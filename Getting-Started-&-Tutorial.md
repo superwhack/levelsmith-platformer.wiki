@@ -29,7 +29,7 @@ Test out your levels in play mode! To enter play mode, make sure a Player and a 
 
 
 ## Tiles
-There are 8 unique tiles!
+There are 8 unique tiles! Tiles make up the main body of your level
 - Solid Tile: The most basic tile. Acts as ground, walls, and ceilings
 - Slope: A diagonal tile, which is rotatable. Good for ramps, and shaping!
 - One-Way: A tile that can be passed through from beneath, but is solid from the top.
@@ -40,3 +40,16 @@ There are 8 unique tiles!
 - Death Tile: Super ouch! Instantly kills the player.
 
 ## Entities
+There are 9 unique entities! Entities do things, and are modifiable through their property menu.
+- Player: The actual player you control! Extremely customizable, make sure to poke around the property menu for the player! Jump on enemy's heads to defeat them! *Only one player can be placed.*
+- Coin: A collectable coin! Place them to guide and reward your players!
+- Patrolling Enemy: An enemy that walks around! Adjust its speed, and prevent it from falling off of ledges.
+- Stationary Enemy: An enemy that stands in place. It can have gravity, or not!
+- Shooting Enemy: An enemy that shoots projectiles. Change its shooting angle and speed, and allow the player to bounce off of the projectiles!
+- Flying Enemy: An enemy that flies along a path! Change its speed and path easily.
+- Moving Platform: A platform that moves along a path! Change its speed, add a delay, and set its path however you desire!
+- Goal: The end of the level! Touching it will cause you to win.
+- Checkpoint: A place for the player to respawn after they die, besides where they started.
+
+## Props
+There are 6 props, each being simple shapes. Use these to decorate, and indicate. Replace them easily through the asset manager!

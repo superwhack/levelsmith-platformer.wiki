@@ -7,15 +7,15 @@ This page is designed to help you get started and give a short introduction to t
 ## The Editor
 Build and customize your levels in the editor! The main way to interact with the editor is with our three tools:
 
-# The Brush:
+### The Brush:
 - Paint tiles with left click, and erase with right click! 
 - Select the tile you're painting with in the top toolbar.
 
-# The Box Brush:
+### The Box Brush:
 - Paint large, rectangular areas with left click and erase them with right click! 
 - Once the area is right, press SPACE to confirm your action.
 
-# The Cursor (Hand):
+### The Cursor (Hand):
 - Place props and entities with left click, and erase them with right click! 
 - Select the entity or prop you're placing with the top toolbar. 
 - Modify the properties of placed entities by clicking on them with this tool.

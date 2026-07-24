@@ -20,6 +20,7 @@
 * [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
 
 **Managers**
+* [Main Menu Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu-Manager)
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 * [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
@@ -42,43 +43,41 @@
 * [Editor UI](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-UI)
 
 ## Editor
-**Tiles & Entities**
-* [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
+**Managers**
+* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Tile Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Manager)
-* [Toolbar UI](https://github.com/superwhack/levelsmith-platformer/wiki/Toolbar-UI)
-* [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
 * [Entity Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Entity-Manager)
-* [Preview Line](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Line)
-
-**Tools**
+* [Icon Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Icon-Manager)
+* [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
+  * [Level Screenshot Camera](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Screenshot-Camera)
 * [Tool Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Manager)
 * [Custom Cursor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Custom-Cursor-Manager)
-* [Preview Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Manager)
-* [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
-* [Asset Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Asset-Manager)
-* [Level Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Settings-Menu)
 
-**Misc**
-* [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
-* [Main Menu Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu-Manager)
-* [Level Screenshot Camera](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Screenshot-Camera)
-* [Icon Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Icon-Manager)
-* [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
-* [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
-
-**UI**
-* [Editor UI](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-UI)
-
-
-## Game
-**Managers**
-* [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
-
-**Misc**
-* [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
+**Tiles & Entities**
+* [Grid Lines](https://github.com/superwhack/levelsmith-platformer/wiki/Grid-Lines)
+* [Preview Line](https://github.com/superwhack/levelsmith-platformer/wiki/Preview-Line)
+* [Tiles & Entities](https://github.com/superwhack/levelsmith-platformer/wiki/Tiles-&-Entities)
 * [Enemies](https://github.com/superwhack/levelsmith-platformer/wiki/Enemies)
 * [Patrolling Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Patrolling-Enemy)
 * [Flying Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Flying-Enemy)
 * [Shooting Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Shooting-Enemy)
 * [Stationary Enemy](https://github.com/superwhack/levelsmith-platformer/wiki/Stationary-Enemy)
 * [Moving Platform](https://github.com/superwhack/levelsmith-platformer/wiki/Moving-Platform)
+
+**Tools**
+* [Property Editing](https://github.com/superwhack/levelsmith-platformer/wiki/Property-Editing)
+* [Asset Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Asset-Manager)
+  * [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
+  * [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
+* [Level Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Settings-Menu)
+
+**UI**
+* [Editor UI](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-UI)
+* [Toolbar UI](https://github.com/superwhack/levelsmith-platformer/wiki/Toolbar-UI)
+
+## Game Specific
+**Managers**
+* [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
+
+**Player**
+* [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)

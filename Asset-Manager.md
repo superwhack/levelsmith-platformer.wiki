@@ -11,6 +11,7 @@ The asset manager is a menu that allows the user to import and use their own ass
 **Subsystems:**
 * [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
 * [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
+* [Audio Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Swapping)
 ***
 
 ## Related Controls

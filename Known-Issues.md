@@ -10,6 +10,7 @@ If you encounter any issues, try the following steps in order:
 
 ## Known Issues
 
-- **"Missing Dependencies"** errors are almost always caused by a broken merge.
+- **"Missing dependencies"** errors are almost always caused by a broken merge.
 - **File reorganization** can cause severe merge conflicts unless everyone pulls the changes immediately. Approach file moves and renames with extreme caution.
 - **Signal connections should be made in code.** Creating signal connections through the Godot editor has been known to break intermittently.
+- **Branch merge reversion** causes issues with Github/Godot, tricking version control into thinking that the reverted changes still exist

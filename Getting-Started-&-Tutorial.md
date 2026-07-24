@@ -26,3 +26,17 @@ The cursor will **ONLY** affect entities and props, while the brushes will **ONL
 
 ## Play Mode
 Test out your levels in play mode! To enter play mode, make sure a Player and a Goal are placed. Once in play mode, use WASD or the arrow keys as well as space to control your character.
+
+
+## Tiles
+There are 8 unique tiles!
+- Solid Tile: The most basic tile. Acts as ground, walls, and ceilings
+- Slope: A diagonal tile, which is rotatable. Good for ramps, and shaping!
+- One-Way: A tile that can be passed through from beneath, but is solid from the top.
+- Bounce Tile: Springy! Bounces the player up a bit higher than their jump height.
+- Ice Tile: Low friction! Takes longer to get up to speed, but keep a higher maximum speed!
+- Sticky Tile: High friction! Move slowly, wallslide slowly, and reduce your jump height.
+- Hazard Tile: Ouch! Deals 1 damage to the player.
+- Death Tile: Super ouch! Instantly kills the player.
+
+## Entities

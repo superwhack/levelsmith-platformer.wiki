@@ -30,9 +30,9 @@
   * [Level Metadata](https://github.com/superwhack/levelsmith-platformer/wiki/Metadata)
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 * [Animation Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Manager)
+* [PopUp Manager](https://github.com/superwhack/levelsmith-platformer/wiki/PopUp-Manager)
 
 **UI**
-* [PopUp Manager](https://github.com/superwhack/levelsmith-platformer/wiki/PopUp-Manager)
 * [Main Menu](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
   * [Level List Item](https://github.com/superwhack/levelsmith-platformer/wiki/Level-List-Item)
 * [Global Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Settings-Menu)

@@ -1,5 +1,4 @@
 ## Home
-**Misc**
 * [Home](https://github.com/superwhack/levelsmith-platformer/wiki)
 
 **Resources**

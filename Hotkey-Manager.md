@@ -30,22 +30,24 @@ _List of related controls._
 
 **Tile Keys:**
 * 1: Solid
-* 2: Hazard
+* 2: Slope
 * 3: One-Way
-* 4: Ice
-* 5: Sticky
-* 6: Bounce
-* 7: Death
-* 8: Slope
+* 4: Bounce
+* 5: Ice
+* 6: Slime
+* 7: Hazard
+* 8: Death
 
 **Entity Keys:**
-* 1: Goal
-* 2: Player
-* 3: Coin
-* 4: Patrolling Enemy
+* 1: Player
+* 2: Coin
+* 3: Patrolling Enemy
+* 4: Stationary Enemy
 * 5: Shooting Enemy
 * 6: Flying Enemy 
-* 7: Stationary Enemy
+* 7: Moving Platform
+* 8: Goal
+* 9: Checkpoint
 
 **Prop Keys:**
 * 1-6: Props 1 to 6

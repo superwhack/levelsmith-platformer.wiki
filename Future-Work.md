@@ -54,7 +54,7 @@ Allow each level to use a customizable background selected through the Asset Man
 
 ---
 
-## Sound Level Adjustment *(Mostly Complete – Still Needs Work)*
+## Sound Level Adjustment *(Mostly Complete – Needs to be Wired into Settings.JSON)* **[Volume Slider Branch](https://github.com/superwhack/levelsmith-platformer/tree/VolumeSlider)**
 
 Allow creators to customize the playback volume of individual sounds without modifying code by exposing audio settings in the Asset Manager.
 
@@ -65,7 +65,7 @@ Allow creators to customize the playback volume of individual sounds without mod
 
 ---
 
-## Tile Settings *(Mostly Complete – Awaiting Review)*
+## Tile Settings *(Mostly Complete – Awaiting Review)* **[Tile Properties Branch](https://github.com/superwhack/levelsmith-platformer/tree/TilePropertyMenu)**
 
 Expose gameplay properties for special tiles through the Level Settings menu, allowing each level to customize how tiles behave.
 
@@ -83,7 +83,13 @@ Add additional settings that affect all enemies within a level.
 - Tile Interaction: When disabled, turns off checks for enemies interacting with bounce/slow tiles. (Maybe add in a separate toggle for death block interaction.)
 - Enemy/Enemy Interaction: When disabled, enemies won't collide with each other.
 
-
+---
+## Additional Shooting Enemy Properties *(Mostly Complete, Awaiting Reviews)*
+Add additional properties to the shooting enemy.
+- Standing/Facing: Changes the way the shooting enemy is standing. (Up, Down, Left, Right) **[Shooting Standing Branch](https://github.com/superwhack/levelsmith-platformer/tree/ShootingStanding)**
+- Tracking: Changes the firing logic to instead be based on line of sight with the player and proximity. **[Shooting Tracking Branch](https://github.com/superwhack/levelsmith-platformer/tree/ShootingHunting)**
+- Tracking Size: Changes the size of the proximity detector. (Should be easy enough to put in)
+---
 ---
 ## Health Pickup
 

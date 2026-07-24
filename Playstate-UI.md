@@ -4,7 +4,7 @@ The UI that is on screen when the user is in the playstate.
 
 ## Connected Systems
 
-**Connecting Systems: **
+**Connecting Systems:**
 * [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
 * [Game Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Game-Manager)
 

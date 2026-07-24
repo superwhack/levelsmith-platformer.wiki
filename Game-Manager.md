@@ -14,17 +14,12 @@ The manager also serves as the central coordinator for gameplay UI, including th
 
 ### Connecting Systems
 
-* [[Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)]
-* [[Global signal system(`death`, `complete`, `reload`, `onCoinCollected`, `checkpointCollected`)](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)]
+* [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
+* [Global signal system(`death`, `complete`, `reload`, `onCoinCollected`, `checkpointCollected`)](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
 
 ### Subsystems
-
-* [[Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)]
-* [[Enemies](https://github.com/superwhack/levelsmith-platformer/wiki/Enemies)]
-* Coin
-* Timer UI
-* Pause Menu
-* Win Screen
+* [Player Controller](https://github.com/superwhack/levelsmith-platformer/wiki/Player-Controller)
+* [Enemies](https://github.com/superwhack/levelsmith-platformer/wiki/Enemies)
 
 ---
 

@@ -4,7 +4,7 @@ The UI shown when the user is in the editing state
 
 ## Connected Systems
 
-**Connecting Systems: **
+**Connecting Systems:**
 * [Editor Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-Manager)
 * [Toolbar UI](https://github.com/superwhack/levelsmith-platformer/wiki/Toolbar-UI)
 

@@ -73,6 +73,8 @@ The asset manager is a menu that allows the user to import and use their own ass
 
 * **`animationSwapping : Control`** = A reference to the animation swapping script.
 
+* **`audioSwapping : Control`** = A reference to the audio swapping script.
+
 ## Important Functions
 
 * **`func generate_buttons(folder: String, container: VBoxContainer, type: AssetItem.AssetType) -> void`**: Generates a button per asset type that is specified.

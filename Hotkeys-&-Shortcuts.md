@@ -1,14 +1,3 @@
-# Gameplay Controls
-
-| Action | Key(s) |
-|--------|--------|
-| Move Right | <kbd>Right Arrow</kbd>, <kbd>D</kbd> |
-| Move Left | <kbd>Left Arrow</kbd>, <kbd>A</kbd> |
-| Move Up | <kbd>Up Arrow</kbd>, <kbd>W</kbd> |
-| Move Down | <kbd>Down Arrow</kbd>, <kbd>S</kbd> |
-| Jump | <kbd>Space</kbd>, <kbd>Up Arrow</kbd>, <kbd>W</kbd> |
-| Pause | <kbd>Esc</kbd> |
-| Editor State | <kbd>Enter</kbd> |
 
 ---
 
@@ -26,7 +15,13 @@
 | Zoom In | <kbd>Scroll Up</kbd>, <kbd>+</kbd> |
 | Zoom Out | <kbd>Scroll Down</kbd>, <kbd>-</kbd> |
 
-## Misc
+## System
+| Action | Key(s) |
+|--------|--------|
+| Save Level | <kbd>Ctrl</kbd> + <kbd>S</kbd>, <kbd>F5</kbd> |
+| Play State | <kbd>Enter</kbd> |
+| Toggle Fullscreen | <kbd>F11</kbd> |
+| Close Settings Menus | <kbd>Escape</kbd> |
 
 ## Brush Tool
 | Action | Key(s) |
@@ -54,6 +49,7 @@
 | Delete | <kbd>Right Mouse Button</kbd>, <kbd>Left Mouse Button</kbd> + <kbd>Alt</kbd> |
 | Duplicate | <kbd>Ctrl</kbd> + <kbd>Left Mouse Button</kbd> |
 | Rotate *(props only)* | <kbd>R</kbd> |
+| Toggle Foreground/Background *(props only)* | <kbd>F</kbd> |
 
 ## Tile/Entity/Prop Bar
 
@@ -70,14 +66,15 @@
 
 ---
 
-## System & UI
+# Gameplay Controls
 
 | Action | Key(s) |
 |--------|--------|
-| Zoom In | <kbd>=</kbd> |
-| Zoom Out | <kbd>-</kbd> |
-| Copy (Modifier) | <kbd>Ctrl</kbd> |
-| Save Level | <kbd>Ctrl</kbd> + <kbd>S</kbd>, <kbd>F5</kbd> |
-| Confirm / Enter | <kbd>Enter</kbd> |
-| Toggle Background | <kbd>F</kbd> |
-| Toggle Fullscreen | <kbd>F11</kbd> |
+| Move Right | <kbd>Right Arrow</kbd>, <kbd>D</kbd> |
+| Move Left | <kbd>Left Arrow</kbd>, <kbd>A</kbd> |
+| Move Up | <kbd>Up Arrow</kbd>, <kbd>W</kbd> |
+| Move Down | <kbd>Down Arrow</kbd>, <kbd>S</kbd> |
+| Jump | <kbd>Space</kbd>, <kbd>Up Arrow</kbd>, <kbd>W</kbd> |
+| Pause | <kbd>Esc</kbd> |
+| Editor State | <kbd>Enter</kbd> |
+

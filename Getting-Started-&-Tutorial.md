@@ -28,7 +28,7 @@ The cursor will **ONLY** affect entities and props, while the brushes will **ONL
 Test out your levels in play mode! To enter play mode, make sure a Player and a Goal are placed. Once in play mode, use WASD or the arrow keys as well as space to control your character.
 
 
-## Tiles
+### Tiles
 There are 8 unique tiles! Tiles make up the main body of your level
 - Solid Tile: The most basic tile. Acts as ground, walls, and ceilings
 - Slope: A diagonal tile, which is rotatable. Good for ramps, and shaping!
@@ -39,7 +39,7 @@ There are 8 unique tiles! Tiles make up the main body of your level
 - Hazard Tile: Ouch! Deals 1 damage to the player.
 - Death Tile: Super ouch! Instantly kills the player.
 
-## Entities
+### Entities
 There are 9 unique entities! Entities do things, and are modifiable through their property menu.
 - Player: The actual player you control! Extremely customizable, make sure to poke around the property menu for the player! Jump on enemy's heads to defeat them! *Only one player can be placed.*
 - Coin: A collectable coin! Place them to guide and reward your players!
@@ -51,5 +51,20 @@ There are 9 unique entities! Entities do things, and are modifiable through thei
 - Goal: The end of the level! Touching it will cause you to win.
 - Checkpoint: A place for the player to respawn after they die, besides where they started.
 
-## Props
+### Props
 There are 6 props, each being simple shapes. Use these to decorate, and indicate. Replace them easily through the asset manager!
+
+## Asset Manager
+Switch out every image, animation, and sound for play mode! These assets apply per-level, and will be exported if you choose to share your level with others!
+- Images should be 128x128 PNGs.
+- Animations are uploaded as a folder of separate PNGs, taken in numerical order. *Spritesheets are not currently supported*
+- Audio should be uploaded as WAV files
+
+
+## Level Settings
+Adjust your camera in a few distinct ways in the level settings menu!
+
+## Global Settings
+Adjust your volumes!
+
+

@@ -6,6 +6,7 @@ When exporting a level, the ImportExportManager generates Metadata from
 
 **Connecting Systems:**
 * [Import Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Importing-And-Exporting)
+* [Main Menu Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
 
 **Subsystems:**
 * None

@@ -19,15 +19,13 @@
 **Globals**
 * [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
 
-**Meta Data**
-* [Level Metadata](https://github.com/superwhack/levelsmith-platformer/wiki/Metadata)
-
 **Managers**
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 * [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
 * [Import Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Importing-and-Exporting)
   * [File Search](https://github.com/superwhack/levelsmith-platformer/wiki/FileSearch)
+  * [Level Metadata](https://github.com/superwhack/levelsmith-platformer/wiki/Metadata)
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 * [Animation Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Manager)
 

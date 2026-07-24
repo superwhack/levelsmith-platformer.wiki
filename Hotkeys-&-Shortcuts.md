@@ -17,15 +17,16 @@
 |--------|--------|
 | **Brush Tool** | <kbd>Z</kbd> |
 | Paint | <kbd>Left Mouse Button</kbd> |
-| Erase | Right Mouse Button, Left Mouse Button + <kbd>Alt</kbd> |
+| Erase | <kbd>Right Mouse Button</kbd>, <kbd>Left Mouse Button</kbd> + <kbd>Alt</kbd> |
 | Rotate *(Slope only)* | <kbd>R</kbd> |
 
-| Tool | Action | Key(s) |
-|------|--------|--------|
-| **Box Brush Tool** <kbd>X</kbd> | Fill Area | Left Mouse Button |
-| | Erase Area | Right Mouse Button |
-| | Rotate *(Slope only)* | <kbd>R</kbd> |
-| | Confirm Placement | <kbd>Space</kbd> |
+| Action | Key(s) |
+|------|--------|
+| **Box Brush Tool** | <kbd>X</kbd> | 
+| Fill Area Select | <kbd>Left Mouse Button</kbd> |
+| Erase Area Select | <kbd>Right Mouse Button</kbd>, <kbd>Left Mouse Button</kbd> + <kbd>Alt</kbd> |
+| Rotate *(Slope only)* | <kbd>R</kbd> |
+| Confirm Placement | <kbd>Space</kbd> |
 
 | Tool | Action | Key(s) |
 |------|--------|--------|

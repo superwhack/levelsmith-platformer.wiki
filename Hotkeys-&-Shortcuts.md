@@ -16,7 +16,7 @@
 | Action | Key(s) |
 |--------|--------|
 | **Brush Tool** | <kbd>Z</kbd> |
-| Paint | Left Mouse Button |
+| Paint | <kbd>Left Mouse Button</kbd> |
 | Erase | Right Mouse Button, Left Mouse Button + <kbd>Alt</kbd> |
 | Rotate *(Slope only)* | <kbd>R</kbd> |
 

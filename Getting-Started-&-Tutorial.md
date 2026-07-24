@@ -22,4 +22,4 @@ Build and customize your levels in the editor! The main way to interact with the
 - Click and drag on an entity to move it around
 - Duplicate placed entities by pressing CTRL + Click.
 
-The cursor will *ONLY* affect entities and props, while the brushes will *ONLY* affect tiles.
+The cursor will **ONLY** affect entities and props, while the brushes will **ONLY** affect tiles.

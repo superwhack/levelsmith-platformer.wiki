@@ -8,10 +8,6 @@ _List of connecting/parent/subsystems._
 **Connecting Systems:**
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 
-**Subsystems:**
-
- - none.
-
 ***
 
 ## Related Controls

@@ -8,6 +8,9 @@ The user can import the level from a folder stored locally on their computer, th
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 * [Main Menu](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 
+**Subsystems:**
+* [Level Metadata](https://github.com/superwhack/levelsmith-platformer/wiki/Metadata)
+
 ## Related Controls
 
 N/A

@@ -36,6 +36,7 @@
 * [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
 * [FileSearch](https://github.com/superwhack/levelsmith-platformer/wiki/FileSearch)
 * [Global Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Settings-Menu)
+* [Level Metadata](https://github.com/superwhack/levelsmith-platformer/wiki/Metadata)
 
 ## Editor
 **Tiles & Entities**

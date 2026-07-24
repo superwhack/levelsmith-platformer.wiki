@@ -23,7 +23,7 @@ Build and customize your levels in the editor! The main way to interact with the
 - Duplicate placed entities by pressing CTRL + Click.
 
 The cursor will **ONLY** affect entities and props, while the brushes will **ONLY** affect tiles.
-<img width="1915" height="1077" alt="image" src="https://github.com/user-attachments/assets/ec9e01e6-1366-4657-9776-eda6a6ff409e" />
+<kbd><img width="957" height="538" alt="image" src="https://github.com/user-attachments/assets/ec9e01e6-1366-4657-9776-eda6a6ff409e" /></kbd>
 
 
 ## Play Mode

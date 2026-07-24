@@ -10,7 +10,7 @@
 
 ---
 
-# Tools & Tool-Specific Actions
+# Editor Controls
 
 ## Brush Tool
 | Action | Key(s) |

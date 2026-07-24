@@ -16,11 +16,18 @@
 * [Planned Tasks](https://github.com/superwhack/levelsmith-platformer/wiki/Future-Work)
 
 ## Universal
+**Globals**
+* [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
+
+**Meta Data**
+* [Level Metadata](https://github.com/superwhack/levelsmith-platformer/wiki/Metadata)
+
 **Managers**
 * [Master Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Master-Manager)
 * [Camera Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Camera-Manager)
 * [Hotkey Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Hotkey-Manager)
 * [Import Export Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Importing-and-Exporting)
+  * [File Search](https://github.com/superwhack/levelsmith-platformer/wiki/FileSearch)
 * [Audio Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Manager)
 * [Animation Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Manager)
 
@@ -28,18 +35,13 @@
 * [PopUp Manager](https://github.com/superwhack/levelsmith-platformer/wiki/PopUp-Manager)
 * [Main Menu](https://github.com/superwhack/levelsmith-platformer/wiki/Main-Menu)
   * [Level List Item](https://github.com/superwhack/levelsmith-platformer/wiki/Level-List-Item)
+* [Global Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Settings-Menu)
 * [Global Theme](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Theme)
   * [Text List Button](https://github.com/superwhack/levelsmith-platformer/wiki/Text-List-Button)
   * [Tile Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tile-Button)
   * [Tool Button](https://github.com/superwhack/levelsmith-platformer/wiki/Tool-Button)
 * [Playstate UI](https://github.com/superwhack/levelsmith-platformer/wiki/Playstate-UI)
 * [Editor UI](https://github.com/superwhack/levelsmith-platformer/wiki/Editor-UI)
-
-**Misc**
-* [Global Script](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Script)
-* [File Search](https://github.com/superwhack/levelsmith-platformer/wiki/FileSearch)
-* [Global Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Global-Settings-Menu)
-* [Level Metadata](https://github.com/superwhack/levelsmith-platformer/wiki/Metadata)
 
 ## Editor
 **Tiles & Entities**

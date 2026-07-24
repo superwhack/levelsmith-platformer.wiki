@@ -61,6 +61,10 @@ The asset manager is a menu that allows the user to import and use their own ass
 * Another script used specifically for swapping the animations within the asset manager
 * Added in order to make the asset manager script smaller and more concise
 
+**Audio Swapping**
+* Another script used specifically for swapping the audio within the asset manager
+* Added in order to make the asset manager script smaller and more concise
+
 ***
 
 ## Important Variables

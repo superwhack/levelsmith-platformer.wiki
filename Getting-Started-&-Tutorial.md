@@ -58,9 +58,9 @@ There are 6 props, each being simple shapes. Use these to decorate, and indicate
 
 ## Asset Manager
 Switch out every image, animation, and sound for play mode! These assets apply per-level, and will be exported if you choose to share your level with others!
-- Images should be 128x128 PNGs.
+- Images should be 128x128 pixel PNGs.
 - Animations are uploaded as a folder of separate PNGs, taken in numerical order. *Spritesheets are not currently supported*
-- Audio should be uploaded as WAV files
+- Audio should be uploaded as WAV, MP3 or OGG files
 
 
 ## Level Settings

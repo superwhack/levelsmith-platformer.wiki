@@ -26,6 +26,7 @@ _List of related controls._
 * C: Use cursor tool
 * F: Toggle Foreground/Background props
 * Ctrl-S: Export current level.
+* Enter: Goes into play mode.
 
 **Tile Keys:**
 * 1: Solid

@@ -69,6 +69,7 @@
 * [Asset Manager](https://github.com/superwhack/levelsmith-platformer/wiki/Asset-Manager)
   * [Animation Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Animation-Swapping)
   * [Image Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Image-Swapping)
+  * [Audio Swapping](https://github.com/superwhack/levelsmith-platformer/wiki/Audio-Swapping)
 * [Level Settings](https://github.com/superwhack/levelsmith-platformer/wiki/Level-Settings-Menu)
 
 **UI**

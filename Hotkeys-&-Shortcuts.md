@@ -9,9 +9,6 @@
 | Move Up | <kbd>Up Arrow</kbd>, <kbd>W</kbd> |
 | Move Down | <kbd>Down Arrow</kbd>, <kbd>S</kbd> |
 | Jump | <kbd>Space</kbd>, <kbd>Up Arrow</kbd>, <kbd>W</kbd> |
-| Rotate | <kbd>R</kbd> |
-| Fast Pan | <kbd>Shift</kbd> |
-| Fullscreen | <kbd>F11</kbd> |
 
 ---
 

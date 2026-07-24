@@ -7,6 +7,8 @@
 | Move Up | <kbd>Up Arrow</kbd>, <kbd>W</kbd> |
 | Move Down | <kbd>Down Arrow</kbd>, <kbd>S</kbd> |
 | Jump | <kbd>Space</kbd>, <kbd>Up Arrow</kbd>, <kbd>W</kbd> |
+| Pause | <kbd>Esc</kbd> |
+| Editor State | <kbd>Enter</kbd> |
 
 ---
 
@@ -20,25 +22,26 @@
 | Erase | <kbd>Right Mouse Button</kbd>, <kbd>Left Mouse Button</kbd> + <kbd>Alt</kbd> |
 | Rotate *(Slope only)* | <kbd>R</kbd> |
 
+## Box Brush Tool
 | Action | Key(s) |
 |------|--------|
 | **Box Brush Tool** | <kbd>X</kbd> | 
-| Fill Area Select | <kbd>Left Mouse Button</kbd> |
-| Erase Area Select | <kbd>Right Mouse Button</kbd>, <kbd>Left Mouse Button</kbd> + <kbd>Alt</kbd> |
+| Fill Area Select | <kbd>Left Mouse Button</kbd> + Drag |
+| Erase Area Select | <kbd>Right Mouse Button</kbd> + Drag, <kbd>Left Mouse Button</kbd> + <kbd>Alt</kbd> + Drag |
 | Rotate *(Slope only)* | <kbd>R</kbd> |
 | Confirm Placement | <kbd>Space</kbd> |
 
-| Tool | Action | Key(s) |
-|------|--------|--------|
-| **Cursor Tool** <kbd>C</kbd> | Place | Left Mouse Button |
-| | Move | Left Mouse Button + Drag |
-| | Delete | Right Mouse Button |
-| | Duplicate | <kbd>Ctrl</kbd> + Left Mouse Button |
-| | Rotate *(props only)* | <kbd>R</kbd> |
+## Cursor Tool
+| Action | Key(s) |
+|--------|--------|
+| **Cursor Tool** | <kbd>C</kbd>| 
+| Place | <kbd>Left Mouse Button</kbd> |
+| Move | <kbd>Left Mouse Button</kbd> + Drag |
+| Delete | <kbd>Right Mouse Button</kbd>, <kbd>Left Mouse Button</kbd> + <kbd>Alt</kbd> |
+| Duplicate | <kbd>Ctrl</kbd> + <kbd>Left Mouse Button</kbd> |
+| Rotate *(props only)* | <kbd>R</kbd> |
 
----
-
-## Selection Shortcuts
+## Tile/Entity/Prop Bar
 
 | Slot | Key |
 |------|-----|
@@ -57,7 +60,7 @@
 
 | Action | Key(s) |
 |--------|--------|
-| Pause | <kbd>Esc</kbd> |
+
 | Mute (Temporary) | <kbd>M</kbd> |
 | Zoom In | <kbd>=</kbd> |
 | Zoom Out | <kbd>-</kbd> |

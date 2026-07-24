@@ -32,7 +32,7 @@
 |------|--------|--------|
 | **Brush Tool** <kbd>Z</kbd> | Paint | Left Mouse Button |
 | | Erase | Right Mouse Button |
-| | Rotate *(Slope prop only)* | <kbd>R</kbd> |
+| | Rotate *(Slope only)* | <kbd>R</kbd> |
 
 | Tool | Action | Key(s) |
 |------|--------|--------|

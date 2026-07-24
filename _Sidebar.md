@@ -1,11 +1,11 @@
 ## Home
 **Misc**
 * [Home](https://github.com/superwhack/levelsmith-platformer/wiki)
-* [Coding Standards](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
 
 **Resources**
 * [Page Template](https://github.com/superwhack/levelsmith-platformer/wiki/Systems-Page-Template-(replace-with-system-name))
 * [Addition Guides](https://github.com/superwhack/levelsmith-platformer/wiki/Feature-Addition-Guides)
+* [Coding Standards](https://github.com/superwhack/levelsmith-platformer/wiki/Coding-Standards)
 
 **Known Issues**
 * [List of Issues](https://github.com/superwhack/levelsmith-platformer/wiki/Known-Issues)

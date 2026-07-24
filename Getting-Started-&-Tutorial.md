@@ -23,3 +23,6 @@ Build and customize your levels in the editor! The main way to interact with the
 - Duplicate placed entities by pressing CTRL + Click.
 
 The cursor will **ONLY** affect entities and props, while the brushes will **ONLY** affect tiles.
+
+## Play Mode
+Test out your levels in play mode! To enter play mode, make sure a Player and a Goal are placed. Once in play mode, use WASD or the arrow keys as well as space to control your character.

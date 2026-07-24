@@ -1,6 +1,8 @@
 ## Home
 * [Home](https://github.com/superwhack/levelsmith-platformer/wiki)
 
+## Tutorial & Getting Started
+* [Tutorial and Getting Started](https://github.com/superwhack/levelsmith-platformer/wiki/Getting-Started-&-Tutorial)
 **Resources**
 * [Page Template](https://github.com/superwhack/levelsmith-platformer/wiki/Systems-Page-Template-(replace-with-system-name))
 * [Addition Guides](https://github.com/superwhack/levelsmith-platformer/wiki/Feature-Addition-Guides)

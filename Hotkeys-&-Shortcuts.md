@@ -1,6 +1,4 @@
-# Hotkeys
-
-## Movement & Actions
+# Gameplay Controls
 
 | Action | Key(s) |
 |--------|--------|
@@ -12,25 +10,15 @@
 
 ---
 
-## Mouse Actions
+# Tools & Tool-Specific Actions
 
-| Action | Input |
-|--------|-------|
-| Left Click | Left Mouse Button |
-| Right Click | Right Mouse Button |
-| Click | Left Mouse Button |
-| Scroll Up | Mouse Wheel Up |
-| Scroll Down | Mouse Wheel Down |
-
----
-
-## Tools & Tool-Specific Actions
-
-| Tool | Action | Key(s) |
-|------|--------|--------|
-| **Brush Tool** <kbd>Z</kbd> | Paint | Left Mouse Button |
-| | Erase | Right Mouse Button |
-| | Rotate *(Slope only)* | <kbd>R</kbd> |
+## Brush Tool
+| Action | Key(s) |
+|--------|--------|
+| **Brush Tool** | <kbd>Z</kbd> |
+| Paint | Left Mouse Button |
+| Erase | Right Mouse Button, Left Mouse Button + <kbd>Alt</kbd> |
+| Rotate *(Slope only)* | <kbd>R</kbd> |
 
 | Tool | Action | Key(s) |
 |------|--------|--------|

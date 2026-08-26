@@ -40,7 +40,6 @@ Shows the total amount of coins in the level and the amount currently collected 
 ## Future Work / Risks
 
 **Future Work:**
-* Adding Timer UI
 
 **Risks:**
 None
